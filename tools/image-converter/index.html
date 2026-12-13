@@ -2,882 +2,163 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Free Image Converter Online | JPG, PNG &amp; WebP | Working Tools Box</title>
-<meta name="description" content="Convert images between JPG, PNG and WebP online for free. Batch convert up to 50 files, set quality and download a ZIP. Private, runs in your browser.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Online Image Converter – JPG, PNG, WebP Converter</title>
+<meta name="description" content="Free online image converter: change JPG to PNG, PNG to JPG, WebP to JPG and more in your browser. Batch convert and get a ZIP. No upload, no sign-up.">
 <link rel="canonical" href="https://wtoolsbox.com/tools/image-converter/">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#7c3aed">
+<meta name="theme-color" content="#2f8bf7">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Free Image Converter Online | JPG, PNG &amp; WebP | Working Tools Box">
-<meta property="og:description" content="Convert images between JPG, PNG and WebP online for free. Batch convert up to 50 files, set quality and download a ZIP. Private, runs in your browser.">
+<meta property="og:title" content="Free Online Image Converter – JPG, PNG, WebP Converter">
+<meta property="og:description" content="Free online image converter: change JPG to PNG, PNG to JPG, WebP to JPG and more in your browser. Batch convert and get a ZIP. No upload, no sign-up.">
 <meta property="og:url" content="https://wtoolsbox.com/tools/image-converter/">
-<meta property="og:site_name" content="Working Tools Box">
-<meta name="twitter:card" content="summary_large_image">
-<meta property="og:image" content="https://wtoolsbox.com/images/tools/image-converter-og.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="800">
-<meta property="og:image:alt" content="Preview of the Image Converter tool showing JPG, PNG, WebP and GIF format icons around a drag and drop upload area">
-<meta name="twitter:image" content="https://wtoolsbox.com/images/tools/image-converter-og.jpg">
-<meta name="twitter:title" content="Free Image Converter Online | JPG, PNG &amp; WebP | Working Tools Box">
-<meta name="twitter:description" content="Convert images between JPG, PNG and WebP online for free. Batch convert up to 50 files, set quality and download a ZIP. Private, runs in your browser.">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Image Converter", "url": "https://wtoolsbox.com/tools/image-converter/", "applicationCategory": "MultimediaApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Convert JPG, PNG, WebP, GIF and BMP images to JPG, PNG or WebP in your browser.", "image": "https://wtoolsbox.com/images/tools/image-converter-og.jpg"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which formats can I convert?", "acceptedAnswer": {"@type": "Answer", "text": "You can add JPG, PNG, WebP, GIF and BMP files and convert them to JPG, PNG or WebP. For animated GIFs only the first frame is converted."}}, {"@type": "Question", "name": "Can I convert JPG to PNG or PNG to JPG?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Choose the output format you want and press Convert. When a PNG with transparent areas becomes a JPG, the transparent parts are filled with the background color you pick."}}, {"@type": "Question", "name": "Does converting change the quality?", "acceptedAnswer": {"@type": "Answer", "text": "PNG output is lossless. JPG and WebP are lossy, so use the quality slider: around 85% keeps files small with very little visible change."}}, {"@type": "Question", "name": "Can I convert many images at once?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, up to 50 images per batch. Each result has its own download button, and there is a ZIP option for the whole set."}}, {"@type": "Question", "name": "Is the converter free, and are my files uploaded?", "acceptedAnswer": {"@type": "Answer", "text": "It is free with no sign-up. Conversion runs in your browser, so your images are never uploaded."}}, {"@type": "Question", "name": "When should I use WebP instead of JPG?", "acceptedAnswer": {"@type": "Answer", "text": "WebP is typically smaller at similar quality and supports transparency, and current browsers display it. Use JPG when you need maximum compatibility with older software or upload forms."}}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Working Tools Box", "item": "https://wtoolsbox.com/"}, {"@type": "ListItem", "position": 2, "name": "Image Converter", "item": "https://wtoolsbox.com/tools/image-converter/"}]}</script>
-<style>
-  :root{
-    --white:#ffffff;
-    --bg:#fbfbfd;
-    --border:#e6e4ee;
-    --text:#1c1b26;
-    --text-muted:#6b6878;
-    --purple:#7c3aed;
-    --pink:#ec4899;
-    --blue:#2563eb;
-    --success:#0f9d58;
-    --error:#d0342c;
-    --radius:16px;
-    --shadow:0 4px 24px rgba(40,20,80,0.06);
-    --focus:#4338ca;
-  }
-  *{box-sizing:border-box;}
-  html,body{margin:0;padding:0;}
-  body{
-    background:var(--bg);
-    color:var(--text);
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-    line-height:1.55;
-    -webkit-font-smoothing:antialiased;
-  }
-  img{max-width:100%;display:block;}
-  a{color:var(--blue);}
-  .wrap{max-width:920px;margin:0 auto;padding:0 20px;}
-
-  .gradient-text{
-    background:linear-gradient(90deg,var(--purple),var(--pink));
-    -webkit-background-clip:text;
-    background-clip:text;
-    color:transparent;
-  }
-
-  header.hero{padding:56px 0 24px;text-align:center;}
-  header.hero h1{
-    font-size:clamp(2rem,4vw,2.75rem);
-    margin:0 0 14px;
-    font-weight:800;
-    letter-spacing:-0.02em;
-  }
-  header.hero p.intro{
-    max-width:620px;
-    margin:0 auto;
-    color:var(--text-muted);
-    font-size:1.05rem;
-  }
-
-  main{padding-bottom:64px;}
-
-  .tool-card{
-    background:var(--white);
-    border:1px solid var(--border);
-    border-radius:24px;
-    box-shadow:var(--shadow);
-    padding:32px;
-    margin:0 auto 48px;
-  }
-  .tool-card h2{
-    font-size:1.5rem;
-    margin:0 0 20px;
-    font-weight:800;
-  }
-
-  .upload-area{
-    border:2px dashed #d6cff5;
-    border-radius:var(--radius);
-    padding:40px 20px;
-    text-align:center;
-    background:#fbf9ff;
-    cursor:pointer;
-    transition:border-color .15s ease, background .15s ease;
-  }
-  .upload-area:hover,.upload-area:focus-visible{
-    border-color:var(--purple);
-    background:#f6f1ff;
-  }
-  .upload-area.dragover{
-    border-color:var(--pink);
-    background:#fdf1f8;
-  }
-  .upload-area p{margin:0 0 10px;font-size:1.05rem;}
-  .upload-area p.or{
-    color:var(--text-muted);
-    font-size:.85rem;
-    margin:12px 0;
-  }
-  .upload-area p.helper{
-    margin-top:14px;
-    color:var(--text-muted);
-    font-size:.85rem;
-  }
-
-  .btn{
-    display:inline-flex;
-    align-items:center;
-    justify-content:center;
-    gap:8px;
-    border-radius:12px;
-    padding:12px 24px;
-    font-size:.95rem;
-    font-weight:700;
-    cursor:pointer;
-    border:2px solid transparent;
-    font-family:inherit;
-    transition:transform .1s ease, opacity .15s ease;
-  }
-  .btn:disabled{opacity:.5;cursor:not-allowed;}
-  .btn-primary{
-    background:linear-gradient(90deg,var(--blue),var(--purple));
-    color:var(--white);
-  }
-  .btn-primary:not(:disabled):hover{opacity:.92;}
-  .btn-secondary{
-    background:var(--white);
-    color:var(--text);
-    border-color:var(--purple);
-  }
-  .btn-secondary:hover{background:#f8f6ff;}
-  .btn-danger-outline{
-    background:var(--white);
-    color:var(--error);
-    border-color:#f3c8c5;
-    padding:8px 14px;
-    font-size:.82rem;
-  }
-  .btn:focus-visible,
-  .upload-area:focus-visible,
-  input:focus-visible,
-  select:focus-visible,
-  a.btn:focus-visible{
-    outline:3px solid var(--focus);
-    outline-offset:2px;
-  }
-
-  .error-msg{
-    margin-top:16px;
-    background:#fdecea;
-    border:1px solid #f3c8c5;
-    color:#8a231d;
-    padding:12px 16px;
-    border-radius:10px;
-    font-size:.9rem;
-  }
-
-  .preview-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fill,minmax(150px,1fr));
-    gap:16px;
-    margin-top:24px;
-  }
-  .preview-card{
-    border:1px solid var(--border);
-    border-radius:14px;
-    padding:10px;
-    background:var(--white);
-    text-align:left;
-  }
-  .preview-thumb{
-    width:100%;
-    aspect-ratio:1/1;
-    object-fit:cover;
-    border-radius:10px;
-    background:#f1f0f6;
-    border:1px solid var(--border);
-  }
-  .preview-name{
-    font-size:.78rem;
-    font-weight:600;
-    margin:8px 0 2px;
-    word-break:break-all;
-    color:var(--text);
-  }
-  .preview-size{
-    font-size:.75rem;
-    color:var(--text-muted);
-    margin:0 0 8px;
-  }
-  .preview-card .btn-danger-outline{width:100%;}
-  .preview-card.errored{border-color:#f3c8c5;background:#fff7f7;}
-  .preview-status{
-    font-size:.72rem;
-    font-weight:700;
-    margin:4px 0;
-  }
-  .preview-status.ok{color:var(--success);}
-  .preview-status.fail{color:var(--error);}
-
-  .settings{
-    margin-top:28px;
-    padding-top:24px;
-    border-top:1px solid var(--border);
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:20px;
-  }
-  @media (max-width:560px){
-    .settings{grid-template-columns:1fr;}
-  }
-  .setting-group label{
-    display:block;
-    font-weight:700;
-    font-size:.9rem;
-    margin-bottom:8px;
-  }
-  .setting-group select{
-    width:100%;
-    padding:10px 12px;
-    border-radius:10px;
-    border:1px solid var(--border);
-    background:var(--white);
-    font-size:.95rem;
-    font-family:inherit;
-  }
-  .quality-row{display:flex;align-items:center;gap:10px;}
-  .quality-row input[type="range"]{flex:1;accent-color:var(--purple);}
-  .quality-row output{font-weight:700;font-size:.9rem;min-width:42px;text-align:right;}
-  .setting-hint{font-size:.75rem;color:var(--text-muted);margin-top:6px;}
-  .quality-range-label{font-size:.78rem;color:var(--text-muted);margin:0 0 8px;}
-  h3.settings-title{font-size:1.1rem;font-weight:800;margin:28px 0 -8px;}
-
-  .actions{
-    margin-top:28px;
-    display:flex;
-    flex-wrap:wrap;
-    gap:12px;
-  }
-
-  .status-msg{
-    margin-top:20px;
-    padding:12px 16px;
-    border-radius:10px;
-    font-weight:600;
-    font-size:.92rem;
-  }
-  .status-msg.processing{background:#eef2ff;color:#3730a3;}
-  .status-msg.success{background:#eafaf0;color:#0f6b3c;}
-  .status-msg.error{background:#fdecea;color:#8a231d;}
-
-  #results-section{
-    margin-top:32px;
-    padding-top:28px;
-    border-top:1px solid var(--border);
-  }
-  #results-section h2{font-size:1.4rem;margin:0 0 20px;font-weight:800;}
-
-  .content{max-width:760px;margin:0 auto;padding:0 20px 40px;}
-  .content h2{
-    font-size:1.5rem;
-    font-weight:800;
-    margin:40px 0 14px;
-  }
-  .content p{color:#3c3a46;}
-  .content ol{padding-left:22px;color:#3c3a46;}
-  .content ol li{margin-bottom:14px;}
-  .content ol li strong{display:block;color:var(--text);margin-bottom:2px;}
-
-  .faq-item{
-    border:1px solid var(--border);
-    border-radius:12px;
-    margin-bottom:12px;
-    background:var(--white);
-  }
-  .faq-item summary{
-    cursor:pointer;
-    padding:16px 18px;
-    font-weight:700;
-    list-style:none;
-  }
-  .faq-item summary::-webkit-details-marker{display:none;}
-  .faq-item summary::after{
-    content:"+";
-    float:right;
-    font-weight:800;
-    color:var(--purple);
-  }
-  .faq-item[open] summary::after{content:"–";}
-  .faq-item p{margin:0 18px 16px;color:#3c3a46;}
-
-  .sr-only{
-    position:absolute;width:1px;height:1px;padding:0;margin:-1px;
-    overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;
-  }
-
-  .site-nav{background:var(--white);border-bottom:1px solid var(--border);}
-  .site-nav-inner{
-    display:flex;align-items:center;justify-content:space-between;
-    flex-wrap:wrap;gap:12px;padding:16px 20px;
-  }
-  .site-logo{
-    font-weight:800;font-size:1.1rem;text-decoration:none;
-    background:linear-gradient(90deg,var(--purple),var(--pink));
-    -webkit-background-clip:text;background-clip:text;color:transparent;
-  }
-  .site-nav nav{display:flex;gap:22px;flex-wrap:wrap;}
-  .site-nav nav a{color:var(--text);text-decoration:none;font-weight:600;font-size:.92rem;}
-  .site-nav nav a:hover{color:var(--purple);}
-  .site-nav nav a:focus-visible{outline:3px solid var(--focus);outline-offset:2px;}
-
-  .keyword-section{margin-top:36px;}
-  .keyword-section h2{font-size:1.2rem;}
-  .keyword-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px;}
-  .keyword-tags span{
-    display:inline-block;
-    background:#f8f6ff;
-    border:1px solid var(--border);
-    color:var(--text-muted);
-    font-size:.8rem;
-    font-weight:600;
-    padding:6px 12px;
-    border-radius:999px;
-  }
-
-  footer.site-footer{
-    border-top:1px solid var(--border);
-    margin-top:40px;
-    padding:32px 20px;
-  }
-  .site-footer-inner{
-    display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;
-  }
-  .site-footer nav{display:flex;gap:20px;flex-wrap:wrap;justify-content:center;}
-  .site-footer nav a{color:var(--text-muted);text-decoration:none;font-weight:600;font-size:.88rem;}
-  .site-footer nav a:hover{color:var(--purple);}
-  .site-footer nav a:focus-visible{outline:3px solid var(--focus);outline-offset:2px;}
-  .site-footer .copyright{color:var(--text-muted);font-size:.82rem;margin:0;}
-
-.faq-item{border:1px solid var(--border);border-radius:12px;margin-bottom:12px;background:#fff;padding:4px 0}
-.faq-item h3{font-size:1rem;margin:0;padding:14px 18px 4px;font-weight:700}
-.faq-item .faq-answer{padding:0 18px 14px;color:#3c3a46;font-size:.95rem;margin:0}
-.related{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:10px}
-.related a{display:block;border:1px solid var(--border);border-radius:12px;padding:14px 16px;text-decoration:none;background:#fff;color:inherit}
-.related a:hover{border-color:var(--purple)}
-.related strong{display:block;margin-bottom:4px}.related span{color:#5b5470;font-size:.9rem}
-.steps li{font-weight:400}.steps li strong{display:block;font-weight:700}
-.content ol li strong{display:block}
-.content h3.sub{font-size:1.1rem;margin:22px 0 6px}
-.tool-figure{margin:22px 0}.tool-figure img{width:100%;height:auto;border-radius:16px;border:1px solid var(--border)}.tool-figure figcaption{font-size:.85rem;color:#6b6878;margin-top:8px;text-align:center}
-</style>
+<meta property="og:site_name" content="WToolsBox">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Free Online Image Converter – JPG, PNG, WebP Converter">
+<meta name="twitter:description" content="Free online image converter: change JPG to PNG, PNG to JPG, WebP to JPG and more in your browser. Batch convert and get a ZIP. No upload, no sign-up.">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Image Converter", "url": "https://wtoolsbox.com/tools/image-converter/", "applicationCategory": "MultimediaApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Convert JPG, PNG, WebP, GIF, BMP and SVG pictures between JPG, PNG and WebP in your browser, with batch conversion and ZIP download."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I convert JPG to PNG online?", "acceptedAnswer": {"@type": "Answer", "text": "Add your JPG files, tap the PNG button and press Convert. The PNG files appear with a Download button, and a ZIP button if you added more than one picture. The work happens in your browser, so nothing is uploaded."}}, {"@type": "Question", "name": "How do I convert PNG to JPG without losing quality?", "acceptedAnswer": {"@type": "Answer", "text": "Choose JPG and keep the quality slider high, around 90 to 100 percent. JPG is a lossy format, so a tiny amount of detail is always changed, but at high quality the difference is very hard to see. See-through areas of a PNG are filled with the background colour you choose, white by default."}}, {"@type": "Question", "name": "How can I convert WebP to JPG or PNG?", "acceptedAnswer": {"@type": "Answer", "text": "Add the WebP files, choose JPG or PNG and press Convert. JPG is the best choice when a form, an old program or a phone gallery will not open WebP. PNG is better when you need to keep see-through areas."}}, {"@type": "Question", "name": "Which is better, JPG, PNG or WebP?", "acceptedAnswer": {"@type": "Answer", "text": "JPG is the safe choice for photos and for upload forms. PNG suits screenshots, logos and anything with see-through areas. WebP is usually the smallest, which helps websites load faster, but a few older programs still cannot open it."}}, {"@type": "Question", "name": "Can I convert many images at once?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can add up to 50 pictures, choose one format for all of them and download every result in a single ZIP file."}}, {"@type": "Question", "name": "Does converting change the size of the picture in pixels?", "acceptedAnswer": {"@type": "Answer", "text": "No. The width and height stay the same, except for SVG files, which are drawn at a large size so they stay sharp. To change the pixel size, use the Image Resizer."}}, {"@type": "Question", "name": "Are my pictures uploaded to a server?", "acceptedAnswer": {"@type": "Answer", "text": "No. Every conversion is done by your own browser. Your pictures are not sent to our servers and nothing is stored."}}, {"@type": "Question", "name": "Why is my PNG bigger than the JPG?", "acceptedAnswer": {"@type": "Answer", "text": "PNG keeps every pixel exactly, so photos make large files. JPG and WebP remove detail you are unlikely to notice, so they are much smaller for photographs."}}, {"@type": "Question", "name": "Can I convert HEIC photos from an iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "Not here. Browsers such as Chrome cannot open HEIC. On an iPhone, set the camera format to Most Compatible, or share the photo as a JPG, and then add it."}}, {"@type": "Question", "name": "Does it work on a phone?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The buttons and previews are made for touch screens, and the tool works in Chrome, Safari, Firefox and Edge on Android, iPhone and computers."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "WToolsBox", "item": "https://wtoolsbox.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://wtoolsbox.com/tools/"}, {"@type": "ListItem", "position": 3, "name": "Image Converter", "item": "https://wtoolsbox.com/tools/image-converter/"}]}</script>
 </head>
 <body>
+<a class="skip-link" href="#tool">Skip to the tool</a>
 <div id="site-header"></div>
+<main class="container">
+<section class="hero compact">
+<h1><span class="blue-text">Free Online Image Converter: Convert JPG, PNG and WebP</span></h1>
+<p>Change the format of one picture or fifty. Pick JPG, PNG or WebP, then download. Your files stay on your device.</p>
+<div class="trust"><span>Free</span><span>No upload</span><span>No sign-up</span><span>Works on mobile</span></div>
+</section>
+<section class="tool" id="tool" aria-label="Image converter tool">
+<div class="upload" id="upload">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
+<p class="u-title">Add the pictures you want to convert</p>
+<button type="button" class="button primary" id="select-btn">Select Pictures</button>
+<input type="file" id="file-input" accept=".jpg,.jpeg,.png,.webp,.gif,.bmp,.svg,.avif,image/jpeg,image/png,image/webp,image/gif,image/bmp,image/svg+xml,image/avif" multiple aria-label="Choose pictures to convert">
+<p class="u-sub">JPG, PNG, WebP, GIF, BMP and SVG &middot; up to 50 pictures &middot; drag, drop or paste</p>
+</div>
+<div class="filegrid" id="file-list" aria-live="polite"></div>
+<div id="panel" hidden>
+<p class="settings-h">Convert to</p>
+<div class="chips" id="fmt-chips">
+<button type="button" class="chip" data-v="jpg" aria-pressed="true">JPG<small>works everywhere</small></button>
+<button type="button" class="chip" data-v="png" aria-pressed="false">PNG<small>sharp and see-through</small></button>
+<button type="button" class="chip" data-v="webp" aria-pressed="false">WebP<small>small for websites</small></button>
+</div>
+<div class="field" id="q-field">
+<label for="quality">Quality: <span id="q-val">90%</span></label>
+<input type="range" id="quality" min="10" max="100" step="1" value="90">
+<p class="hint">Higher quality keeps more detail and makes a bigger file.</p>
+</div>
+<details class="more">
+<summary>More options</summary>
+<div class="more-body">
+<div class="field wide" id="bg-field">
+<label for="bg-color">Background colour for see-through pictures (used for JPG)</label>
+<input type="color" id="bg-color" value="#ffffff">
+</div>
+<p class="hint wide">PNG and WebP keep see-through areas. JPG cannot, so those areas are filled with this colour.</p>
+</div>
+</details>
+<div class="actions">
+<button type="button" class="button primary" id="convert-btn">Convert to JPG</button>
+<button type="button" class="button secondary" id="clear-btn">Clear All</button>
+</div>
+</div>
+<div class="status" id="status" role="status" aria-live="polite">
+<span id="status-text"></span>
+<div class="bar" id="bar" hidden><i id="bar-fill"></i></div>
+</div>
+<div class="rbox" id="results">
+<h2>Your converted pictures</h2>
+<div class="rgrid" id="result-grid"></div>
+<div class="actions">
+<button type="button" class="button primary" id="zip-btn" hidden>Download All as ZIP</button>
+<button type="button" class="button secondary" id="again-btn">Back to the Top</button>
+</div>
+</div>
+</section>
+<noscript><p class="notice">This tool needs JavaScript. Please turn it on in your browser and reload the page.</p></noscript>
+<article class="content"><div class="content-card">
 
-<header class="hero">
-  <div class="wrap">
-    <h1 class="gradient-text">Image Converter</h1>
-    <p class="intro">Change the format of your images between JPG, PNG and WebP quickly and privately in your browser.</p>
-  </div>
-</header>
+<h2 style="margin-top:22px">Free Online Image Converter for JPG, PNG and WebP</h2>
+<p>This free online image converter changes the format of your pictures in a few taps. Turn a JPG into a PNG, a PNG into a JPG, a WebP into a JPG, or a JPG into a WebP. Add one picture or a whole folder, pick the format you need and download the result. There is no sign-up, no watermark and no limit on how often you use it.</p>
+<p>Your pictures are converted by your own browser, so they never leave your device. That is useful for photos of documents, ID cards and personal pictures that you would rather not send to a server.</p>
+<nav class="toc" aria-label="On this page"><a href="#how">How to convert</a><a href="#jpg-png">JPG to PNG</a><a href="#png-jpg">PNG to JPG</a><a href="#webp">WebP to JPG</a><a href="#formats">Which format?</a><a href="#faq">FAQ</a></nav>
 
-<main class="wrap">
-  <section class="tool-card" aria-labelledby="tool-heading">
-    <h2 id="tool-heading" class="gradient-text">Free Image Converter</h2>
+<h2 id="how">How to Convert Images Online</h2>
+<ol class="steps">
+<li><strong>Add your pictures</strong><br>Tap Select Pictures, drag files into the box or paste a screenshot. You can add up to 50.</li>
+<li><strong>Choose the new format</strong><br>Tap JPG, PNG or WebP. For JPG and WebP you can also set the quality.</li>
+<li><strong>Press Convert</strong><br>Every picture is converted one after the other, and a bar shows the progress.</li>
+<li><strong>Download</strong><br>Save each picture, or tap Download All as ZIP to get them in one file.</li>
+</ol>
 
-    <div id="upload-area" class="upload-area" tabindex="0" role="button" aria-label="Drag and drop images here, or activate to select images from your device">
-      <p>Drag &amp; drop your images here</p>
-      <p class="or">OR</p>
-      <button type="button" id="select-btn" class="btn btn-primary">Select Images</button>
-      <input type="file" id="file-input" class="sr-only" accept=".jpg,.jpeg,.png,.webp,.gif,.bmp,image/jpeg,image/png,image/webp,image/gif,image/bmp" multiple aria-label="Choose image files to convert">
-      <p class="helper">JPG, PNG, WebP, GIF and BMP • Up to 50 images</p>
-    </div>
+<h2 id="jpg-png">JPG to PNG Converter Online</h2>
+<p>Choose JPG to PNG when you want a lossless copy to edit, when you need a format that supports see-through areas later, or when a program asks for PNG. The conversion itself does not change how the picture looks, because the pixels are copied as they are. Keep in mind that a PNG made from a photo is usually much larger than the JPG, and converting does not bring back detail that the JPG had already lost.</p>
 
-    <div id="error-region" class="error-msg" role="alert" aria-live="assertive" hidden></div>
+<h2 id="png-jpg">PNG to JPG Converter Online</h2>
+<p>PNG to JPG is the most common request, and the reason is size. A screenshot or a photo saved as PNG can be several megabytes, while the same picture as a JPG may be a fraction of that. Forms, email programs and social networks also accept JPG almost everywhere.</p>
+<p>Two things are worth knowing. First, JPG cannot have see-through areas, so the tool fills them with a solid colour, white by default. You can change it in More options. Second, JPG is lossy. If you want to convert PNG to JPG without losing quality that you can see, keep the quality slider at 90 percent or higher.</p>
 
-    <div id="preview-list" class="preview-grid" aria-live="polite" aria-label="Uploaded images"></div>
+<h2 id="webp">WebP to JPG and WebP to PNG</h2>
+<p>Many websites now save pictures as WebP, so you often download a file that your phone gallery, a form or an older editor refuses to open. Convert it here: choose JPG for the widest compatibility, or PNG if the WebP has a see-through background that you want to keep. Both are quick, and the pixel size stays the same.</p>
 
-    <h3 id="settings-heading" class="gradient-text settings-title" hidden>Settings</h3>
-    <div id="settings" class="settings" hidden>
-      <div class="setting-group">
-        <label for="output-format">Output Format</label>
-        <select id="output-format">
-          <option value="jpg">JPG</option>
-          <option value="png">PNG</option>
-          <option value="webp">WebP</option>
-        </select>
-      </div>
-      <div class="setting-group">
-        <label for="quality">Image Quality</label>
-        <p class="quality-range-label">10% – 100%</p>
-        <div class="quality-row">
-          <input type="range" id="quality" min="10" max="100" value="85" aria-describedby="quality-hint">
-          <output id="quality-value" for="quality" aria-live="polite">85%</output>
-        </div>
-        <p class="setting-hint" id="quality-hint">Quality applies to JPG and WebP only. PNG is always lossless.</p>
-      </div>
-      <div class="setting-group"><label for="bg-color">Background for transparent areas (JPG)</label><input type="color" id="bg-color" value="#ffffff" style="width:100%;height:42px;border:1px solid var(--border);border-radius:10px;padding:3px;background:#fff"><p class="setting-hint">PNG and WebP keep transparency. JPG fills it with this color.</p></div>
-    </div>
+<h2>JPG to WebP Converter</h2>
+<p>Going the other way is useful for websites. WebP files are often smaller than JPG files of similar quality, which can help pages load faster, though the saving depends on the picture. Convert from your original photo if you can, because converting a JPG that was already compressed adds one more round of small changes. A quality of 80 to 90 percent is a good starting point for web use.</p>
 
-    <div class="actions">
-      <button type="button" id="convert-btn" class="btn btn-primary" disabled>Convert Images</button>
-      <button type="button" id="clear-all-btn" class="btn btn-secondary" hidden>Clear All</button>
-    </div>
+<h2>Convert Image to JPG Online: GIF, BMP and SVG</h2>
+<p>The tool also opens GIF, BMP, SVG and, in browsers that support it, AVIF files. Convert an image to JPG and you get a picture that opens everywhere. A GIF uses its first frame, so an animation becomes a still picture. SVG files are drawn at a large size, at least 1024 pixels on the long side, so a PNG made from a logo stays crisp.</p>
 
-    <div id="processing-msg" class="status-msg processing" hidden aria-live="polite">Converting your images...</div>
-    <div id="success-msg" class="status-msg success" hidden aria-live="polite">Images converted successfully.</div>
-    <div id="global-error-msg" class="status-msg error" hidden aria-live="assertive">Something went wrong. Please check your image and try again.</div>
+<h2 id="formats">Which Format Should You Choose?</h2>
+<div class="table-scroll"><table class="data-table">
+<thead><tr><th>Format</th><th>Best for</th><th>See-through areas</th><th>File size</th></tr></thead>
+<tbody>
+<tr><td><strong>JPG</strong></td><td>Photos, forms, email, social networks</td><td>No</td><td>Small</td></tr>
+<tr><td><strong>PNG</strong></td><td>Screenshots, logos, graphics you still want to edit</td><td>Yes</td><td>Large for photos</td></tr>
+<tr><td><strong>WebP</strong></td><td>Websites and apps</td><td>Yes</td><td>Often the smallest</td></tr>
+</tbody></table></div>
+<p>If you are unsure, pick JPG for a photo and PNG for a screenshot. Choose WebP only when you know where the picture will be used, because a few programs and old forms still do not accept it.</p>
 
-    <section id="results-section" hidden aria-labelledby="results-heading">
-      <h2 id="results-heading" class="gradient-text">Converted Images</h2>
-      <div id="results-grid" class="preview-grid" aria-live="polite"></div>
-      <div class="actions">
-        <button type="button" id="zip-btn" class="btn btn-primary">Download All as ZIP</button>
-        <button type="button" id="start-over-btn" class="btn btn-secondary">Start Over</button>
-      </div>
-    </section>
-  </section>
+<h2>Batch Image Converter</h2>
+<p>You do not have to convert pictures one at a time. Add up to 50 files, pick one format and press Convert. Each result gets its own card with the size before and after, the pixel size and a Download button. When you add more than one picture, a ZIP button appears so you can save them all together. If two pictures end up with the same name, the tool adds a number so nothing is overwritten.</p>
 
-  <section class="content">
-<h2 class="gradient-text">Convert Images Between JPG, PNG and WebP</h2>
-<p>Different websites, apps and print services want different image formats. This converter changes the format of your pictures on your own device, so there is no upload, no account and no waiting for a server.</p>
-<figure class="tool-figure"><img src="/images/tools/image-converter.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Preview of the Image Converter tool showing JPG, PNG, WebP and GIF format icons around a drag and drop upload area" title="Image Converter by Working Tools Box"><figcaption>The Image Converter: add pictures, choose JPG, PNG or WebP, download the results.</figcaption></figure>
+<h2>Does Converting Lose Quality?</h2>
+<p>It depends on the formats. PNG is lossless, which means every pixel is kept. JPG and WebP at less than full quality are lossy, which means they remove fine detail to save space. Converting from PNG to JPG therefore changes the picture slightly, and converting a JPG to PNG keeps what is already there without adding anything. Converting a lossy file again and again slowly adds more small changes, so keep your original file and convert from it when you can.</p>
+<div class="callout"><strong>Quick rule:</strong> use the quality slider at 90 percent or more for photos you care about, around 75 to 85 percent for web pictures, and lower only when a small file matters more than detail.</div>
 
-<h2 class="gradient-text">How to Convert an Image</h2>
-<ol class=""><li><strong>Add your images</strong>Select files, drag them in or paste from the clipboard.</li><li><strong>Pick the output format</strong>Choose JPG, PNG or WebP, then set quality and, for JPG, the background color for transparent areas.</li><li><strong>Convert and download</strong>Press Convert Images, then download each file or all of them as a ZIP.</li></ol>
-<h2 class="gradient-text">Which Format Should You Pick?</h2>
-<p><strong>JPG</strong> is the safest choice for photos and works almost everywhere. <strong>PNG</strong> keeps sharp edges, text and transparency without any loss, but files are larger. <strong>WebP</strong> usually gives the smallest file for the same look and also supports transparency, which makes it a good option for websites.</p>
-<p>Converting from a lossy format such as JPG to PNG will not restore detail that was already lost, it only stores the current pixels without further loss. If you need smaller files, convert to WebP or use the Image Compressor afterwards.</p>
-<h2 class="gradient-text">When You Need to Convert</h2><p>Some upload forms accept only JPG, some design tools prefer PNG for transparency, and websites often serve WebP to save bandwidth. Converting also helps when a phone or camera saves pictures in a format your other software does not open. If you need a PDF instead, use the Image to PDF tool linked below.</p><h2 class="gradient-text">Frequently Asked Questions</h2><div class="faq-item"><h3>Which formats can I convert?</h3><div class="faq-answer">You can add JPG, PNG, WebP, GIF and BMP files and convert them to JPG, PNG or WebP. For animated GIFs only the first frame is converted.</div></div><div class="faq-item"><h3>Can I convert JPG to PNG or PNG to JPG?</h3><div class="faq-answer">Yes. Choose the output format you want and press Convert. When a PNG with transparent areas becomes a JPG, the transparent parts are filled with the background color you pick.</div></div><div class="faq-item"><h3>Does converting change the quality?</h3><div class="faq-answer">PNG output is lossless. JPG and WebP are lossy, so use the quality slider: around 85% keeps files small with very little visible change.</div></div><div class="faq-item"><h3>Can I convert many images at once?</h3><div class="faq-answer">Yes, up to 50 images per batch. Each result has its own download button, and there is a ZIP option for the whole set.</div></div><div class="faq-item"><h3>Is the converter free, and are my files uploaded?</h3><div class="faq-answer">It is free with no sign-up. Conversion runs in your browser, so your images are never uploaded.</div></div><div class="faq-item"><h3>When should I use WebP instead of JPG?</h3><div class="faq-answer">WebP is typically smaller at similar quality and supports transparency, and current browsers display it. Use JPG when you need maximum compatibility with older software or upload forms.</div></div><h2 class="gradient-text">More Free Tools You May Need</h2><div class="related"><a href="/tools/image-compressor/"><strong>Image Compressor</strong><span>Make JPG, PNG and WebP files smaller.</span></a><a href="/tools/image-resizer/"><strong>Image Resizer</strong><span>Change image width and height.</span></a><a href="/tools/image-to-pdf/"><strong>Image to PDF</strong><span>Turn pictures into a PDF file.</span></a><a href="/tools/pdf-to-image/"><strong>PDF to Image</strong><span>Save PDF pages as pictures.</span></a><a href="/tools/favicon-generator/"><strong>Favicon Generator</strong><span>Make a site icon from any image.</span></a><a href="/tools/image-background-remover/"><strong>Image Background Remover</strong><span>Cut out the background of a photo.</span></a></div></section>
+<h2>Tips for Better Results</h2>
+<ul>
+<li>Convert from the original file whenever you have it.</li>
+<li>Use PNG for screenshots with text, because JPG can make letters look fuzzy.</li>
+<li>Use JPG for photos that you will upload to a form or send by email.</li>
+<li>If the file is still too big, shrink it afterwards with the <a href="/tools/image-compressor/">Image Compressor</a>.</li>
+<li>If you need a different width and height, use the <a href="/tools/image-resizer/">Image Resizer</a> first or afterwards.</li>
+</ul>
+
+<h2>Common Problems and Quick Fixes</h2>
+<ul>
+<li><strong>A picture was skipped.</strong> It may be damaged, over 40 MB, or in a format your browser cannot open, such as HEIC.</li>
+<li><strong>The background turned white.</strong> You converted a see-through picture to JPG. Choose PNG or WebP, or pick another background colour in More options.</li>
+<li><strong>WebP does not work.</strong> A very old browser cannot save WebP. Try Chrome, Edge or Firefox.</li>
+<li><strong>The result looks soft.</strong> Raise the quality slider, or convert from the original file.</li>
+</ul>
+
+<h2>Is It Safe to Convert Pictures Here?</h2>
+<p>Yes. Your pictures are processed by your own browser and are not uploaded to our servers. When you close or refresh the page, they are gone from the tool. As with any personal document, delete downloads you no longer need.</p>
+
+<h2 id="faq">Frequently Asked Questions</h2>
+<div class="faq-item"><h3>How do I convert JPG to PNG online?</h3><p>Add your JPG files, tap the PNG button and press Convert. The PNG files appear with a Download button, and a ZIP button if you added more than one picture. The work happens in your browser, so nothing is uploaded.</p></div><div class="faq-item"><h3>How do I convert PNG to JPG without losing quality?</h3><p>Choose JPG and keep the quality slider high, around 90 to 100 percent. JPG is a lossy format, so a tiny amount of detail is always changed, but at high quality the difference is very hard to see. See-through areas of a PNG are filled with the background colour you choose, white by default.</p></div><div class="faq-item"><h3>How can I convert WebP to JPG or PNG?</h3><p>Add the WebP files, choose JPG or PNG and press Convert. JPG is the best choice when a form, an old program or a phone gallery will not open WebP. PNG is better when you need to keep see-through areas.</p></div><div class="faq-item"><h3>Which is better, JPG, PNG or WebP?</h3><p>JPG is the safe choice for photos and for upload forms. PNG suits screenshots, logos and anything with see-through areas. WebP is usually the smallest, which helps websites load faster, but a few older programs still cannot open it.</p></div><div class="faq-item"><h3>Can I convert many images at once?</h3><p>Yes. You can add up to 50 pictures, choose one format for all of them and download every result in a single ZIP file.</p></div><div class="faq-item"><h3>Does converting change the size of the picture in pixels?</h3><p>No. The width and height stay the same, except for SVG files, which are drawn at a large size so they stay sharp. To change the pixel size, use the Image Resizer.</p></div><div class="faq-item"><h3>Are my pictures uploaded to a server?</h3><p>No. Every conversion is done by your own browser. Your pictures are not sent to our servers and nothing is stored.</p></div><div class="faq-item"><h3>Why is my PNG bigger than the JPG?</h3><p>PNG keeps every pixel exactly, so photos make large files. JPG and WebP remove detail you are unlikely to notice, so they are much smaller for photographs.</p></div><div class="faq-item"><h3>Can I convert HEIC photos from an iPhone?</h3><p>Not here. Browsers such as Chrome cannot open HEIC. On an iPhone, set the camera format to Most Compatible, or share the photo as a JPG, and then add it.</p></div><div class="faq-item"><h3>Does it work on a phone?</h3><p>Yes. The buttons and previews are made for touch screens, and the tool works in Chrome, Safari, Firefox and Edge on Android, iPhone and computers.</p></div>
+
+<h2>More Free Tools You May Need</h2>
+<div class="related"><a href="/tools/image-resizer/"><strong>Image Resizer</strong><span>Change width and height in pixels, cm or percent.</span></a><a href="/tools/image-compressor/"><strong>Image Compressor</strong><span>Reduce a photo to 20KB, 50KB or 100KB.</span></a><a href="/tools/image-to-pdf/"><strong>Image to PDF</strong><span>Turn pictures into one PDF.</span></a><a href="/tools/image-cropper/"><strong>Image Cropper</strong><span>Crop to passport size or exact pixels.</span></a><a href="/tools/image-background-remover/"><strong>Image Background Remover</strong><span>Cut out the background of a photo.</span></a><a href="/tools/favicon-generator/"><strong>Favicon Generator</strong><span>Make icons for your website.</span></a></div>
+
+</div></article>
 </main>
 <div id="site-footer"></div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js" defer></script>
-<script>
-(function(){
-  "use strict";
-
-  /* ---------- Constants ---------- */
-  var MAX_FILES = 50;
-  var ACCEPTED_MIME = ["image/jpeg","image/png","image/webp","image/gif","image/bmp"];
-  var ACCEPTED_EXT = [".jpg",".jpeg",".png",".webp",".gif",".bmp"];
-  var MIME_BY_FORMAT = {jpg:"image/jpeg", png:"image/png", webp:"image/webp"};
-  var EXT_BY_FORMAT = {jpg:"jpg", png:"png", webp:"webp"};
-
-  /* ---------- State ---------- */
-  var items = [];        // {id, file, name, size, url, status}
-  var results = [];      // {id, sourceName, page, format, url, size, status}
-  var nextId = 1;
-
-  /* ---------- DOM ---------- */
-  var uploadArea = document.getElementById("upload-area");
-  var selectBtn = document.getElementById("select-btn");
-  var fileInput = document.getElementById("file-input");
-  var errorRegion = document.getElementById("error-region");
-  var previewList = document.getElementById("preview-list");
-  var settingsEl = document.getElementById("settings");
-  var settingsHeading = document.getElementById("settings-heading");
-  var outputFormatEl = document.getElementById("output-format");
-  var qualityEl = document.getElementById("quality");
-  var qualityValueEl = document.getElementById("quality-value");
-  var convertBtn = document.getElementById("convert-btn");
-  var clearAllBtn = document.getElementById("clear-all-btn");
-  var processingMsg = document.getElementById("processing-msg");
-  var successMsg = document.getElementById("success-msg");
-  var globalErrorMsg = document.getElementById("global-error-msg");
-  var resultsSection = document.getElementById("results-section");
-  var resultsGrid = document.getElementById("results-grid");
-  var startOverBtn = document.getElementById("start-over-btn");
-
-  /* ---------- Helpers ---------- */
-  function formatBytes(bytes){
-    if(bytes === 0) return "0 KB";
-    var kb = bytes / 1024;
-    if(kb < 1024) return kb.toFixed(kb < 10 ? 2 : 1) + " KB";
-    return (kb/1024).toFixed(2) + " MB";
-  }
-
-  function showError(msg){
-    errorRegion.textContent = msg;
-    errorRegion.hidden = false;
-  }
-  function clearError(){
-    errorRegion.hidden = true;
-    errorRegion.textContent = "";
-  }
-
-  function isAcceptedFile(file){
-    if(ACCEPTED_MIME.indexOf(file.type) !== -1) return true;
-    var name = file.name.toLowerCase();
-    for(var i=0;i<ACCEPTED_EXT.length;i++){
-      if(name.endsWith(ACCEPTED_EXT[i])) return true;
-    }
-    return false;
-  }
-
-  function baseName(name){
-    var idx = name.lastIndexOf(".");
-    return idx > 0 ? name.substring(0, idx) : name;
-  }
-
-  function sanitizeName(name){
-    return name.replace(/[<>:"/\\|?*\x00-\x1F]/g, "_");
-  }
-
-  /* ---------- Rendering ---------- */
-  function renderPreviews(){
-    previewList.innerHTML = "";
-    items.forEach(function(item){
-      var card = document.createElement("div");
-      card.className = "preview-card";
-
-      var img = document.createElement("img");
-      img.className = "preview-thumb";
-      img.src = item.url;
-      img.alt = "Preview of " + item.name;
-      card.appendChild(img);
-
-      var nameEl = document.createElement("p");
-      nameEl.className = "preview-name";
-      nameEl.textContent = item.name;
-      card.appendChild(nameEl);
-
-      var sizeEl = document.createElement("p");
-      sizeEl.className = "preview-size";
-      sizeEl.textContent = formatBytes(item.size);
-      card.appendChild(sizeEl);
-
-      var removeBtn = document.createElement("button");
-      removeBtn.type = "button";
-      removeBtn.className = "btn btn-danger-outline";
-      removeBtn.textContent = "Remove";
-      removeBtn.setAttribute("aria-label", "Remove " + item.name);
-      removeBtn.addEventListener("click", function(){ removeItem(item.id); });
-      card.appendChild(removeBtn);
-
-      previewList.appendChild(card);
-    });
-
-    var hasItems = items.length > 0;
-    settingsEl.hidden = !hasItems;
-    settingsHeading.hidden = !hasItems;
-    clearAllBtn.hidden = !hasItems;
-    convertBtn.disabled = !hasItems;
-  }
-
-  function renderResults(){
-    resultsGrid.innerHTML = "";
-    results.forEach(function(r){
-      var card = document.createElement("div");
-      card.className = "preview-card" + (r.status === "error" ? " errored" : "");
-
-      if(r.status === "done"){
-        var img = document.createElement("img");
-        img.className = "preview-thumb";
-        img.src = r.url;
-        img.alt = "Converted preview of " + r.downloadName;
-        card.appendChild(img);
-      } else {
-        var placeholder = document.createElement("div");
-        placeholder.className = "preview-thumb";
-        placeholder.setAttribute("role","img");
-        placeholder.setAttribute("aria-label","Conversion failed for " + r.sourceName);
-        card.appendChild(placeholder);
-      }
-
-      var nameEl = document.createElement("p");
-      nameEl.className = "preview-name";
-      nameEl.textContent = r.status === "done" ? r.downloadName : r.sourceName;
-      card.appendChild(nameEl);
-
-      if(r.status === "done"){
-        var sizeEl = document.createElement("p");
-        sizeEl.className = "preview-size";
-        sizeEl.textContent = formatBytes(r.size);
-        card.appendChild(sizeEl);
-
-        var statusEl = document.createElement("p");
-        statusEl.className = "preview-status ok";
-        statusEl.textContent = "Converted";
-        card.appendChild(statusEl);
-
-        var downloadLink = document.createElement("a");
-        downloadLink.className = "btn btn-primary";
-        downloadLink.style.width = "100%";
-        downloadLink.href = r.url;
-        downloadLink.download = r.downloadName;
-        downloadLink.textContent = "Download";
-        card.appendChild(downloadLink);
-      } else {
-        var statusElF = document.createElement("p");
-        statusElF.className = "preview-status fail";
-        statusElF.textContent = "Failed: " + r.error;
-        card.appendChild(statusElF);
-      }
-
-      resultsGrid.appendChild(card);
-    });
-    resultsSection.hidden = results.length === 0;
-  }
-
-  /* ---------- File handling ---------- */
-  function addFiles(fileList){
-    clearError();
-    var incoming = Array.prototype.slice.call(fileList);
-    if(incoming.length === 0) return;
-
-    var accepted = [];
-    var rejectedNames = [];
-    incoming.forEach(function(f){
-      if(isAcceptedFile(f)) accepted.push(f);
-      else rejectedNames.push(f.name);
-    });
-
-    var remainingSlots = MAX_FILES - items.length;
-    var overflow = 0;
-    if(accepted.length > remainingSlots){
-      overflow = accepted.length - remainingSlots;
-      accepted = accepted.slice(0, Math.max(remainingSlots, 0));
-    }
-
-    accepted.forEach(function(f){
-      var url = URL.createObjectURL(f);
-      items.push({
-        id: nextId++,
-        file: f,
-        name: f.name,
-        size: f.size,
-        url: url
-      });
-    });
-
-    var messages = [];
-    if(rejectedNames.length > 0){
-      messages.push("Unsupported file" + (rejectedNames.length > 1 ? "s" : "") + " skipped (only JPG, PNG, WebP, GIF and BMP are supported): " + rejectedNames.join(", ") + ".");
-    }
-    if(overflow > 0){
-      messages.push("You can upload up to " + MAX_FILES + " images. " + overflow + " file" + (overflow > 1 ? "s were" : " was") + " not added.");
-    }
-    if(messages.length > 0) showError(messages.join(" "));
-
-    // reset result state whenever new files are added
-    if(results.length){
-      revokeResultUrls();
-      results = [];
-      renderResults();
-      hideStatusMessages();
-    }
-
-    renderPreviews();
-    fileInput.value = "";
-  }
-
-  function removeItem(id){
-    var idx = items.findIndex(function(it){ return it.id === id; });
-    if(idx === -1) return;
-    URL.revokeObjectURL(items[idx].url);
-    items.splice(idx, 1);
-    renderPreviews();
-  }
-
-  function clearAll(){
-    items.forEach(function(it){ URL.revokeObjectURL(it.url); });
-    items = [];
-    clearError();
-    renderPreviews();
-  }
-
-  function revokeResultUrls(){
-    results.forEach(function(r){ if(r.url) URL.revokeObjectURL(r.url); });
-  }
-
-  function hideStatusMessages(){
-    processingMsg.hidden = true;
-    successMsg.hidden = true;
-    globalErrorMsg.hidden = true;
-  }
-
-  function startOver(){
-    items.forEach(function(it){ URL.revokeObjectURL(it.url); });
-    items = [];
-    revokeResultUrls();
-    results = [];
-    clearError();
-    hideStatusMessages();
-    outputFormatEl.value = "jpg";
-    qualityEl.value = 85;
-    qualityValueEl.textContent = "85%";
-    fileInput.value = "";
-    renderPreviews();
-    renderResults();
-    uploadArea.focus();
-  }
-
-  /* ---------- Conversion ---------- */
-  function loadImageElement(url){
-    return new Promise(function(resolve, reject){
-      var img = new Image();
-      img.onload = function(){ resolve(img); };
-      img.onerror = function(){ reject(new Error("Unable to read image data")); };
-      img.src = url;
-    });
-  }
-
-  function canvasToBlobAsync(canvas, mime, quality){
-    return new Promise(function(resolve, reject){
-      canvas.toBlob(function(blob){
-        if(blob) resolve(blob);
-        else reject(new Error("Encoding failed"));
-      }, mime, quality);
-    });
-  }
-
-  function convertOneItem(item, format, qualityFraction){
-    var mime = MIME_BY_FORMAT[format];
-    return loadImageElement(item.url).then(function(img){
-      var canvas = document.createElement("canvas");
-      canvas.width = img.naturalWidth || img.width;
-      canvas.height = img.naturalHeight || img.height;
-      var ctx = canvas.getContext("2d");
-      if(format === "jpg"){
-        ctx.fillStyle = document.getElementById("bg-color").value || "#FFFFFF";
-        ctx.fillRect(0, 0, canvas.width, canvas.height);
-      }
-      ctx.drawImage(img, 0, 0);
-      var useQuality = (format === "jpg" || format === "webp") ? qualityFraction : undefined;
-      return canvasToBlobAsync(canvas, mime, useQuality);
-    });
-  }
-
-  function convertAll(){
-    if(items.length === 0) return;
-    clearError();
-    hideStatusMessages();
-    convertBtn.disabled = true;
-    clearAllBtn.disabled = true;
-    processingMsg.hidden = false;
-
-    revokeResultUrls();
-    results = [];
-
-    var format = outputFormatEl.value;
-    var qualityFraction = Math.min(100, Math.max(10, parseInt(qualityEl.value, 10))) / 100;
-    var ext = EXT_BY_FORMAT[format];
-
-    var chain = Promise.resolve();
-    items.forEach(function(item){
-      chain = chain.then(function(){
-        return convertOneItem(item, format, qualityFraction).then(function(blob){
-          results.push({
-            sourceName: item.name,
-            downloadName: sanitizeName(baseName(item.name)) + "." + ext,
-            url: URL.createObjectURL(blob),
-            size: blob.size,
-            status: "done"
-          });
-        }).catch(function(err){
-          results.push({
-            sourceName: item.name,
-            downloadName: item.name,
-            error: (err && err.message) ? err.message : "Conversion failed",
-            status: "error"
-          });
-        });
-      });
-    });
-
-    chain.then(function(){
-      processingMsg.hidden = true;
-      convertBtn.disabled = false;
-      clearAllBtn.disabled = false;
-      renderResults();
-      var anyFailed = results.some(function(r){ return r.status === "error"; });
-      var anySucceeded = results.some(function(r){ return r.status === "done"; });
-      if(anySucceeded && !anyFailed){
-        successMsg.hidden = false;
-      } else if(!anySucceeded){
-        globalErrorMsg.hidden = false;
-      } else {
-        successMsg.hidden = false;
-      }
-    }).catch(function(){
-      processingMsg.hidden = true;
-      convertBtn.disabled = false;
-      clearAllBtn.disabled = false;
-      globalErrorMsg.hidden = false;
-    });
-  }
-
-  /* ---------- Events ---------- */
-  selectBtn.addEventListener("click", function(){ fileInput.click(); });
-  uploadArea.addEventListener("click", function(e){
-    if(e.target === selectBtn) return;
-    fileInput.click();
-  });
-  uploadArea.addEventListener("keydown", function(e){
-    if(e.key === "Enter" || e.key === " "){
-      e.preventDefault();
-      fileInput.click();
-    }
-  });
-  fileInput.addEventListener("change", function(e){ addFiles(e.target.files); });
-
-  ["dragenter","dragover"].forEach(function(evt){
-    uploadArea.addEventListener(evt, function(e){
-      e.preventDefault();
-      e.stopPropagation();
-      uploadArea.classList.add("dragover");
-    });
-  });
-  ["dragleave","drop"].forEach(function(evt){
-    uploadArea.addEventListener(evt, function(e){
-      e.preventDefault();
-      e.stopPropagation();
-      uploadArea.classList.remove("dragover");
-    });
-  });
-  uploadArea.addEventListener("drop", function(e){
-    if(e.dataTransfer && e.dataTransfer.files) addFiles(e.dataTransfer.files);
-  });
-
-  qualityEl.addEventListener("input", function(){
-    qualityValueEl.textContent = qualityEl.value + "%";
-  });
-
-  convertBtn.addEventListener("click", convertAll);
-  clearAllBtn.addEventListener("click", clearAll);
-  startOverBtn.addEventListener("click", startOver);
-
-  window.addEventListener("beforeunload", function(){
-    items.forEach(function(it){ URL.revokeObjectURL(it.url); });
-    revokeResultUrls();
-  });
-
-  var zipBtn = document.getElementById("zip-btn");
-  zipBtn.addEventListener("click", function(){
-    var done = results.filter(function(r){ return r.status === "done"; });
-    if(!done.length) return;
-    if(typeof JSZip === "undefined"){ globalErrorMsg.hidden = false; return; }
-    zipBtn.disabled = true;
-    var label = zipBtn.textContent;
-    zipBtn.textContent = "Preparing ZIP...";
-    var zip = new JSZip(), used = {};
-    Promise.all(done.map(function(r){
-      return fetch(r.url).then(function(x){ return x.blob(); }).then(function(b){
-        var base = r.downloadName, n = base;
-        if(used[base] !== undefined){ used[base]++; var d = base.lastIndexOf("."); n = base.slice(0,d) + "_" + used[base] + base.slice(d); }
-        else used[base] = 0;
-        zip.file(n, b);
-      });
-    })).then(function(){ return zip.generateAsync({type:"blob"}); }).then(function(blob){
-      var u = URL.createObjectURL(blob), a = document.createElement("a");
-      a.href = u; a.download = "converted-images.zip";
-      document.body.appendChild(a); a.click(); a.remove();
-      setTimeout(function(){ URL.revokeObjectURL(u); }, 1500);
-    }).catch(function(){ globalErrorMsg.hidden = false; }).then(function(){ zipBtn.disabled = false; zipBtn.textContent = label; });
-  });
-  document.addEventListener("paste", function(e){
-    var f = e.clipboardData ? Array.prototype.slice.call(e.clipboardData.files) : [];
-    if(f.length) addFiles(f);
-  });
-
-  renderPreviews();
-})();
-</script>
+<script src="/assets/js/image-converter.js" defer></script>
 <script src="/shared/shared.js" defer></script>
 </body>
 </html>
