@@ -2,835 +2,151 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Free Image EXIF &amp; Metadata Viewer | Working Tools Box</title>
-<meta name="description" content="View EXIF data and GPS location from your photos for free. Check up to 50 images, copy or export the details, and remove metadata. Runs in your browser.">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#7c3aed">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Online EXIF Viewer – Check Photo Metadata and GPS</title>
+<meta name="description" content="Free online EXIF viewer: check photo metadata, camera settings and GPS location, and remove it in one click. Runs in your browser. No upload, no sign-up.">
 <link rel="canonical" href="https://wtoolsbox.com/tools/image-exif-viewer/">
-
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#2f8bf7">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Free Image EXIF &amp; Metadata Viewer | Working Tools Box">
-<meta property="og:description" content="View EXIF data and GPS location from your photos for free. Check up to 50 images, copy or export the details, and remove metadata. Runs in your browser.">
+<meta property="og:title" content="Free Online EXIF Viewer – Check Photo Metadata and GPS">
+<meta property="og:description" content="Free online EXIF viewer: check photo metadata, camera settings and GPS location, and remove it in one click. Runs in your browser. No upload, no sign-up.">
 <meta property="og:url" content="https://wtoolsbox.com/tools/image-exif-viewer/">
-<meta property="og:site_name" content="Working Tools Box">
-<meta property="og:image" content="https://wtoolsbox.com/images/tools/image-exif-viewer-og.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="800">
-<meta property="og:image:alt" content="EXIF Viewer banner showing a photo, its camera details and an upload area.">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Free Image EXIF &amp; Metadata Viewer | Working Tools Box">
-<meta name="twitter:description" content="View EXIF data and GPS location from your photos for free. Check up to 50 images, copy or export the details, and remove metadata. Runs in your browser.">
-<meta name="twitter:image" content="https://wtoolsbox.com/images/tools/image-exif-viewer-og.jpg">
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebApplication",
-  "name": "Image Metadata & EXIF Viewer",
-  "url": "https://wtoolsbox.com/tools/image-exif-viewer/",
-  "applicationCategory": "MultimediaApplication",
-  "operatingSystem": "Any",
-  "description": "Reads EXIF metadata such as camera settings, date taken and GPS location from photos, and removes metadata, entirely in the browser.",
-  "image": "https://wtoolsbox.com/images/tools/image-exif-viewer-og.jpg",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Is my photo uploaded to a server?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. The metadata is read entirely in your browser with JavaScript, and the image itself is never uploaded anywhere."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Why does my photo show no metadata?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Many apps and social networks remove EXIF data when a photo is saved or shared, and screenshots usually have none. An empty result is common and does not mean the tool failed."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can this tool read GPS location from a photo?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, if the photo still has GPS data. It shows latitude and longitude with links to open the place on a map."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does it work with PNG and WebP files?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "You can add them and see basic file details, but EXIF is mainly a JPEG feature, so PNG and WebP files rarely contain camera data."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do I remove metadata from a photo?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Choose a photo and press Remove Metadata and Download, or use the ZIP button for the whole list. The picture is redrawn without EXIF or GPS data and saved as a new file. Your original is not changed."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is this tool free?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. It is free to use with no sign-up, because all the work happens on your own device."
-      }
-    }
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Working Tools Box",
-      "item": "https://wtoolsbox.com/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Image Metadata & EXIF Viewer",
-      "item": "https://wtoolsbox.com/tools/image-exif-viewer/"
-    }
-  ]
-}
-</script>
-
-<style>
-*{box-sizing:border-box}
-:root{--purple:#7c3aed;--pink:#ec4899;--blue:#2563eb;--bg:#fbfbfd;--border:#e6e4ee;--text:#1c1b26;--muted:#625f70;--soft:#fbf9ff;--error:#b3261e;--success:#0f7a45;--focus:#4338ca;--radius:16px;--shadow:0 4px 24px rgba(40,20,80,0.06)}
-[hidden]{display:none!important}
-body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6;overflow-x:hidden}
-img{max-width:100%}
-.container{width:min(1100px,calc(100% - 32px));margin:auto}
-.grad-text{background:linear-gradient(90deg,var(--purple),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero{text-align:center;padding:44px 0 20px}
-.hero h1{font-size:clamp(28px,5vw,42px);margin:0 0 12px;font-weight:800;line-height:1.2}
-.hero p{color:var(--muted);max-width:680px;margin:auto}
-.notice{background:#f0fdf4;border:1px solid #bbf7d0;color:#166534;border-radius:12px;padding:12px 18px;font-size:.9rem;margin:20px 0}
-.warn{background:#fff7ed;border:1px solid #fed7aa;color:#9a3412;border-radius:12px;padding:12px 16px;font-size:.9rem;margin-bottom:14px}
-.tool{margin:15px auto 40px;border:1px solid var(--border);border-radius:20px;padding:26px;background:#fff;box-shadow:var(--shadow)}
-.upload{border:2px dashed #d6cff5;border-radius:var(--radius);padding:38px 18px;text-align:center;background:var(--soft);cursor:pointer;transition:border-color .15s,background .15s}
-.upload:hover,.upload.dragover{border-color:var(--purple);background:#f5f0ff}
-.upload svg{width:48px;height:48px;margin:0 auto 12px;color:var(--purple);display:block}
-.upload .u-title{font-weight:700;margin:0 0 12px}
-.upload .u-sub{font-size:12.5px;color:var(--muted);margin:14px 0 0}
-input[type=file]{display:none}
-.button{border:2px solid transparent;border-radius:12px;padding:11px 20px;font-weight:700;cursor:pointer;font-size:14.5px;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:inherit;transition:transform .12s,opacity .12s,background .12s}
-.button:active:not(:disabled){transform:translateY(1px)}
-.primary{background:linear-gradient(90deg,var(--blue),var(--purple));color:#fff}
-.primary:hover:not(:disabled){opacity:.92}
-.secondary{background:#fff;color:#4c1d95;border-color:#cabdf7}
-.secondary:hover:not(:disabled){background:#f8f6ff}
-.button:disabled{opacity:.5;cursor:not-allowed}
-.button.block{width:100%}
-.button.small{padding:7px 12px;font-size:13px;border-radius:10px}
-.button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
-.stack{display:flex;flex-direction:column;gap:10px}
-.row{display:flex;flex-wrap:wrap;gap:10px}
-.status{margin-top:14px;font-size:14px;color:var(--muted);min-height:1.2em}
-.status.error{color:var(--error);font-weight:600}
-.status.ok{color:var(--success);font-weight:600}
-.grid2{display:grid;gap:22px;align-items:start}
-.grid2>*{min-width:0}
-.panel{border:1px solid var(--border);border-radius:14px;padding:16px;background:#fff}
-.panel h2,.panel h3{margin:0 0 12px;font-size:1rem;font-weight:800}
-.field{margin-bottom:14px}
-.field label,.field .lbl{display:block;font-size:13px;font-weight:700;margin-bottom:6px}
-.field-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-select,input[type=number],input[type=search]{width:100%;padding:10px 11px;border:1.5px solid #d1d5db;border-radius:10px;font-size:14.5px;font-family:inherit;color:var(--text);background:#fff}
-select:focus,input[type=number]:focus,input[type=search]:focus{border-color:var(--purple)}
-input[type=color]{width:100%;height:42px;padding:3px;border:1.5px solid #d1d5db;border-radius:10px;background:#fff;cursor:pointer}
-input[type=range]{width:100%;accent-color:var(--purple);cursor:pointer}
-.check{display:flex;align-items:center;gap:10px;margin-bottom:14px}
-.check input{width:19px;height:19px;accent-color:var(--purple);cursor:pointer}
-.check label{font-weight:600;font-size:14px;cursor:pointer}
-.hint{font-size:12.5px;color:var(--muted);margin:6px 0 0}
-.content{padding:0 0 55px}
-.content h2{font-size:1.4rem;margin:36px 0 10px;font-weight:800;line-height:1.3}
-.content h3{font-size:1.05rem;margin:0 0 6px}
-.content p,.content li{color:#3c3a46}
-.content a{color:#5b21b6;font-weight:600}
-.content ul{padding-left:20px}
-.steps{counter-reset:s;list-style:none;padding:0!important;margin:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
-.steps li{counter-increment:s;background:var(--soft);border:1px solid var(--border);border-radius:14px;padding:18px}
-.steps li::before{content:counter(s);display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:linear-gradient(90deg,var(--blue),var(--purple));color:#fff;font-weight:800;font-size:.9rem;margin-bottom:8px}
-.steps h3{margin:0 0 4px}
-.steps p{margin:0;font-size:.93rem}
-.related{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
-.related a{display:block;border:1px solid var(--border);border-radius:12px;padding:14px 16px;background:#fff;text-decoration:none;color:var(--text);font-weight:700}
-.related a span{display:block;font-weight:400;font-size:.88rem;color:var(--muted);margin-top:2px}
-.related a:hover{border-color:var(--purple)}
-.faq-item{border:1px solid var(--border);border-radius:12px;padding:14px 18px;margin-bottom:12px;background:#fff}
-.faq-item h3{margin:0 0 6px;font-size:1rem}
-.faq-item p{margin:0}
-.size-table{width:100%;border-collapse:collapse;font-size:.93rem;margin:8px 0}
-.size-table th,.size-table td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--border)}
-.size-table th{background:var(--soft);font-weight:800}
-.table-scroll{overflow-x:auto}
-.hidden{display:none!important}
-.button,.chip,select,input[type=number],input[type=search]{min-height:42px}
-.button,.chip,.upload{touch-action:manipulation}
-.tool-figure{margin:22px auto;max-width:760px}
-.tool-figure img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--border);background:var(--soft)}
-.tool-figure figcaption{font-size:.85rem;color:var(--muted);margin-top:8px;text-align:center}
-.flist{display:flex;flex-direction:column;gap:8px;max-height:340px;overflow-y:auto;margin:10px 0;padding:2px}
-.li{display:flex;align-items:stretch;border:1.5px solid var(--border);border-radius:12px;background:#fff;overflow:hidden}
-.li.sel{border-color:var(--purple);background:#faf7ff}
-.li-main{flex:1;min-width:0;display:flex;align-items:center;gap:10px;padding:8px;border:0;background:none;cursor:pointer;text-align:left;font-family:inherit;color:var(--text);min-height:56px}
-.li-main img{width:44px;height:44px;border-radius:8px;object-fit:cover;background:#f1eefb;flex:0 0 auto}
-.li-text{min-width:0;display:flex;flex-direction:column}
-.li-name{font-weight:700;font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.li-sub{font-size:12px;color:var(--muted)}
-.li-sub.ok{color:var(--success);font-weight:600}
-.li-sub.err{color:var(--error);font-weight:600}
-.li-act{display:flex;align-items:center;gap:4px;padding:0 6px}
-.li-btn{min-width:40px;min-height:40px;border:1px solid var(--border);background:#fff;border-radius:10px;cursor:pointer;font-weight:700;font-size:12px;color:#4c1d95;font-family:inherit;touch-action:manipulation}
-.li-btn:hover{background:#f8f6ff}
-.seg{display:flex;gap:6px;margin-bottom:14px}
-.seg button{flex:1;min-height:42px;border:1.5px solid #cabdf7;background:#fff;color:#4c1d95;border-radius:10px;font-weight:700;font-family:inherit;cursor:pointer;touch-action:manipulation}
-.seg button[aria-pressed="true"]{background:linear-gradient(90deg,var(--blue),var(--purple));color:#fff;border-color:transparent}
-.bar{height:8px;border-radius:99px;background:#ece8f8;overflow:hidden;margin-top:10px}
-.bar>i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--purple));transition:width .15s}
-@media(max-width:640px){.tool{padding:18px}.upload{padding:26px 14px}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-
-.site-header{border-bottom:1px solid var(--border);background:#fff;position:sticky;top:0;z-index:10}
-.nav{height:64px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
-.brand{font-weight:800;text-decoration:none;font-size:19px}
-.nav nav{display:flex;gap:20px;flex-wrap:wrap}
-.nav nav a{color:var(--text);text-decoration:none;font-weight:600;font-size:14px}
-.nav nav a:hover{color:var(--purple)}
-.site-footer{border-top:1px solid var(--border);padding:28px 0;color:var(--muted);font-size:14px}
-.footer-inner{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
-.footer-inner nav{display:flex;gap:20px}
-.footer-inner nav a{color:var(--muted);text-decoration:none;font-weight:600}
-.footer-inner nav a:hover{color:var(--purple)}
-
-.grid2{grid-template-columns:320px minmax(0,1fr)}
-.preview-img{width:100%;border-radius:14px;border:1px solid var(--border);display:block;max-height:300px;object-fit:contain;background:#f8fafc}
-.file-meta{font-size:12.5px;color:var(--muted);margin:8px 0 14px;word-break:break-word}
-.filter-row{margin-bottom:14px}
-.meta-section{border:1px solid var(--border);border-radius:12px;margin-bottom:14px;overflow:hidden}
-.meta-section h3{margin:0;padding:12px 16px;background:var(--soft);font-size:14px;font-weight:800;color:var(--purple)}
-table.meta-table{width:100%;border-collapse:collapse}
-table.meta-table tr{border-top:1px solid var(--border)}
-table.meta-table tr:first-child{border-top:none}
-table.meta-table td{padding:9px 16px;font-size:13.5px;vertical-align:top}
-table.meta-table td:first-child{color:var(--muted);font-weight:600;width:42%}
-table.meta-table td:last-child{word-break:break-word}
-.gps-link{display:inline-block;color:var(--purple);font-weight:700;text-decoration:none;margin-right:14px;padding:4px 0}
-.gps-link:hover{text-decoration:underline}
-.gps-badge{color:#9a3412;font-weight:700}
-@media(max-width:800px){.grid2{grid-template-columns:minmax(0,1fr)}}
-</style>
+<meta property="og:site_name" content="WToolsBox">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Free Online EXIF Viewer – Check Photo Metadata and GPS">
+<meta name="twitter:description" content="Free online EXIF viewer: check photo metadata, camera settings and GPS location, and remove it in one click. Runs in your browser. No upload, no sign-up.">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "EXIF Viewer", "url": "https://wtoolsbox.com/tools/image-exif-viewer/", "applicationCategory": "MultimediaApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Read EXIF, GPS, XMP and IPTC metadata from JPG, PNG, WebP and TIFF photos in your browser, check privacy risks and save a clean copy without metadata."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I check the metadata of a photo?", "acceptedAnswer": {"@type": "Answer", "text": "Tap Select a Photo and choose your picture. The report appears right away, with the camera, the date, the settings, the location if there is one, and a privacy check at the top. Nothing is uploaded, because your browser reads the file on your own device."}}, {"@type": "Question", "name": "Does my photo have a GPS location?", "acceptedAnswer": {"@type": "Answer", "text": "Look at the Location card and the Location (GPS) table. If you see a latitude and a longitude, the photo contains the place where it was taken. If the card says No GPS found, the file has no location. Location is often missing when location services were off, or when the picture is a screenshot or was saved by an app that removes it."}}, {"@type": "Question", "name": "How can I see the GPS coordinates of a photo?", "acceptedAnswer": {"@type": "Answer", "text": "If the photo has them, the Location (GPS) table shows the latitude and longitude in degrees and in decimal form, and sometimes the altitude and the time. Two buttons open the spot in Google Maps or OpenStreetMap. Those buttons open another website, so only use them if you are happy to share the coordinates with it."}}, {"@type": "Question", "name": "How do I remove EXIF data from a photo?", "acceptedAnswer": {"@type": "Answer", "text": "Press Remove all metadata and save a clean copy. For a normal JPG the metadata is cut out of the file and the picture itself is not touched. For other cases the picture is saved again without metadata. The tool then checks the new file and tells you if anything remains."}}, {"@type": "Question", "name": "Does removing EXIF data change the picture?", "acceptedAnswer": {"@type": "Answer", "text": "For most JPG files, no. The pixels stay exactly the same. A photo that depends on a rotation tag, or a PNG or WebP file, is saved again, so it can differ very slightly, and the rotation is built into the picture."}}, {"@type": "Question", "name": "What does the Warning in the privacy check mean?", "acceptedAnswer": {"@type": "Answer", "text": "It means the file contains details that identify a place or a device, such as GPS coordinates, a camera serial number or the owner name. Remove them before you post or send the original file. Notice means smaller details such as a phone model or the date were found."}}, {"@type": "Question", "name": "Why does my photo show no metadata?", "acceptedAnswer": {"@type": "Answer", "text": "Some phones, apps and websites remove metadata when a picture is saved, edited, screenshotted or shared. A viewer can only show what is still inside the file, so an empty report does not prove the original never had any."}}, {"@type": "Question", "name": "Can EXIF data be wrong or edited?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A camera clock can be set wrong, and software can change or add tags. Treat EXIF as useful context, not as proof of when or where a photo was taken."}}, {"@type": "Question", "name": "Are my photos uploaded to a server?", "acceptedAnswer": {"@type": "Answer", "text": "No. The file is read by your own browser and is not sent to our servers. Nothing is stored. The only time anything leaves the page is if you click a map button, which opens a different website."}}, {"@type": "Question", "name": "Which file types can I check?", "acceptedAnswer": {"@type": "Answer", "text": "JPG, PNG, WebP and TIFF files. HEIC and HEIF photos from some iPhones cannot be read here. Share the photo as a JPG and try again."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "WToolsBox", "item": "https://wtoolsbox.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://wtoolsbox.com/tools/"}, {"@type": "ListItem", "position": 3, "name": "EXIF Viewer", "item": "https://wtoolsbox.com/tools/image-exif-viewer/"}]}</script>
 </head>
 <body>
-
+<a class="skip-link" href="#tool">Skip to the tool</a>
 <div id="site-header"></div>
+<main class="container">
+<section class="hero compact">
+<h1><span class="blue-text">Free Online EXIF Viewer: Check Photo Metadata and GPS</span></h1>
+<p>See the camera, date and location hidden in a photo, then remove it. Your photo stays on your device.</p>
+<div class="trust"><span>Free</span><span>No upload</span><span>No sign-up</span><span>Works on mobile</span></div>
+</section>
+<section class="tool" id="tool" aria-label="EXIF viewer tool">
+<div class="upload" id="upload">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
+<p class="u-title">Add a photo to check its metadata</p>
+<button type="button" class="button primary" id="select-btn">Select a Photo</button>
+<input type="file" id="file-input" accept=".jpg,.jpeg,.png,.webp,.tif,.tiff,.heic,.heif,image/jpeg,image/png,image/webp,image/tiff" aria-label="Choose a photo to read its metadata">
+<p class="u-sub">JPG, PNG, WebP and TIFF &middot; drag, drop or paste &middot; the photo stays on your device</p>
+</div>
+<div id="report" hidden>
+<p class="help" id="file-line"></p>
+<div class="callout" id="priv" hidden>
+<strong id="priv-head" class="status"></strong>
+<div id="priv-list"></div>
+</div>
+<div class="kv" id="summary"></div>
+<div class="actions">
+<button type="button" class="button primary" id="clean-btn">Remove all metadata and save a clean copy</button>
+<button type="button" class="button secondary" id="copy-btn">Copy All Details</button>
+<button type="button" class="button secondary" id="again-btn">Check Another Photo</button>
+</div>
+<div id="groups"></div>
+</div>
+<div class="status" id="status" role="status" aria-live="polite"><span id="status-text"></span></div>
+</section>
+<noscript><p class="notice">This tool needs JavaScript. Please turn it on in your browser and reload the page.</p></noscript>
+<article class="content"><div class="content-card">
 
-<main class="container" id="main-content">
-  <section class="hero">
-    <h1 class="grad-text">Image Metadata &amp; EXIF Viewer</h1>
-    <p>See the camera settings, date and location data stored inside your photos, free and right in your browser.</p>
-  </section>
+<h2 style="margin-top:22px">Free Online EXIF Viewer: Check Photo Metadata in Seconds</h2>
+<p>Every photo can carry hidden details: the camera or phone that took it, the date and time, the lens settings and sometimes the exact place on a map. This free EXIF viewer shows all of it in one clear report. It works as an image metadata viewer and an EXIF data viewer online, and it can also remove the details before you share a photo.</p>
+<p>The photo is read inside your browser, so it is not uploaded to a server. There is no sign-up and no limit on how many photos you check.</p>
+<nav class="toc" aria-label="On this page"><a href="#how">How to check</a><a href="#what">What is EXIF</a><a href="#report">The report</a><a href="#gps">GPS location</a><a href="#remove">Remove EXIF</a><a href="#trust">Can you trust it?</a><a href="#faq">FAQ</a></nav>
 
-  <div class="notice"><b>100% free, no upload:</b> Your photos are read locally in your browser and never leave your device.</div>
+<h2 id="how">How to Check Photo Metadata</h2>
+<ol class="steps">
+<li><strong>Add a photo</strong><br>Tap Select a Photo, drag a file in or paste a picture. JPG, PNG, WebP and TIFF files work.</li>
+<li><strong>Read the privacy check</strong><br>The box at the top tells you if the photo is Clean, has a Notice or carries a Warning, and lists what it reveals.</li>
+<li><strong>Look at the details</strong><br>Five cards give a quick summary. Below them, tables list every tag that was found, grouped by topic.</li>
+<li><strong>Clean it if you want</strong><br>Press Remove all metadata and save a clean copy, then use that file when you share the photo.</li>
+</ol>
 
-  <section class="tool" id="toolBox" aria-label="Image Metadata and EXIF Viewer Tool">
+<h2 id="what">What Is EXIF Data?</h2>
+<p>EXIF stands for Exchangeable Image File Format. Cameras and phones write it into the photo file at the moment you press the shutter. It travels with the file when you copy it, send it as an attachment or upload it to a place that does not remove it. Most of it is harmless and useful for photographers. A few parts can reveal more than you expect.</p>
+<div class="table-scroll"><table class="data-table">
+<thead><tr><th>Kind of data</th><th>Examples</th><th>Why it matters</th></tr></thead>
+<tbody>
+<tr><td><strong>Camera</strong></td><td>Make, model, lens, serial number</td><td>Shows which device you own</td></tr>
+<tr><td><strong>Shooting settings</strong></td><td>Exposure time, aperture, ISO, focal length, flash</td><td>Helps you learn from your photos</td></tr>
+<tr><td><strong>Date and time</strong></td><td>When the photo was taken</td><td>Shows your daily routine</td></tr>
+<tr><td><strong>Location (GPS)</strong></td><td>Latitude, longitude, altitude</td><td>Can show your home, school or workplace</td></tr>
+<tr><td><strong>Software and author</strong></td><td>Editing program, artist, copyright</td><td>Shows who edited or owns the picture</td></tr>
+</tbody></table></div>
 
-    <div id="uploadView">
-      <div class="upload" id="dropZone">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 16l4.586-4.586a2 2 0 0 1 2.828 0L16 16m-2-2l1.586-1.586a2 2 0 0 1 2.828 0L20 14M14 8h.01M6 20h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2z"/></svg>
-        <p class="u-title">Drop photos here, paste, or</p>
-        <input type="file" id="fileInput" accept="image/jpeg,image/png,image/webp" multiple aria-label="Select photos">
-        <button type="button" class="button primary" id="selectBtn">Select Photos</button>
-        <p class="u-sub">JPG, PNG and WebP, up to 50 photos at a time (50 MB each). JPEG photos from a camera or phone show the most data.</p>
-      </div>
-      <div id="uploadStatus" class="status" role="status"></div>
-    </div>
+<h2 id="report">Image Metadata Viewer: What the Report Shows</h2>
+<p>At the top you get a privacy check in plain words. Warning appears when the file contains GPS coordinates, a camera or lens serial number or the owner name. Notice appears for smaller items, such as a phone model or the date taken. Clean means that none of this was found. Under it are five summary cards for the camera, the date, the shooting settings, the location and the pixel size.</p>
+<p>The tables below list the details in groups: File, Camera, Shooting settings, Date and time, Picture, Author and software, Location (GPS) and Other metadata found. The last group tells you whether XMP data, IPTC data, a colour profile, a maker note or an embedded thumbnail are present, even when the tool does not decode them. If you want to keep the report, press Copy All Details.</p>
 
-    <div id="workView" class="hidden">
-      <div class="grid2">
-        <div>
-          <div class="row" style="align-items:center;justify-content:space-between">
-            <strong id="countLabel">Photos</strong>
-            <div class="row">
-              <button type="button" class="button secondary small" id="addMoreBtn">Add More</button>
-              <button type="button" class="button secondary small" id="clearAllBtn">Clear All</button>
-            </div>
-          </div>
-          <div class="flist" id="fileList" role="list" aria-label="Your photos"></div>
-          <img id="previewImg" class="preview-img" alt="Preview of the selected photo">
-          <div class="file-meta" id="fileMetaText"></div>
-          <div class="stack">
-            <button type="button" class="button secondary block" id="copyTextBtn">Copy Details as Text</button>
-            <button type="button" class="button secondary block" id="downloadJsonBtn">Download Details as JSON</button>
-            <button type="button" class="button secondary block" id="downloadAllJsonBtn">Download All Photos as JSON</button>
-            <button type="button" class="button primary block" id="cleanBtn">Remove Metadata &amp; Download</button>
-            <button type="button" class="button primary block" id="cleanAllBtn">Remove Metadata from All (ZIP)</button>
-          </div>
-          <div id="actionStatus" class="status" role="status"></div>
-          <div class="bar hidden" id="progressBar"><i id="progressFill"></i></div>
-        </div>
-        <div>
-          <div id="gpsWarn" class="warn hidden"><b>Location found:</b> this photo contains GPS coordinates. Remove the metadata before sharing it publicly.</div>
-          <div class="filter-row">
-            <label for="filterInput" class="hint" style="margin:0 0 6px;font-weight:700">Filter fields</label>
-            <input type="search" id="filterInput" placeholder="Type to filter, e.g. camera, gps, date">
-          </div>
-          <div id="metaContainer"></div>
-        </div>
-      </div>
-    </div>
+<h2 id="gps">Check If a Photo Has GPS Location</h2>
+<p>Open the Location card. If it shows two numbers, the photo has a GPS location. The table below gives the same place in degrees, minutes and seconds and in decimal form, which is the format that map apps use. Altitude, the GPS time and the direction are shown when the file contains them.</p>
+<p>A photo may have no location for simple reasons. Location services were switched off for the camera, the picture is a screenshot, or an app removed the data when it saved the file. Turning off location tagging only changes photos you take afterwards, so check old photos before you send them.</p>
+<p>If you want to see the place on a map, use the two buttons under the table. They open Google Maps or OpenStreetMap in a new tab. That is another website, so only use them if you are comfortable sharing those coordinates with it.</p>
 
-  </section>
+<h2 id="remove">Remove EXIF Data from a Photo</h2>
+<p>Before you post a photo of your home, your child or your workplace, or send an original file to a stranger, remove its metadata. Press the clean copy button and the tool removes EXIF, GPS, XMP, IPTC and comments.</p>
+<ul>
+<li><strong>Normal JPG files:</strong> the data is cut out of the file and the picture is not touched, so there is no loss of quality.</li>
+<li><strong>Photos that rely on a rotation tag, PNG and WebP files:</strong> the picture is saved again without metadata. It may differ very slightly, and the rotation is applied for you.</li>
+<li><strong>Colour profile:</strong> a JPG keeps its colour profile, so colours do not change. A profile only describes colours and does not identify you.</li>
+</ul>
+<p>After the copy is saved, the tool checks the new file and tells you whether any EXIF, XMP or IPTC data is left. Open the clean copy in this viewer again if you want to be sure. If you only need to post a picture, use the clean copy and keep the original in a safe place.</p>
 
-  <section class="content">
-    <h2 class="grad-text">Read the Hidden Details Inside Your Photos</h2>
-    <p>Almost every photo from a phone or camera carries a block of extra information called EXIF metadata. It can include the camera and lens, exposure settings such as aperture, shutter speed and ISO, the exact moment the picture was taken and, if location services were on, the GPS position. This viewer reads that block right in your browser, so your photos never leave your device.</p>
-    <figure class="tool-figure"><img src="/images/tools/image-exif-viewer.webp" width="1200" height="800" loading="lazy" decoding="async" alt="EXIF Viewer banner showing a photo, its camera details and an upload area." title="Image Metadata &amp; EXIF Viewer by Working Tools Box"><figcaption>Add photos to see their camera details, date and location data.</figcaption></figure>
-    <h2 class="grad-text">How to Check a Photo&rsquo;s EXIF Data</h2>
-    <ol class="steps">
-      <li><h3>Add your photos</h3><p>Select, drag in or paste up to 50 images. Each one appears in the list.</p></li>
-      <li><h3>Pick a photo</h3><p>Tap a name to see its camera, capture and location sections. Use the filter box to find a field fast.</p></li>
-      <li><h3>Export or clean</h3><p>Copy the details, save them as JSON, or download a copy with all metadata removed.</p></li>
-    </ol>
+<h2>Which Apps and Websites Remove Metadata?</h2>
+<p>Many social apps remove location data when you upload a picture, but this is not guaranteed, and it differs between apps and settings. Email attachments, cloud links and many messaging apps that send the original file usually keep the metadata. The safest habit is simple: check the file here and send the clean copy.</p>
 
-    <h2 class="grad-text">Tips for Reading and Cleaning Metadata</h2>
-    <ul>
-      <li>JPEG files straight from a camera or phone hold the most data. Screenshots and many downloaded images hold little or none.</li>
-      <li>Check the GPS section before posting a photo of your home, school or workplace. Messaging apps often strip location, but not every site does.</li>
-      <li>The clean copy is drawn again from the visible pixels, so a JPEG is saved a second time with high quality and its file size can differ slightly.</li>
-      <li>If you also need a smaller file after cleaning, try the <a href="/tools/image-compressor/">Image Compressor</a> or the <a href="/tools/image-resizer/">Image Resizer</a>.</li>
-    </ul>
+<h2 id="trust">Can You Trust EXIF Data?</h2>
+<p>Only up to a point. A camera clock may be set to the wrong time zone, a phone may guess its location badly and editing software can change or add tags. People can also edit EXIF on purpose. Use it as a helpful clue, not as proof of when or where a photo was taken.</p>
 
-    <h2 class="grad-text">When This Tool Helps</h2>
-    <p>Photographers use it to review the settings behind a favourite shot. Sellers and bloggers use it to confirm that a picture does not reveal a home address before publishing. Anyone can use it to see when a photo was taken or which device captured it, and to remove that information before sending files to people they do not know.</p>
+<h2>Supported Files</h2>
+<div class="table-scroll"><table class="data-table">
+<thead><tr><th>File type</th><th>Read metadata</th><th>Clean copy</th></tr></thead>
+<tbody>
+<tr><td><strong>JPG</strong></td><td>EXIF, GPS, XMP, IPTC</td><td>Yes, without changing the picture when possible</td></tr>
+<tr><td><strong>PNG</strong></td><td>EXIF, text details</td><td>Yes, saved again as PNG</td></tr>
+<tr><td><strong>WebP</strong></td><td>EXIF, XMP</td><td>Yes, saved again as WebP</td></tr>
+<tr><td><strong>TIFF</strong></td><td>EXIF</td><td>Saved as PNG</td></tr>
+<tr><td><strong>HEIC and HEIF</strong></td><td>Not supported</td><td>Not supported</td></tr>
+</tbody></table></div>
 
-    <h2 class="grad-text">Frequently Asked Questions</h2>
-    <div class="faq-list">
-      <div class="faq-item"><h3>Is my photo uploaded to a server?</h3><p>No. The metadata is read entirely in your browser with JavaScript, and the image itself is never uploaded anywhere.</p></div>
-      <div class="faq-item"><h3>Why does my photo show no metadata?</h3><p>Many apps and social networks remove EXIF data when a photo is saved or shared, and screenshots usually have none. An empty result is common and does not mean the tool failed.</p></div>
-      <div class="faq-item"><h3>Can this tool read GPS location from a photo?</h3><p>Yes, if the photo still has GPS data. It shows latitude and longitude with links to open the place on a map.</p></div>
-      <div class="faq-item"><h3>Does it work with PNG and WebP files?</h3><p>You can add them and see basic file details, but EXIF is mainly a JPEG feature, so PNG and WebP files rarely contain camera data.</p></div>
-      <div class="faq-item"><h3>How do I remove metadata from a photo?</h3><p>Choose a photo and press Remove Metadata and Download, or use the ZIP button for the whole list. The picture is redrawn without EXIF or GPS data and saved as a new file. Your original is not changed.</p></div>
-      <div class="faq-item"><h3>Is this tool free?</h3><p>Yes. It is free to use with no sign-up, because all the work happens on your own device.</p></div>
-    </div>
+<h2>Tips</h2>
+<ul>
+<li>Check a photo before you post it, especially pictures taken at home.</li>
+<li>Look for the word GPS in the report. If it is there, clean the photo.</li>
+<li>Keep your original photos. Share the clean copy.</li>
+<li>If you also need a smaller file, run the clean copy through the <a href="/tools/image-compressor/">Image Compressor</a>.</li>
+</ul>
 
-    <h2 class="grad-text">More Free Tools You May Need</h2>
-    <div class="related">
-      <a href="/tools/image-resizer/"><strong>Image Resizer</strong><span>Change the width and height of your images.</span></a>
-      <a href="/tools/image-compressor/"><strong>Image Compressor</strong><span>Reduce image file size for faster sharing.</span></a>
-      <a href="/tools/image-converter/"><strong>Image Converter</strong><span>Convert images from one format to another.</span></a>
-      <a href="/tools/image-cropper/"><strong>Image Cropper</strong><span>Trim a photo to the area or ratio you need.</span></a>
-      <a href="/tools/image-watermark-adder/"><strong>Image Watermark Adder</strong><span>Add a watermark to your photos.</span></a>
-      <a href="/tools/image-to-pdf/"><strong>Image to PDF</strong><span>Put your images into a PDF document.</span></a>
-    </div>
-  </section>
+<h2>Common Problems and Quick Fixes</h2>
+<ul>
+<li><strong>The report is empty.</strong> The picture may have been edited, screenshotted or saved by an app that removes metadata.</li>
+<li><strong>An iPhone photo cannot be read.</strong> It is probably a HEIC file. Share it as a JPG and try again.</li>
+<li><strong>The location looks wrong.</strong> GPS can be inaccurate indoors, and EXIF can be edited.</li>
+<li><strong>The clean copy still shows something.</strong> The tool will say so. Try the other file type, or save the picture again with the <a href="/tools/image-converter/">Image Converter</a> and check it once more.</li>
+</ul>
+
+<h2>Is It Safe to Check Photos Here?</h2>
+<p>Yes. The photo is read by your own browser and is not sent to our servers. We do not keep copies. Closing or refreshing the page removes it from the tool.</p>
+
+<h2 id="faq">Frequently Asked Questions</h2>
+<div class="faq-item"><h3>How do I check the metadata of a photo?</h3><p>Tap Select a Photo and choose your picture. The report appears right away, with the camera, the date, the settings, the location if there is one, and a privacy check at the top. Nothing is uploaded, because your browser reads the file on your own device.</p></div><div class="faq-item"><h3>Does my photo have a GPS location?</h3><p>Look at the Location card and the Location (GPS) table. If you see a latitude and a longitude, the photo contains the place where it was taken. If the card says No GPS found, the file has no location. Location is often missing when location services were off, or when the picture is a screenshot or was saved by an app that removes it.</p></div><div class="faq-item"><h3>How can I see the GPS coordinates of a photo?</h3><p>If the photo has them, the Location (GPS) table shows the latitude and longitude in degrees and in decimal form, and sometimes the altitude and the time. Two buttons open the spot in Google Maps or OpenStreetMap. Those buttons open another website, so only use them if you are happy to share the coordinates with it.</p></div><div class="faq-item"><h3>How do I remove EXIF data from a photo?</h3><p>Press Remove all metadata and save a clean copy. For a normal JPG the metadata is cut out of the file and the picture itself is not touched. For other cases the picture is saved again without metadata. The tool then checks the new file and tells you if anything remains.</p></div><div class="faq-item"><h3>Does removing EXIF data change the picture?</h3><p>For most JPG files, no. The pixels stay exactly the same. A photo that depends on a rotation tag, or a PNG or WebP file, is saved again, so it can differ very slightly, and the rotation is built into the picture.</p></div><div class="faq-item"><h3>What does the Warning in the privacy check mean?</h3><p>It means the file contains details that identify a place or a device, such as GPS coordinates, a camera serial number or the owner name. Remove them before you post or send the original file. Notice means smaller details such as a phone model or the date were found.</p></div><div class="faq-item"><h3>Why does my photo show no metadata?</h3><p>Some phones, apps and websites remove metadata when a picture is saved, edited, screenshotted or shared. A viewer can only show what is still inside the file, so an empty report does not prove the original never had any.</p></div><div class="faq-item"><h3>Can EXIF data be wrong or edited?</h3><p>Yes. A camera clock can be set wrong, and software can change or add tags. Treat EXIF as useful context, not as proof of when or where a photo was taken.</p></div><div class="faq-item"><h3>Are my photos uploaded to a server?</h3><p>No. The file is read by your own browser and is not sent to our servers. Nothing is stored. The only time anything leaves the page is if you click a map button, which opens a different website.</p></div><div class="faq-item"><h3>Which file types can I check?</h3><p>JPG, PNG, WebP and TIFF files. HEIC and HEIF photos from some iPhones cannot be read here. Share the photo as a JPG and try again.</p></div>
+
+<h2>More Free Tools You May Need</h2>
+<div class="related"><a href="/tools/image-compressor/"><strong>Image Compressor</strong><span>Reduce a photo to 20KB, 50KB or 100KB.</span></a><a href="/tools/image-converter/"><strong>Image Converter</strong><span>Switch between JPG, PNG and WebP.</span></a><a href="/tools/image-resizer/"><strong>Image Resizer</strong><span>Change width and height.</span></a><a href="/tools/image-cropper/"><strong>Image Cropper</strong><span>Crop to passport size or exact pixels.</span></a><a href="/tools/image-watermark-adder/"><strong>Image Watermark Adder</strong><span>Add a text or logo watermark.</span></a><a href="/tools/photo-editor/"><strong>Photo Editor</strong><span>Adjust colours and add effects.</span></a></div>
+
+</div></article>
 </main>
-
 <div id="site-footer"></div>
-
-<script>
-(function(){
-"use strict";
-
-var $=function(id){return document.getElementById(id)||document.createElement("div");};
-function on(el,ev,fn,opt){if(el&&el.addEventListener){el.addEventListener(ev,fn,opt);}}
-function say(el,msg,cls){if(!el)return;el.textContent=msg||"";el.className="status"+(cls?" "+cls:"");}
-function fmtBytes(b){return b<1024?b+" B":b<1048576?(b/1024).toFixed(1)+" KB":(b/1048576).toFixed(2)+" MB";}
-function revoke(u){if(u){try{URL.revokeObjectURL(u);}catch(e){}}}
-function saveBlob(blob,name){
-  var url=URL.createObjectURL(blob),a=document.createElement("a");
-  a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();
-  setTimeout(function(){revoke(url);},5000);
-}
-function stemOf(n){return (n||"image").replace(/\.[^.]+$/,"").replace(/[^\w\- ]+/g,"").trim().replace(/\s+/g,"-")||"image";}
-function uniqueName(name,used){
-  var dot=name.lastIndexOf("."),stem=dot>0?name.slice(0,dot):name,ext=dot>0?name.slice(dot):"",n=name,i=2;
-  while(used[n.toLowerCase()]){n=stem+"-"+i+ext;i++;}
-  used[n.toLowerCase()]=1;return n;
-}
-function loadImg(url){
-  return new Promise(function(res,rej){
-    var im=new Image();
-    im.onload=function(){if(!im.naturalWidth||!im.naturalHeight){rej(new Error("empty"));}else{res(im);}};
-    im.onerror=function(){rej(new Error("decode"));};
-    im.src=url;
-  });
-}
-function canvasBlob(c,type,q){
-  return new Promise(function(res){try{c.toBlob(function(b){res(b);},type,q);}catch(e){res(null);}});
-}
-function blobToU8(b){return b.arrayBuffer().then(function(x){return new Uint8Array(x);});}
-function thumbOf(img,size){
-  try{
-    var c=document.createElement("canvas");c.width=size;c.height=size;
-    var x=c.getContext("2d"),s=Math.min(img.naturalWidth,img.naturalHeight),sx=(img.naturalWidth-s)/2,sy=(img.naturalHeight-s)/2;
-    x.drawImage(img,sx,sy,s,s,0,0,size,size);
-    return c.toDataURL("image/jpeg",0.7);
-  }catch(e){return "";}
-}
-function triage(files,room,o){
-  var ok=[],bad=[],big=0,empty=0,extra=0;
-  files.forEach(function(f){
-    var typeOk=o.types.indexOf(f.type)!==-1||(!f.type&&o.extRe.test(f.name||""));
-    if(!typeOk){bad.push(f.name||"file");}
-    else if(!f.size){empty++;}
-    else if(f.size>o.maxBytes){big++;}
-    else if(ok.length>=room){extra++;}
-    else{ok.push(f);}
-  });
-  var parts=[];
-  if(bad.length){parts.push(bad.length+" unsupported ("+bad.slice(0,3).join(", ")+(bad.length>3?"\u2026":"")+")");}
-  if(empty){parts.push(empty+" empty");}
-  if(big){parts.push(big+" over "+Math.round(o.maxBytes/1048576)+" MB");}
-  if(extra){parts.push(extra+" beyond the "+o.maxFiles+"-file limit");}
-  return {ok:ok,skipped:parts.length?"Skipped: "+parts.join(", ")+".":""};
-}
-function intake(o){
-  var fi=o.input,tgt=o.dropTarget||o.dropZone;
-  on(o.selectBtn,"click",function(e){e.stopPropagation();fi.click();});
-  on(o.dropZone,"click",function(e){if(e.target===fi||(o.selectBtn&&o.selectBtn.contains&&o.selectBtn.contains(e.target))){return;}fi.click();});
-  ["dragenter","dragover"].forEach(function(ev){on(tgt,ev,function(e){e.preventDefault();o.dropZone.classList.add("dragover");});});
-  ["dragleave","dragend"].forEach(function(ev){on(tgt,ev,function(e){e.preventDefault();o.dropZone.classList.remove("dragover");});});
-  on(tgt,"drop",function(e){
-    e.preventDefault();o.dropZone.classList.remove("dragover");
-    var fl=e.dataTransfer&&e.dataTransfer.files;
-    if(fl&&fl.length){o.onFiles(Array.prototype.slice.call(fl));}
-  });
-  on(fi,"change",function(){
-    var fl=Array.prototype.slice.call(fi.files||[]);fi.value="";
-    if(fl.length){o.onFiles(fl);}
-  });
-  on(document,"paste",function(e){
-    var fl=e.clipboardData&&e.clipboardData.files;
-    if(!fl||!fl.length){return;}
-    var arr=Array.prototype.slice.call(fl).filter(function(f){return /^image\//.test(f.type);});
-    if(arr.length){e.preventDefault();o.onFiles(arr);}
-  });
-}
-
-
-  /* Small built-in ZIP writer (no external library needed) */
-  var CRC_TABLE=(function(){var t=[],c,n,k;for(n=0;n<256;n++){c=n;for(k=0;k<8;k++){c=(c&1)?(0xEDB88320^(c>>>1)):(c>>>1);}t[n]=c>>>0;}return t;})();
-  function crc32(u8){var c=0xFFFFFFFF,i;for(i=0;i<u8.length;i++){c=CRC_TABLE[(c^u8[i])&0xFF]^(c>>>8);}return(c^0xFFFFFFFF)>>>0;}
-  function buildZip(files){
-    var enc=new TextEncoder(),parts=[],central=[],offset=0,cdSize=0;
-    files.forEach(function(f){
-      var nameB=enc.encode(f.name),crc=crc32(f.data),size=f.data.length;
-      var lh=new DataView(new ArrayBuffer(30));
-      lh.setUint32(0,0x04034b50,true);lh.setUint16(4,20,true);lh.setUint16(6,0x0800,true);
-      lh.setUint16(8,0,true);lh.setUint16(10,0,true);lh.setUint16(12,0x21,true);
-      lh.setUint32(14,crc,true);lh.setUint32(18,size,true);lh.setUint32(22,size,true);
-      lh.setUint16(26,nameB.length,true);lh.setUint16(28,0,true);
-      parts.push(lh.buffer,nameB,f.data);
-      var ch=new DataView(new ArrayBuffer(46));
-      ch.setUint32(0,0x02014b50,true);ch.setUint16(4,20,true);ch.setUint16(6,20,true);ch.setUint16(8,0x0800,true);
-      ch.setUint16(10,0,true);ch.setUint16(12,0,true);ch.setUint16(14,0x21,true);
-      ch.setUint32(16,crc,true);ch.setUint32(20,size,true);ch.setUint32(24,size,true);
-      ch.setUint16(28,nameB.length,true);ch.setUint16(30,0,true);ch.setUint16(32,0,true);
-      ch.setUint16(34,0,true);ch.setUint16(36,0,true);ch.setUint32(38,0,true);ch.setUint32(42,offset,true);
-      central.push(ch.buffer,nameB);
-      cdSize+=46+nameB.length;
-      offset+=30+nameB.length+size;
-    });
-    var end=new DataView(new ArrayBuffer(22));
-    end.setUint32(0,0x06054b50,true);end.setUint16(4,0,true);end.setUint16(6,0,true);
-    end.setUint16(8,files.length,true);end.setUint16(10,files.length,true);
-    end.setUint32(12,cdSize,true);end.setUint32(16,offset,true);end.setUint16(20,0,true);
-    return new Blob(parts.concat(central,[end.buffer]),{type:"application/zip"});
-  }
-
-
-  var TAGS={0x010E:"Image Description",0x010F:"Camera Make",0x0110:"Camera Model",0x0112:"Orientation",0x011A:"X Resolution",0x011B:"Y Resolution",0x0128:"Resolution Unit",0x0131:"Software",0x0132:"Modify Date",0x013B:"Artist",0x8298:"Copyright",0x829A:"Exposure Time",0x829D:"F-Number",0x8822:"Exposure Program",0x8827:"ISO Speed",0x9003:"Date Taken",0x9004:"Date Digitized",0x9204:"Exposure Bias",0x9207:"Metering Mode",0x9209:"Flash",0x920A:"Focal Length",0xA001:"Color Space",0xA002:"Pixel Width (EXIF)",0xA003:"Pixel Height (EXIF)",0xA402:"Exposure Mode",0xA403:"White Balance",0xA405:"Focal Length (35mm)",0xA406:"Scene Capture Type",0xA430:"Camera Owner",0xA431:"Body Serial Number",0xA433:"Lens Make",0xA434:"Lens Model"};
-  var GROUPS=[
-    {title:"Camera & Device",tags:[0x010F,0x0110,0x0131,0xA433,0xA434,0x013B,0x8298,0xA430,0xA431]},
-    {title:"Capture Settings",tags:[0x9003,0x9004,0x829A,0x829D,0x8827,0x920A,0xA405,0x9204,0x8822,0x9207,0x9209,0xA402,0xA403,0xA406]},
-    {title:"Image Details",tags:[0x010E,0x0112,0xA002,0xA003,0xA001,0x011A,0x011B,0x0128,0x0132]}
-  ];
-  var ENUM={
-    0x0112:{1:"Normal",2:"Flip horizontal",3:"Rotate 180",4:"Flip vertical",5:"Rotate 90 CW + flip",6:"Rotate 90 CW",7:"Rotate 90 CCW + flip",8:"Rotate 90 CCW"},
-    0x0128:{2:"Inches",3:"Centimeters"},
-    0x8822:{0:"Not defined",1:"Manual",2:"Normal program",3:"Aperture priority",4:"Shutter priority",5:"Creative program",6:"Action program",7:"Portrait mode",8:"Landscape mode"},
-    0x9207:{0:"Unknown",1:"Average",2:"Center-weighted average",3:"Spot",4:"Multi-spot",5:"Pattern",6:"Partial",255:"Other"},
-    0xA001:{1:"sRGB",65535:"Uncalibrated"},
-    0xA402:{0:"Auto exposure",1:"Manual exposure",2:"Auto bracket"},
-    0xA403:{0:"Auto",1:"Manual"},
-    0xA406:{0:"Standard",1:"Landscape",2:"Portrait",3:"Night scene"}
-  };
-
-  function readExif(buffer){
-    var view=new DataView(buffer);
-    if(view.byteLength<4||view.getUint16(0)!==0xFFD8){return null;}
-    var offset=2;
-    while(offset+4<view.byteLength){
-      var marker=view.getUint16(offset);
-      if((marker&0xFF00)!==0xFF00||marker===0xFFD9||marker===0xFFDA){break;}
-      var size=view.getUint16(offset+2);
-      if(marker===0xFFE1&&size>=8&&offset+10<view.byteLength&&view.getUint32(offset+4)===0x45786966){
-        return parseTiff(view,offset+10);
-      }
-      offset+=2+size;
-    }
-    return null;
-  }
-  function parseTiff(view,tiffStart){
-    var order=view.getUint16(tiffStart);
-    if(order!==0x4949&&order!==0x4D4D){return null;}
-    var little=order===0x4949,tags={},gps={},gpsOff=null,exifOff=null;
-    function readIFD(ifdOffset,target,top){
-      if(ifdOffset<0||ifdOffset+2>view.byteLength){return;}
-      var entries=view.getUint16(ifdOffset,little);
-      for(var i=0;i<entries;i++){
-        var eo=ifdOffset+2+i*12;
-        if(eo+12>view.byteLength){break;}
-        var tag=view.getUint16(eo,little),type=view.getUint16(eo+2,little),count=view.getUint32(eo+4,little);
-        if(top&&tag===0x8825){gpsOff=tiffStart+view.getUint32(eo+8,little);continue;}
-        if(top&&tag===0x8769){exifOff=tiffStart+view.getUint32(eo+8,little);continue;}
-        var v=null;
-        try{v=readValue(view,tiffStart,type,count,eo+8,little);}catch(e){v=null;}
-        if(v!==null){target[tag]=v;}
-      }
-    }
-    try{readIFD(tiffStart+view.getUint32(tiffStart+4,little),tags,true);}catch(e){}
-    try{if(exifOff){readIFD(exifOff,tags,false);}}catch(e){}
-    try{if(gpsOff){readIFD(gpsOff,gps,false);}}catch(e){}
-    return {tags:tags,gps:gps};
-  }
-  function readValue(view,tiffStart,type,count,valueOffset,little){
-    var unit={1:1,2:1,3:2,4:4,5:8,7:1,9:4,10:8}[type];
-    if(!unit||count<1){return null;}
-    var size=unit*count;
-    var dataOffset=size>4?tiffStart+view.getUint32(valueOffset,little):valueOffset;
-    if(dataOffset<0||dataOffset+size>view.byteLength){return null;}
-    if(type===2){
-      var chars=[];
-      for(var i=0;i<count&&i<1024;i++){var c=view.getUint8(dataOffset+i);if(c===0){break;}chars.push(String.fromCharCode(c));}
-      return chars.join("").trim();
-    }
-    if(count>64){return null;}
-    function one(i){
-      switch(type){
-        case 1:case 7:return view.getUint8(dataOffset+i);
-        case 3:return view.getUint16(dataOffset+i*2,little);
-        case 4:return view.getUint32(dataOffset+i*4,little);
-        case 5:{var d=view.getUint32(dataOffset+i*8+4,little);return d?view.getUint32(dataOffset+i*8,little)/d:0;}
-        case 9:return view.getInt32(dataOffset+i*4,little);
-        case 10:{var d2=view.getInt32(dataOffset+i*8+4,little);return d2?view.getInt32(dataOffset+i*8,little)/d2:0;}
-      }
-      return null;
-    }
-    if(count===1){return one(0);}
-    var arr=[];for(var j=0;j<count;j++){arr.push(one(j));}
-    return arr;
-  }
-  function dmsToDecimal(dms,ref){
-    if(!Array.isArray(dms)||dms.length!==3){return null;}
-    var deg=dms[0]+dms[1]/60+dms[2]/3600;
-    if(ref==="S"||ref==="W"){deg=-deg;}
-    return isFinite(deg)?deg:null;
-  }
-  function r1(n){return Math.round(n*10)/10;}
-  function formatValue(tag,v){
-    if(v===null||v===undefined||v===""){return "";}
-    if(Array.isArray(v)){if(tag===0x8827){v=v[0];}else{return v.join(", ");}}
-    if(ENUM[tag]){return ENUM[tag][v]!==undefined?ENUM[tag][v]:String(v);}
-    if(typeof v==="number"){
-      if(!isFinite(v)){return "";}
-      switch(tag){
-        case 0x829A:return (v>0&&v<1)?"1/"+Math.round(1/v)+" s":r1(v)+" s";
-        case 0x829D:return "f/"+v.toFixed(1);
-        case 0x920A:case 0xA405:return r1(v)+" mm";
-        case 0x9204:return (v>=0?"+":"")+v.toFixed(2)+" EV";
-        case 0x011A:case 0x011B:return String(r1(v));
-        case 0x9209:return (v&1)?"Flash fired":"Flash did not fire";
-      }
-      return String(v);
-    }
-    if(typeof v==="string"&&(tag===0x9003||tag===0x9004||tag===0x0132)){v=v.replace(/^(\d{4}):(\d{2}):(\d{2})/,"$1-$2-$3");}
-    return String(v);
-  }
-
-  /* ---------- state & helpers ---------- */
-  var MAX_FILES=50,MAX_BYTES=50*1048576,MAX_PIXELS=120000000;
-  var OPTS={types:["image/jpeg","image/png","image/webp"],extRe:/\.(jpe?g|png|webp)$/i,maxBytes:MAX_BYTES,maxFiles:MAX_FILES};
-  var items=[],selId=null,nextId=1,busy=false;
-
-  var uploadView=$("uploadView"),workView=$("workView"),uploadStatus=$("uploadStatus"),actionStatus=$("actionStatus");
-  var fileList=$("fileList"),countLabel=$("countLabel"),previewImg=$("previewImg"),fileMetaText=$("fileMetaText");
-  var metaContainer=$("metaContainer"),filterInput=$("filterInput"),gpsWarn=$("gpsWarn");
-  var progressBar=$("progressBar"),progressFill=$("progressFill");
-
-  function byId(id){for(var i=0;i<items.length;i++){if(items[i].id===id){return items[i];}}return null;}
-  function setBusy(b){
-    busy=b;
-    ["copyTextBtn","downloadJsonBtn","downloadAllJsonBtn","cleanBtn","cleanAllBtn","addMoreBtn","clearAllBtn"].forEach(function(id){$(id).disabled=b;});
-  }
-  function progress(p){
-    if(p===null){progressBar.classList.add("hidden");progressFill.style.width="0";return;}
-    progressBar.classList.remove("hidden");progressFill.style.width=Math.round(p*100)+"%";
-  }
-
-  function buildSections(file,w,h,exif){
-    var secs=[];
-    secs.push({title:"File Information",rows:[
-      {k:"File Name",v:file.name||"image"},{k:"File Size",v:fmtBytes(file.size)},{k:"File Type",v:file.type||"unknown"},
-      {k:"Dimensions",v:w+" \u00D7 "+h+" px ("+(w*h/1e6).toFixed(1)+" MP)"},
-      {k:"Last Modified",v:file.lastModified?new Date(file.lastModified).toLocaleString():"unknown"}]});
-    var gps=null;
-    if(exif&&exif.tags){
-      GROUPS.forEach(function(g){
-        var rows=[];
-        g.tags.forEach(function(t){
-          if(exif.tags[t]===undefined){return;}
-          var val=formatValue(t,exif.tags[t]);
-          if(val!==""){rows.push({k:TAGS[t],v:val});}
-        });
-        if(rows.length){secs.push({title:g.title,rows:rows});}
-      });
-    }
-    if(exif&&exif.gps&&exif.gps[2]&&exif.gps[4]){
-      var lat=dmsToDecimal(exif.gps[2],exif.gps[1]),lon=dmsToDecimal(exif.gps[4],exif.gps[3]);
-      if(lat!==null&&lon!==null&&Math.abs(lat)<=90&&Math.abs(lon)<=180){
-        var rows2=[{k:"Latitude",v:lat.toFixed(6)},{k:"Longitude",v:lon.toFixed(6)}];
-        if(typeof exif.gps[6]==="number"&&isFinite(exif.gps[6])){rows2.push({k:"Altitude",v:(exif.gps[5]===1?"-":"")+r1(exif.gps[6])+" m"});}
-        if(exif.gps[29]){rows2.push({k:"GPS Date",v:String(exif.gps[29]).replace(/:/g,"-")});}
-        rows2.push({k:"Open Map",links:[
-          {t:"OpenStreetMap",h:"https://www.openstreetmap.org/?mlat="+lat+"&mlon="+lon+"#map=15/"+lat+"/"+lon},
-          {t:"Google Maps",h:"https://www.google.com/maps?q="+lat+","+lon}]});
-        secs.push({title:"GPS Location",rows:rows2});
-        gps={lat:lat,lon:lon};
-      }
-    }
-    return {sections:secs,gps:gps,hasExif:secs.length>1};
-  }
-
-  /* ---------- adding files ---------- */
-  async function addFiles(files){
-    if(busy){say(actionStatus,"Please wait for the current job to finish.","error");return;}
-    var t=triage(files,MAX_FILES-items.length,OPTS);
-    var statusEl=items.length?actionStatus:uploadStatus;
-    if(!t.ok.length){say(statusEl,t.skipped||"No usable photos were found.","error");return;}
-    setBusy(true);
-    var added=0,failed=0;
-    for(var i=0;i<t.ok.length;i++){
-      var f=t.ok[i];
-      say(statusEl,"Reading "+(i+1)+" of "+t.ok.length+"\u2026");
-      var url=URL.createObjectURL(f);
-      try{
-        var img=await loadImg(url);
-        if(img.naturalWidth*img.naturalHeight>MAX_PIXELS){throw new Error("big");}
-        var exif=null;
-        try{exif=readExif(await f.slice(0,1048576).arrayBuffer());}catch(e){exif=null;}
-        var info=buildSections(f,img.naturalWidth,img.naturalHeight,exif);
-        items.push({id:nextId++,file:f,url:url,w:img.naturalWidth,h:img.naturalHeight,thumb:thumbOf(img,96),sections:info.sections,gps:info.gps,hasExif:info.hasExif});
-        added++;
-      }catch(e){revoke(url);failed++;}
-    }
-    setBusy(false);
-    var msg=(added?"Added "+added+" photo"+(added===1?"":"s")+". ":"")+(failed?failed+" could not be opened as an image. ":"")+t.skipped;
-    if(!added){say(statusEl,msg.trim()||"Nothing was added.","error");return;}
-    if(selId===null||!byId(selId)){selId=items[items.length-added].id;}
-    uploadView.classList.add("hidden");workView.classList.remove("hidden");
-    renderList();renderSelected();
-    say(actionStatus,msg.trim(),(failed||t.skipped)?"":"ok");
-  }
-
-  function renderList(){
-    fileList.innerHTML="";
-    countLabel.textContent="Photos ("+items.length+" of "+MAX_FILES+")";
-    items.forEach(function(it){
-      var row=document.createElement("div");row.className="li"+(it.id===selId?" sel":"");row.setAttribute("role","listitem");
-      var main=document.createElement("button");main.type="button";main.className="li-main";main.setAttribute("aria-pressed",it.id===selId?"true":"false");
-      var im=document.createElement("img");im.alt="";if(it.thumb){im.src=it.thumb;}
-      var tx=document.createElement("span");tx.className="li-text";
-      var nm=document.createElement("span");nm.className="li-name";nm.textContent=it.file.name||"image";
-      var sub=document.createElement("span");sub.className="li-sub";
-      sub.textContent=fmtBytes(it.file.size)+" \u2022 "+(it.gps?"GPS found":it.hasExif?"EXIF found":"no EXIF");
-      if(it.gps){sub.className="li-sub err";}
-      tx.appendChild(nm);tx.appendChild(sub);main.appendChild(im);main.appendChild(tx);
-      on(main,"click",function(){selId=it.id;renderList();renderSelected();});
-      var act=document.createElement("span");act.className="li-act";
-      var rm=document.createElement("button");rm.type="button";rm.className="li-btn";rm.textContent="\u2715";rm.setAttribute("aria-label","Remove "+(it.file.name||"photo"));
-      on(rm,"click",function(){removeItem(it.id);});
-      act.appendChild(rm);row.appendChild(main);row.appendChild(act);fileList.appendChild(row);
-    });
-  }
-
-  function renderSelected(){
-    var it=byId(selId);
-    metaContainer.innerHTML="";filterInput.value="";
-    if(!it){previewImg.removeAttribute("src");fileMetaText.textContent="";gpsWarn.classList.add("hidden");return;}
-    previewImg.src=it.url;
-    fileMetaText.textContent=(it.file.name||"image")+" \u2022 "+fmtBytes(it.file.size);
-    it.sections.forEach(function(s){addSection(s);});
-    if(!it.hasExif){
-      var note=document.createElement("div");note.className="status";
-      note.textContent="No EXIF camera metadata was found in this image. It may have been removed when the file was saved or shared.";
-      metaContainer.appendChild(note);
-    }
-    gpsWarn.classList.toggle("hidden",!it.gps);
-  }
-
-  function addSection(s){
-    var sec=document.createElement("div");sec.className="meta-section";
-    var h3=document.createElement("h3");h3.textContent=s.title;sec.appendChild(h3);
-    var table=document.createElement("table");table.className="meta-table";
-    s.rows.forEach(function(r){
-      var tr=document.createElement("tr"),a=document.createElement("td"),b=document.createElement("td");
-      a.textContent=r.k;
-      if(r.links){r.links.forEach(function(l){var link=document.createElement("a");link.className="gps-link";link.href=l.h;link.target="_blank";link.rel="noopener noreferrer";link.textContent=l.t;b.appendChild(link);});}
-      else{b.textContent=r.v;}
-      tr.appendChild(a);tr.appendChild(b);table.appendChild(tr);
-    });
-    sec.appendChild(table);metaContainer.appendChild(sec);
-  }
-
-  function removeItem(id){
-    if(busy){return;}
-    var idx=-1;for(var i=0;i<items.length;i++){if(items[i].id===id){idx=i;}}
-    if(idx<0){return;}
-    revoke(items[idx].url);items.splice(idx,1);
-    if(!items.length){resetAll();return;}
-    if(selId===id){selId=items[Math.min(idx,items.length-1)].id;}
-    renderList();renderSelected();say(actionStatus,"");
-  }
-  function resetAll(){
-    items.forEach(function(it){revoke(it.url);});
-    items=[];selId=null;
-    fileList.innerHTML="";metaContainer.innerHTML="";previewImg.removeAttribute("src");
-    say(actionStatus,"");say(uploadStatus,"");progress(null);
-    workView.classList.add("hidden");uploadView.classList.remove("hidden");
-  }
-
-  on(filterInput,"input",function(){
-    var q=filterInput.value.trim().toLowerCase();
-    metaContainer.querySelectorAll(".meta-section").forEach(function(sec){
-      var secMatch=sec.querySelector("h3").textContent.toLowerCase().indexOf(q)!==-1,any=false;
-      sec.querySelectorAll("tr").forEach(function(row){
-        var show=q===""||secMatch||row.textContent.toLowerCase().indexOf(q)!==-1;
-        row.style.display=show?"":"none";if(show){any=true;}
-      });
-      sec.style.display=any?"":"none";
-    });
-  });
-
-  /* ---------- exports ---------- */
-  function asText(it){
-    var out=[it.file.name||"image",""];
-    it.sections.forEach(function(s){
-      out.push(s.title);
-      s.rows.forEach(function(r){out.push("  "+r.k+": "+(r.links?r.links.map(function(l){return l.h;}).join("  "):r.v));});
-      out.push("");
-    });
-    return out.join("\n").trim();
-  }
-  function asObject(it){
-    var o={};
-    it.sections.forEach(function(s){o[s.title]={};s.rows.forEach(function(r){o[s.title][r.k]=r.links?r.links[0].h:r.v;});});
-    return o;
-  }
-  on($("copyTextBtn"),"click",function(){
-    var it=byId(selId);if(!it){return;}
-    var text=asText(it);
-    function fallback(){
-      var ta=document.createElement("textarea");ta.value=text;ta.style.position="fixed";ta.style.opacity="0";
-      document.body.appendChild(ta);ta.select();
-      var ok=false;try{ok=document.execCommand("copy");}catch(e){}
-      ta.remove();
-      say(actionStatus,ok?"Copied to clipboard.":"Copy was blocked by your browser. Use Download as JSON instead.",ok?"ok":"error");
-    }
-    if(navigator.clipboard&&navigator.clipboard.writeText){
-      navigator.clipboard.writeText(text).then(function(){say(actionStatus,"Copied to clipboard.","ok");},fallback);
-    }else{fallback();}
-  });
-  on($("downloadJsonBtn"),"click",function(){
-    var it=byId(selId);if(!it){return;}
-    saveBlob(new Blob([JSON.stringify(asObject(it),null,2)],{type:"application/json"}),stemOf(it.file.name)+"-metadata.json");
-    say(actionStatus,"JSON file downloaded.","ok");
-  });
-  on($("downloadAllJsonBtn"),"click",function(){
-    if(!items.length){return;}
-    var all={},used={};
-    items.forEach(function(it){all[uniqueName(it.file.name||"image",used)]=asObject(it);});
-    saveBlob(new Blob([JSON.stringify(all,null,2)],{type:"application/json"}),"all-photos-metadata.json");
-    say(actionStatus,"JSON file with "+items.length+" photo"+(items.length===1?"":"s")+" downloaded.","ok");
-  });
-
-  async function cleanItem(it){
-    var type=it.file.type==="image/png"?"image/png":it.file.type==="image/webp"?"image/webp":"image/jpeg";
-    var img=await loadImg(it.url);
-    var c=document.createElement("canvas");c.width=img.naturalWidth;c.height=img.naturalHeight;
-    var ctx=c.getContext("2d");
-    if(!ctx){throw new Error("ctx");}
-    if(type==="image/jpeg"){ctx.fillStyle="#ffffff";ctx.fillRect(0,0,c.width,c.height);}
-    ctx.drawImage(img,0,0);
-    var blob=await canvasBlob(c,type,0.95);
-    c.width=1;c.height=1;
-    if(!blob){throw new Error("blob");}
-    var ext=blob.type==="image/png"?"png":blob.type==="image/webp"?"webp":"jpg";
-    return {blob:blob,ext:ext};
-  }
-  on($("cleanBtn"),"click",async function(){
-    var it=byId(selId);if(!it||busy){return;}
-    setBusy(true);say(actionStatus,"Removing metadata\u2026");
-    try{
-      var r=await cleanItem(it);
-      saveBlob(r.blob,stemOf(it.file.name)+"-clean."+r.ext);
-      say(actionStatus,"Clean copy downloaded. All metadata was removed.","ok");
-    }catch(e){say(actionStatus,"Could not create the clean image. Try a smaller photo.","error");}
-    setBusy(false);
-  });
-  on($("cleanAllBtn"),"click",async function(){
-    if(!items.length||busy){return;}
-    setBusy(true);
-    var files=[],used={},fail=0;
-    for(var i=0;i<items.length;i++){
-      say(actionStatus,"Cleaning "+(i+1)+" of "+items.length+"\u2026");progress(i/items.length);
-      try{
-        var r=await cleanItem(items[i]);
-        files.push({name:uniqueName(stemOf(items[i].file.name)+"-clean."+r.ext,used),data:await blobToU8(r.blob)});
-      }catch(e){fail++;}
-    }
-    progress(null);
-    if(!files.length){say(actionStatus,"None of the photos could be cleaned. Try smaller photos.","error");setBusy(false);return;}
-    try{
-      saveBlob(buildZip(files),"clean-photos.zip");
-      say(actionStatus,"ZIP downloaded with "+files.length+" clean photo"+(files.length===1?"":"s")+"."+(fail?" "+fail+" failed.":""),fail?"":"ok");
-    }catch(e){say(actionStatus,"Could not build the ZIP file. Please download photos one by one.","error");}
-    setBusy(false);
-  });
-
-  on($("addMoreBtn"),"click",function(){$("fileInput").click();});
-  on($("clearAllBtn"),"click",function(){if(!busy){resetAll();}});
-
-  intake({dropZone:$("dropZone"),dropTarget:$("toolBox"),input:$("fileInput"),selectBtn:$("selectBtn"),onFiles:addFiles});
-
-})();
-</script>
+<script src="/assets/js/image-exif-viewer.js" defer></script>
 <script src="/shared/shared.js" defer></script>
 </body>
 </html>
