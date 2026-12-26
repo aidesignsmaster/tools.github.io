@@ -22,7 +22,7 @@
 <div id="site-header"></div>
 <main class="container">
 <section class="hero compact"><h1><span class="blue-text">Text Diff Checker: Compare Two Texts Online</span></h1><p>Paste the old version and the new one. Changed lines light up in red and green.</p><div class="trust"><span>Free</span><span>No sign-up</span><span>Works on mobile</span></div></section>
-<section class="tool" id="tool"><div class="field"><label for="old">Original text</label><textarea id="old" rows="8"></textarea></div><div class="field"><label for="new">Changed text</label><textarea id="new" rows="8"></textarea></div><p><label><input type="checkbox" id="case"> Ignore capital letters</label> <label><input type="checkbox" id="space"> Ignore extra spaces</label></p><button type="button" class="button primary" id="compare">Compare text</button> <button type="button" class="button secondary" id="swap">Swap</button> <button type="button" class="button secondary" id="clear">Clear</button><p id="summary" role="status"></p><div id="result"></div></section>
+<section class="tool" id="tool"><div class="field"><label for="old">Original text</label><textarea id="old" rows="8"></textarea></div><div class="field"><label for="new">Changed text</label><textarea id="new" rows="8"></textarea></div><p><label><input type="checkbox" id="case"> Ignore capital letters</label> <br><label><input type="checkbox" id="space"> Ignore extra spaces</label></p><button type="button" class="button primary" id="compare">Compare text</button> <button type="button" class="button secondary" id="swap">Swap</button> <button type="button" class="button secondary" id="clear">Clear</button> <button type="button" class="button secondary" id="copy">Copy result</button><p id="summary" role="status"></p><div id="result"></div></section>
 <noscript><p class="notice">This tool needs JavaScript.</p></noscript>
 <article class="content"><div class="content-card">
 <nav class="toc" aria-label="On this page"><a href="#s1">How to use</a><a href="#s2">Guide</a><a href="#faq">FAQ</a></nav>
@@ -59,7 +59,42 @@
 </div></article>
 </main>
 <div id="site-footer"></div>
-<script src="/assets/js/text-diff-checker.js" defer></script>
+<script>
+(() => {
+"use strict";
+const $=(i)=>document.getElementById(i), a=$("old"), b=$("new"), out=$("result"), sum=$("summary");
+const esc=(s)=>s.replace(/[&<>]/g,(c)=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+function diff(x,y,key){
+  const n=x.length,m=y.length,t=Array.from({length:n+1},()=>new Uint32Array(m+1));
+  for(let i=n-1;i>=0;i--)for(let j=m-1;j>=0;j--)t[i][j]=key(x[i])===key(y[j])?t[i+1][j+1]+1:Math.max(t[i+1][j],t[i][j+1]);
+  const r=[];let i=0,j=0;
+  while(i<n||j<m){
+    if(i<n&&j<m&&key(x[i])===key(y[j])){r.push([" ",y[j]]);i++;j++;}
+    else if(i<n&&(j>=m||t[i+1][j]>=t[i][j+1]))r.push(["-",x[i++]]);
+    else r.push(["+",y[j++]]);
+  }
+  return r;
+}
+function run(){
+  if(!a.value&&!b.value){sum.textContent="Paste text in both boxes first.";out.innerHTML="";return;}
+  const x=a.value.split("\n"),y=b.value.split("\n");
+  if(x.length>3000||y.length>3000){sum.textContent="Please compare up to 3000 lines at a time.";return;}
+  const key=(s)=>{if($("space").checked)s=s.replace(/\s+/g," ").trim();return $("case").checked?s.toLowerCase():s;};
+  const r=diff(x,y,key);let add=0,del=0;
+  out.innerHTML=r.map(([k,s])=>{if(k==="+")add++;if(k==="-")del++;return `<div class="d${k==="+"?" add":k==="-"?" del":""}">${k} ${esc(s)}</div>`;}).join("");
+  sum.textContent=add||del?`${add} lines added, ${del} lines removed.`:"No differences found.";
+}
+$("compare").addEventListener("click",run);
+$("swap").addEventListener("click",()=>{[a.value,b.value]=[b.value,a.value];run();});
+$("clear").addEventListener("click",()=>{a.value=b.value="";out.innerHTML=sum.textContent="";});
+$("copy").addEventListener("click",()=>{
+  const t=[...out.children].map((d)=>d.textContent).join("\n");
+  if(!t){sum.textContent="Compare the two texts first, then copy.";return;}
+  const old=()=>{const x=document.createElement("textarea");x.value=t;document.body.appendChild(x);x.select();const ok=document.execCommand("copy");x.remove();sum.textContent=ok?"Result copied.":"Copy did not work. Press and hold the result to select it.";};
+  if(navigator.clipboard)navigator.clipboard.writeText(t).then(()=>{sum.textContent="Result copied.";},old);else old();
+});
+})();
+</script>
 <script src="/shared/shared.js" defer></script>
 </body>
 </html>
