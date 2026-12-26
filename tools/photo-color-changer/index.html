@@ -2,702 +2,78 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Photo Color Changer: Recolor Any Object | Working Tools Box</title>
-<meta name="description" content="Click a color in your photo and change it to any other color. Soft edges, natural shading, a restore brush and up to 8 changes. Free and private, no upload.">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#7c3aed">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Change Color in Photo Online: Tap and Recolor Free</title>
+<meta name="description" content="Free photo color changer: tap a color in your picture, choose a new one and download. Replace dress, object or background color. No upload, no sign-up.">
 <link rel="canonical" href="https://wtoolsbox.com/tools/photo-color-changer/">
-
+<meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Photo Color Changer: Recolor Any Object | Working Tools Box">
-<meta property="og:description" content="Click a color in your photo and change it to any other color. Soft edges, natural shading, a restore brush and up to 8 changes. Free and private, no upload.">
+<meta property="og:title" content="Change Color in Photo Online: Tap and Recolor Free">
+<meta property="og:description" content="Free photo color changer: tap a color in your picture, choose a new one and download. Replace dress, object or background color. No upload, no sign-up.">
 <meta property="og:url" content="https://wtoolsbox.com/tools/photo-color-changer/">
-<meta property="og:site_name" content="Working Tools Box">
-<meta property="og:image" content="https://wtoolsbox.com/images/tools/photo-color-changer-og.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="800">
-<meta property="og:image:alt" content="Photo Color Changer banner showing a photo, a clicked color and recolor controls with swatches and sliders.">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Photo Color Changer: Recolor Any Object | Working Tools Box">
-<meta name="twitter:description" content="Click a color in your photo and change it to any other color. Soft edges, natural shading, a restore brush and up to 8 changes. Free and private, no upload.">
-<meta name="twitter:image" content="https://wtoolsbox.com/images/tools/photo-color-changer-og.jpg">
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebApplication",
-  "name": "Photo Color Changer",
-  "url": "https://wtoolsbox.com/tools/photo-color-changer/",
-  "applicationCategory": "MultimediaApplication",
-  "operatingSystem": "Any",
-  "browserRequirements": "Requires JavaScript",
-  "isAccessibleForFree": true,
-  "inLanguage": "en",
-  "description": "Changes the colors of objects in a photo by clicking them, with similar-color or connected-area selection, soft edges, natural shading, hue shift, a restore brush and up to eight changes, in the browser.",
-  "image": "https://wtoolsbox.com/images/tools/photo-color-changer-og.jpg",
-  "featureList": [
-    "Click any color to change it",
-    "Similar colors or connected area only",
-    "Soft edges and natural shading",
-    "Hue shift method",
-    "Up to 8 separate changes",
-    "Restore brush for mistakes",
-    "Hold to compare with the original",
-    "Save as PNG, JPG or WebP",
-    "Runs in the browser with no upload"
-  ],
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Is my photo uploaded to a server?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. The color change is done in your browser with the Canvas API, so your photo never leaves your device."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do I change only one object?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Choose Only the connected area I clicked. The change then spreads only to touching pixels of a similar color, so a second object of the same color stays as it was."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Why did other parts of my photo change too?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Those parts had similar colors. Lower the Selection range, switch to the connected area option, or paint over the mistake with the Restore Brush."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I change more than one color?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Click another color to add a new change, up to 8 in total. Select any change in the list to edit its color, range or method, or remove it with the cross."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What does Keep natural shading do?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "It keeps the light and dark detail of the original, so a red shirt turned blue still shows folds and highlights instead of becoming a flat blue shape."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What are the size limits?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Photos can be JPG, PNG or WebP up to 10 MB. Larger pictures are scaled down to 2000 pixels on the long side for editing and saving."
-      }
-    }
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Working Tools Box",
-      "item": "https://wtoolsbox.com/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Photo Color Changer",
-      "item": "https://wtoolsbox.com/tools/photo-color-changer/"
-    }
-  ]
-}
-</script>
-
-<style>
-  *{box-sizing:border-box}
-  :root{
-    --purple:#7c3aed;--pink:#ec4899;--blue:#2563eb;
-    --white:#ffffff;--bg:#fbfbfd;--border:#e6e4ee;--text:#1c1b26;--muted:#6b6878;
-    --soft:#fbf9ff;--error:#c0392b;--focus:#4338ca;--radius:16px;
-    --shadow:0 4px 24px rgba(40,20,80,0.06);
-  }
-  body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
-  .container{width:min(1100px,calc(100% - 32px));margin:auto}
-  .grad-text{background:linear-gradient(90deg,var(--purple),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
-
-  .site-header{border-bottom:1px solid var(--border);background:#fff;position:sticky;top:0;z-index:10}
-  .nav{height:64px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
-  .brand{font-weight:800;text-decoration:none;font-size:19px}
-  .nav nav{display:flex;gap:20px;flex-wrap:wrap}
-  .nav nav a{color:var(--text);text-decoration:none;font-weight:600;font-size:14px}
-  .nav nav a:hover{color:var(--purple)}
-
-  .hero{text-align:center;padding:44px 0 20px}
-  .hero h1{font-size:clamp(28px,5vw,42px);margin:0 0 12px;font-weight:800}
-  .hero p{color:var(--muted);max-width:680px;margin:auto}
-
-  .notice{background:#f0fdf4;border:1px solid #bbf7d0;color:#166534;border-radius:12px;padding:12px 18px;font-size:.9rem;margin:20px 0}
-
-  .tool{margin:15px auto 40px;border:1px solid var(--border);border-radius:20px;padding:26px;background:#fff;box-shadow:var(--shadow)}
-
-  .upload{border:2px dashed #d6cff5;border-radius:var(--radius);padding:38px 18px;text-align:center;background:var(--soft);cursor:pointer}
-  .upload:hover{border-color:var(--purple)}
-  .upload svg{width:48px;height:48px;margin:0 auto 12px;color:var(--purple)}
-  input[type=file]{display:none}
-
-  .button{border:2px solid transparent;border-radius:12px;padding:12px 24px;font-weight:700;cursor:pointer;font-size:15px;display:inline-flex;align-items:center;gap:8px;font-family:inherit}
-  .primary{background:linear-gradient(90deg,var(--blue),var(--purple));color:#fff}
-  .primary:hover{opacity:.92}
-  .primary:disabled{opacity:.5;cursor:not-allowed}
-  .secondary{background:#fff;color:#4c1d95;border-color:#cabdf7}
-  .secondary:hover{background:#f8f6ff}
-  .button:focus-visible,input:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
-
-  .status{margin-top:14px;font-size:14px;color:var(--muted)}
-  .status.error{color:var(--error);font-weight:600}
-
-  .grid2{display:grid;grid-template-columns:1fr 300px;gap:22px;align-items:start}
-  .canvas-wrap{background:#111827;border-radius:14px;min-height:340px;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:10px}
-  #workCanvas{max-width:100%;max-height:520px;display:block;cursor:crosshair}
-
-  .panel{border:1px solid var(--border);border-radius:14px;padding:16px;background:#fff}
-  .panel label{display:block;font-size:13px;font-weight:700;margin:14px 0 6px}
-  .panel label:first-of-type{margin-top:0}
-  input[type=range]{width:100%}
-  .swatch-row{display:flex;align-items:center;gap:10px}
-  .swatch{width:38px;height:38px;border-radius:8px;border:2px solid var(--border);flex-shrink:0}
-  input[type=color]{width:100%;height:38px;border:1px solid #d1d5db;border-radius:8px;padding:2px;cursor:pointer}
-  .checkbox-row{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;margin:16px 0 0}
-  .hint{font-size:12px;color:var(--muted);margin-top:6px}
-
-  .content{padding:0 0 55px}
-  .content h2{font-size:1.4rem;margin-top:34px;font-weight:800}
-  .content p,.content li{color:#3c3a46}
-  .faq{border:1px solid var(--border);border-radius:12px;padding:6px 18px;margin-bottom:12px;background:#fff}
-  .faq summary{font-size:1rem;font-weight:700;margin:14px 0;cursor:pointer;list-style:none}
-  .faq summary::-webkit-details-marker{display:none}
-  .faq summary::after{content:"+";float:right;color:var(--purple);font-weight:800;font-size:1.2rem}
-  .faq[open] summary::after{content:"\2212"}
-  .faq p{padding-bottom:14px;margin-top:0}
-
-  .site-footer{border-top:1px solid var(--border);padding:28px 0;color:var(--muted);font-size:14px}
-  .footer-inner{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
-  .footer-inner nav{display:flex;gap:20px}
-  .footer-inner nav a{color:var(--muted);text-decoration:none;font-weight:600}
-  .footer-inner nav a:hover{color:var(--purple)}
-
-  .hidden{display:none!important}
-  @media(max-width:800px){.grid2{grid-template-columns:1fr}}
-  @media(max-width:640px){.tool{padding:18px}.upload{padding:26px 14px}}
-  .tabs{display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap}
-  .tab{border:2px solid var(--border);background:#fff;border-radius:999px;padding:8px 18px;font-weight:700;cursor:pointer;font-family:inherit;font-size:14px;color:var(--text)}
-  .tab.on{background:linear-gradient(90deg,var(--blue),var(--purple));color:#fff;border-color:transparent}
-  .tab:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.upload:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
-  .grid2{display:grid;grid-template-columns:1fr 310px;gap:22px;align-items:start}
-  .panel{border:1px solid var(--border);border-radius:14px;padding:16px;background:#fff}
-  .panel label{display:block;font-size:13px;font-weight:700;margin:14px 0 6px}
-  .panel label:first-child{margin-top:0}
-  .panel select,.panel input[type=text],.field-text{width:100%;padding:9px;border:1px solid #d1d5db;border-radius:8px;font-size:14px;font-family:inherit;background:#fff;color:var(--text)}
-  .panel input[type=color]{width:100%;height:38px;border:1px solid #d1d5db;border-radius:8px;padding:2px;background:#fff;cursor:pointer}
-  .panel input[type=range]{width:100%}
-  .check{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:14px;font-weight:600}
-  .check input{width:18px;height:18px}
-  .row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-  .upload.drag{border-color:var(--purple);background:#f3edff}
-  .tip{font-size:12px;color:var(--muted);margin:8px 0 0}
-  .btn-row{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
-  .button[disabled]{opacity:.55;cursor:not-allowed}
-  .mini{border:1px solid var(--border);background:#fff;border-radius:8px;font-size:11px;font-weight:700;padding:3px 9px;margin-top:6px;cursor:pointer;color:#4c1d95;font-family:inherit}
-  .mini:hover{background:#f8f6ff}
-  .tabmock{display:inline-flex;align-items:center;gap:8px;background:#e8e6f2;border-radius:10px 10px 0 0;padding:8px 14px;font-size:13px;max-width:100%;margin-top:8px}
-  .tabmock img{width:16px;height:16px;display:block}
-  .tabmock span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:200px}
-  .faq-list{border-top:1px solid var(--border)}
-  .faq{border-bottom:1px solid var(--border);padding:4px 2px}
-  .faq h3{font-size:1.02rem;font-weight:700;margin:14px 0 6px}
-  .faq p{margin:0 0 14px}
-  .steps{padding-left:20px}
-  .steps li{margin-bottom:8px}
-  .related{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-  .related a{display:inline-block;background:#f8f6ff;border:1px solid var(--border);color:#7209b7;font-size:.85rem;font-weight:600;padding:7px 14px;border-radius:999px;text-decoration:none}
-  .related a:hover{border-color:#7209b7}
-  .imgwrap{position:relative}
-  #imgCanvas{width:100%;height:auto;border-radius:14px;border:1px solid var(--border);display:block;cursor:crosshair;background:#f8fafc}
-  .hoverchip{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted);margin-top:8px;font-family:ui-monospace,Consolas,monospace}
-  .hoverchip i{display:inline-block;width:18px;height:18px;border-radius:5px;border:1px solid rgba(0,0,0,.15);background:#fff}
-  .palette-item{position:relative}
-  .palette-item .x{position:absolute;top:4px;right:6px;border:0;background:transparent;font-size:16px;cursor:pointer;color:#6b6878;line-height:1}
-  .palette-item .nm{font-family:inherit;font-size:11px;color:var(--muted);display:block}
-  .palette-item .ct{font-family:inherit;font-size:11px;color:#3c3a46;display:block}
-  .export-box{width:100%;min-height:130px;background:#111827;color:#e5e7eb;border-radius:10px;padding:14px;font-family:ui-monospace,Consolas,monospace;font-size:12.5px;border:0;resize:vertical}
-  .harm-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0}
-  .harm-row b{font-size:12px;width:130px}
-  .harm-sw{display:flex;gap:6px;flex-wrap:wrap}
-  .harm-sw button{width:56px;height:40px;border-radius:8px;border:1px solid rgba(0,0,0,.12);cursor:pointer;font-size:9px;font-weight:700;font-family:ui-monospace,monospace}
-  .sub{font-weight:700;margin:22px 0 8px}
-  @media(max-width:800px){.grid2{grid-template-columns:1fr}.harm-row b{width:100%}}
-
-  .tool-figure{margin:20px 0}
-  .tool-figure img{width:100%;height:auto;border-radius:14px;border:1px solid var(--border);display:block}
-  .tool-figure figcaption{font-size:13px;color:var(--muted);margin-top:8px}
-  .related-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin-top:12px}
-  .related-grid a{display:flex;flex-direction:column;gap:4px;padding:14px 16px;border:1px solid var(--border);border-radius:14px;background:#fff;text-decoration:none;color:var(--text);min-height:64px}
-  .related-grid a:hover{border-color:#7209b7}
-  .related-grid a strong{color:#7209b7}
-  .related-grid a span{font-size:13px;color:var(--muted)}
-  button,.button,.tab,select,input[type=number]{touch-action:manipulation}
-  .button,.tab,.mini{min-height:44px}
-  .mini{padding:6px 14px}
-  .palette-item .x{width:40px;height:40px;top:0;right:0}
-  .check{min-height:40px}
-  .panel select,.panel input[type=text],.panel input[type=number],.field-text,select.field-text{min-height:42px;box-sizing:border-box}
-  #imgCanvas{touch-action:manipulation}
-  img,canvas,svg{max-width:100%}
-
-  .editor{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:22px;align-items:start}
-  .canvas-wrap{background:#111827;border-radius:14px;min-height:260px;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:10px}
-  #mainCanvas{max-width:100%;max-height:640px;width:auto;height:auto;display:block;cursor:crosshair}
-  .swatch-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-  .sw{width:40px;height:40px;border-radius:50%;border:2px solid #d1d5db;cursor:pointer;padding:0}
-  .sw.on{outline:3px solid var(--purple);outline-offset:2px}
-  .ops-list{display:flex;flex-wrap:wrap;gap:8px;min-height:8px}
-  .op{display:inline-flex;align-items:center;border:2px solid var(--border);border-radius:999px;background:#fff}
-  .op.on{border-color:var(--purple);background:#f3edff}
-  .op-main{display:inline-flex;align-items:center;gap:6px;border:0;background:transparent;cursor:pointer;padding:6px 6px 6px 12px;min-height:44px;font-family:inherit}
-  .op-main i{display:inline-block;width:22px;height:22px;border-radius:50%;border:1px solid rgba(0,0,0,.2)}
-  .op-x{width:40px;height:44px;border:0;background:transparent;cursor:pointer;font-size:18px;color:#6b6878}
-  #opControls label,#brushBox label{display:block;font-size:13px;font-weight:700;margin:12px 0 6px}
-  #opControls label.check{display:flex}
-  #opControls input[type=range],#brushBox input[type=range]{width:100%}
-  .hoverchip{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted);margin-top:8px;font-family:ui-monospace,Consolas,monospace}
-  .hoverchip i{display:inline-block;width:18px;height:18px;border-radius:5px;border:1px solid rgba(0,0,0,.15);background:#fff}
-  .panel select{min-height:42px}
-  .panel input[type=color]{height:42px}
-  @media(max-width:900px){.editor{grid-template-columns:1fr}}
-</style>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="stylesheet" href="/assets/css/style.css">
+<style>.tool textarea{width:100%;box-sizing:border-box}.d{font-family:monospace;white-space:pre-wrap;word-break:break-word;padding:2px 8px}.d.add{background:rgba(34,197,94,.22)}.d.del{background:rgba(239,68,68,.22)}#canvas{max-width:100%;height:auto;cursor:crosshair}#swatch{height:56px;border-radius:8px;margin:12px 0}.sw{width:40px;height:40px;border:1px solid #888;border-radius:6px;margin:4px;cursor:pointer}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Photo Color Changer", "url": "https://wtoolsbox.com/tools/photo-color-changer/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I change dress color in a photo?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if the dress color differs clearly from the rest. Adjust the range."}}, {"@type": "Question", "name": "Is my photo uploaded?", "acceptedAnswer": {"@type": "Answer", "text": "No. It stays in your browser."}}, {"@type": "Question", "name": "Why did the background change too?", "acceptedAnswer": {"@type": "Answer", "text": "It had a similar color. Lower the range or crop first."}}, {"@type": "Question", "name": "Can I change several colors?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Tap them one by one."}}, {"@type": "Question", "name": "Can I undo?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, step by step, or use Reset."}}, {"@type": "Question", "name": "Is it free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with no watermark."}}, {"@type": "Question", "name": "Does it use AI?", "acceptedAnswer": {"@type": "Answer", "text": "No. It matches colors, so shapes are not detected."}}]}</script>
 </head>
 <body>
-
+<a class="skip-link" href="#tool">Skip to the tool</a>
 <div id="site-header"></div>
-
 <main class="container">
-  <section class="hero">
-    <h1 class="grad-text">Photo Color Changer</h1>
-    <p>Click any color in your photo and change it to a new one &mdash; with soft edges, natural shading and a restore brush. Free, in your browser.</p>
-  </section>
-
-  <div class="notice">
-    <b>100% free, no upload:</b> Your photo is edited locally in your browser and never leaves your device.
-  </div>
-
-  <noscript><div class="notice" style="background:#fef2f2;border-color:#fecaca;color:#991b1b">This tool needs JavaScript. Please enable it in your browser to change colors.</div></noscript>
-
-  <section class="tool" aria-label="Photo Color Changer Tool">
-
-    <div id="uploadView">
-      <div class="upload" id="dropZone" tabindex="0" role="button" aria-label="Choose a photo or drop it here">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 16l4.586-4.586a2 2 0 0 1 2.828 0L16 16m-2-2l1.586-1.586a2 2 0 0 1 2.828 0L20 14M14 8h.01M6 20h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2z"/></svg>
-        <p style="font-weight:700;margin:0 0 12px">Drop your photo here, paste it (Ctrl+V), or</p>
-        <input type="file" id="fileInput" accept="image/jpeg,image/png,image/webp">
-        <button type="button" class="button primary" id="selectBtn">Select Photo</button>
-        <p class="tip">JPG, PNG or WebP &middot; up to 10 MB</p>
-      </div>
-      <div id="uploadStatus" class="status" role="status"></div>
-    </div>
-
-    <div id="editorView" class="hidden">
-      <div class="editor">
-        <div>
-          <div class="canvas-wrap"><canvas id="mainCanvas" aria-label="Your photo. Click a color to change it."></canvas></div>
-          <div class="hoverchip"><i id="hoverDot"></i><span id="hoverText">Click a color in the photo to change it.</span></div>
-          <div id="actionStatus" class="status" role="status" aria-live="polite"></div>
-        </div>
-
-        <div class="panel">
-          <div class="tabs" role="group" aria-label="Tool">
-            <button type="button" class="tab on" id="pickTab" aria-pressed="true">Pick &amp; Recolor</button>
-            <button type="button" class="tab" id="brushTab" aria-pressed="false">Restore Brush</button>
-          </div>
-
-          <div id="pickBox">
-            <p class="tip" style="margin:0 0 8px">Changes (up to 8):</p>
-            <div id="opsList" class="ops-list" role="list"></div>
-            <div class="row2" style="margin-top:8px">
-              <button type="button" class="button secondary" id="undoBtn" style="justify-content:center">Undo Last</button>
-              <button type="button" class="button secondary" id="clearBtn" style="justify-content:center">Clear All</button>
-            </div>
-
-            <div id="opControls" class="hidden">
-              <label>New color</label>
-              <div class="swatch-row" id="newSwatches" role="group" aria-label="New color"></div>
-              <input type="color" id="newColor" value="#2563eb" aria-label="Custom new color" style="margin-top:8px">
-
-              <label for="methodSel">Method</label>
-              <select id="methodSel"><option value="replace">Replace with the new color</option><option value="shift">Shift the hue</option></select>
-              <div id="shiftBlock" class="hidden"><label for="shiftRange">Hue shift: <span id="shiftVal">120</span>&deg;</label><input type="range" id="shiftRange" min="0" max="360" value="120"></div>
-
-              <label for="tolRange">Selection range: <span id="tolVal">22</span></label>
-              <input type="range" id="tolRange" min="3" max="70" value="22">
-              <label for="softRange">Edge softness: <span id="softVal">10</span></label>
-              <input type="range" id="softRange" min="0" max="40" value="10">
-
-              <label for="areaSel">Where to change</label>
-              <select id="areaSel"><option value="similar">All similar colors in the photo</option><option value="connected">Only the connected area I clicked</option></select>
-              <label class="check"><input type="checkbox" id="shadowChk" checked><span>Include shadows and highlights</span></label>
-              <label class="check"><input type="checkbox" id="keepChk" checked><span>Keep natural shading</span></label>
-            </div>
-            <p id="pickHint" class="tip">Click a color in the photo to start.</p>
-          </div>
-
-          <div id="brushBox" class="hidden">
-            <p class="tip" style="margin:0 0 8px">Paint over areas that changed by mistake to bring back the original photo.</p>
-            <label for="brushSize">Brush size: <span id="brushVal">40</span></label>
-            <input type="range" id="brushSize" min="5" max="200" value="40">
-            <label for="brushMode">Brush mode</label>
-            <select id="brushMode"><option value="restore">Restore original</option><option value="reapply">Re-apply the change</option></select>
-            <button type="button" class="button secondary" id="brushClear" style="width:100%;justify-content:center;margin-top:10px">Clear Brush Marks</button>
-          </div>
-
-          <button type="button" class="button secondary" id="compareBtn" style="width:100%;justify-content:center;margin-top:16px" aria-pressed="false">Hold to Compare with Original</button>
-
-          <div class="row2" style="margin-top:16px">
-            <div><label for="outFmt" style="margin-top:0">Save as</label>
-              <select id="outFmt"><option value="png">PNG</option><option value="jpeg">JPG</option><option value="webp">WebP</option></select></div>
-            <div id="qBlock" class="hidden"><label for="outQ" style="margin-top:0">Quality: <span id="outQVal">92</span>%</label><input type="range" id="outQ" min="40" max="100" value="92"></div>
-          </div>
-          <div style="display:flex;flex-direction:column;gap:10px;margin-top:14px">
-            <button type="button" class="button primary" id="downloadBtn" style="justify-content:center">Download Photo</button>
-            <button type="button" class="button secondary" id="chooseAnotherBtn" style="justify-content:center">Choose Different Photo</button>
-          </div>
-        </div>
-      </div>
-    </div>
-
-  </section>
-
-  <section class="content">
-    <h2 class="grad-text">About This Photo Color Changer</h2>
-    <p>Changing the color of a car, a shirt, a wall or a flower usually needs a photo editor and a lot of patience. This photo color changer lets you click the color you want to change, pick a new one, and see the result at once. Your photo is edited inside your browser and is never uploaded.</p>
-    <figure class="tool-figure"><img src="/images/tools/photo-color-changer.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Photo Color Changer banner showing a photo, a clicked color and recolor controls with swatches and sliders." title="Photo Color Changer by Working Tools Box"><figcaption>Click a color in the photo, choose a new one and fine-tune the result.</figcaption></figure>
-    <p>The tool selects pixels by how close they are to the color you click, with soft edges so the change blends in. You can change every similar color in the photo or only the connected area you clicked, keep the natural shading, or shift the hue instead of replacing the color. Make up to eight changes, fix mistakes with the Restore Brush, hold a button to compare with the original, and save the result as PNG, JPG or WebP.</p>
-
-    <h2 class="grad-text">How to Change a Color in a Photo</h2>
-    <ol class="steps">
-      <li>Choose a photo, drop it on the page or paste it with Ctrl+V.</li>
-      <li>Click the color you want to change. The tool selects similar colors and shows the change in your list.</li>
-      <li>Pick a new color. Adjust Selection range and Edge softness until the right area is covered, or choose Only the connected area I clicked.</li>
-      <li>Use the Restore Brush for any spots that changed by mistake, hold Compare to check the original, then press Download Photo.</li>
-    </ol>
-
-    <h2 class="grad-text">Tips for a Natural Result</h2>
-    <ul>
-      <li>Click in the middle of a flat part of the object. The tool averages a small area around your click to pick the color.</li>
-      <li>Keep Include shadows and highlights on for objects with folds or reflections. Turn it off if the change spreads to areas it should not.</li>
-      <li>Use a small Selection range and a little Edge softness for objects with a clear edge, and a larger range for blurry or shaded areas.</li>
-      <li>Changing to white, black or gray works best with natural shading on. For a bold color change, pick a color of a similar brightness.</li>
-    </ul>
-
-    <h2 class="grad-text">When This Tool Helps</h2>
-    <p>Use it to preview a new wall or car color, try another color of clothing for a product photo, match a flower or a prop to a brand color, or fix an object that has the wrong color. To read a color value from a picture, use the <a href="/tools/image-color-picker/">Image Color Picker</a>, and to cut an object out of its background, use the <a href="/tools/image-background-remover/">Image Background Remover</a>.</p>
-
-    <h2 class="grad-text">Frequently Asked Questions</h2>
-    <div class="faq-list">
-      <div class="faq"><h3>Is my photo uploaded to a server?</h3><p>No. The color change is done in your browser with the Canvas API, so your photo never leaves your device.</p></div>
-      <div class="faq"><h3>How do I change only one object?</h3><p>Choose Only the connected area I clicked. The change then spreads only to touching pixels of a similar color, so a second object of the same color stays as it was.</p></div>
-      <div class="faq"><h3>Why did other parts of my photo change too?</h3><p>Those parts had similar colors. Lower the Selection range, switch to the connected area option, or paint over the mistake with the Restore Brush.</p></div>
-      <div class="faq"><h3>Can I change more than one color?</h3><p>Yes. Click another color to add a new change, up to 8 in total. Select any change in the list to edit its color, range or method, or remove it with the cross.</p></div>
-      <div class="faq"><h3>What does Keep natural shading do?</h3><p>It keeps the light and dark detail of the original, so a red shirt turned blue still shows folds and highlights instead of becoming a flat blue shape.</p></div>
-      <div class="faq"><h3>What are the size limits?</h3><p>Photos can be JPG, PNG or WebP up to 10 MB. Larger pictures are scaled down to 2000 pixels on the long side for editing and saving.</p></div>
-    </div>
-
-    <h2 class="grad-text">More Free Tools You May Need</h2>
-    <div class="related-grid">
-      <a href="/tools/image-color-picker/"><strong>Image Color Picker</strong><span>Pick the exact color of any spot in a picture.</span></a>
-      <a href="/tools/color-palette-extractor/"><strong>Color Palette Extractor</strong><span>Pull the main colors out of any image.</span></a>
-      <a href="/tools/image-background-remover/"><strong>Image Background Remover</strong><span>Cut the background out of a photo or logo.</span></a>
-      <a href="/tools/image-cropper/"><strong>Image Cropper</strong><span>Crop a picture to the area or size you need.</span></a>
-      <a href="/tools/image-resizer/"><strong>Image Resizer</strong><span>Change the width and height of an image.</span></a>
-      <a href="/tools/image-compressor/"><strong>Image Compressor</strong><span>Make image files smaller for faster pages.</span></a>
-    </div>
-  </section>
-
+<section class="hero compact"><h1><span class="blue-text">Photo Color Changer: Replace Any Color</span></h1><p>Tap a color in your photo and give it a new one.</p><div class="trust"><span>Free</span><span>No sign-up</span><span>Works on mobile</span></div></section>
+<section class="tool" id="tool"><div class="upload" id="upload"><p class="u-title">Add your photo</p><label class="button primary" for="file" style="cursor:pointer">Select a Picture</label><input type="file" id="file" accept="image/*"  style="display:block;position:absolute;width:1px;height:1px;opacity:0"><p class="u-sub">Your pictures stay on your device.</p></div><p class="help" id="msg" role="status"></p><div id="ed" hidden><p><label>New color <input type="color" id="to" value="#e11d48"></label></p><div class="field"><label for="tol">Match range</label><input type="range" id="tol" min="5" max="120" value="45"></div><canvas id="cv" style="max-width:100%;height:auto;display:block;margin:auto"></canvas><p class="help">Tap the color you want to change.</p><p><button type="button" class="button secondary small" id="undo">Undo</button> <button type="button" class="button secondary small" id="reset">Reset</button></p><button type="button" class="button primary" id="dl">Download photo</button></div></section>
+<noscript><p class="notice">This tool needs JavaScript.</p></noscript>
+<article class="content"><div class="content-card">
+<nav class="toc" aria-label="On this page"><a href="#s1">How to use</a><a href="#s2">Guide</a><a href="#faq">FAQ</a></nav>
+<h2 id="s0">See Your Picture in a Different Color</h2>
+<p>Would that shirt look better in green? How would the shop sign look in blue? Instead of imagining it, tap the color in your photo and try another one. This photo color changer finds the pixels close to the color you touched and recolors them, while keeping light and shadow so folds and texture can still be seen.</p><p>The work happens inside your browser. Your photo is not uploaded to a server, nothing is added to the saved file and no account is needed. It is a simple color replacement tool, so it works best when the thing you want to change has a color that is clearly different from its surroundings.</p>
+<h2 id="s1">How to Change a Color in a Photo</h2>
+<ol class="steps"><li><strong>Open</strong><br>Select a picture.</li><li><strong>Choose</strong><br>Pick the new color.</li><li><strong>Tap</strong><br>Touch the color to replace.</li><li><strong>Save</strong><br>Download the JPG.</li></ol><p>If too little changed, press Undo, move Match range to the right and tap again. If too much changed, undo and move it to the left. You can repeat the steps to recolor several parts one after another, using a different new color each time.</p>
+<h2 id="s2">Understanding the Match Range</h2>
+<p>A shirt is never one single color. Its bright side, shadow side and creases all have different values. The range tells the tool how far from your tapped pixel it may go. A small range is careful and leaves some patches behind. A large range covers more shades but may reach skin, walls or other objects with a similar tone.</p><p>The best method is to tap a middle tone, not the brightest highlight or the darkest fold. Then adjust the range in small steps. A second tap on a leftover patch often finishes the job more cleanly than one very wide setting.</p>
+<h2 id="s3">Where a Color Changer Is Useful</h2>
+<ul><li><strong>Online sellers:</strong> preview how a product could look in another shade before making it.</li><li><strong>Designers:</strong> test logo and poster colors quickly.</li><li><strong>Home planning:</strong> try a new color on a plain door or wall.</li><li><strong>Students:</strong> recolor diagrams and project pictures.</li><li><strong>Social posts:</strong> match an object to your theme.</li><li><strong>Crafts:</strong> compare color choices for a design.</li><li><strong>Fun:</strong> give your scooter a new look on screen.</li></ul><p>For selling, always show buyers the real color of the item they will receive. An edited preview should be clearly described as an idea, not as a photo of stock.</p>
+<h2 id="s4">Getting Clean Results</h2>
+<p>Good source photos make a big difference. Use a sharp picture taken in even light, where the object stands out from the background. Strong reflections, mixed colored lights and heavy filters make one object contain many unrelated colors.</p><p>Because the tool works on color and not on shapes, it cannot know that two red things are a dress and a flower. If both match, both change. Crop the picture first to the area you care about, or keep the range small and tap several times.</p><p>Very white, black and grey areas have little color of their own. They can be tinted, but the result may look flat, and a plain white background can join in if it is within range. Check the edges closely before you save.</p>
+<h2 id="s5">A Worked Example: Changing a Blue Bag to Red</h2>
+<p>Take a photo of a blue bag on a light table in daylight. Open it and pick a deep red as the new color. Tap the middle of the front panel, away from the shiny spot. Most of the bag should turn red at once, with its stitching and shadows still visible.</p><p>Look at the handles next. If they stayed blue, tap them once. If a blue book in the background also changed, press Undo, lower the range and tap again, or crop the book out before you start. Zoom in on your phone after downloading to check for small blue dots along the edges.</p><p>Try two or three colors from the same starting point by pressing Reset between them. Save each one with a clear name, then place them side by side with the Collage Maker. Seeing the options together makes it much easier to decide than looking at them one at a time.</p><p>When you share the images with a customer or a friend, say that they are color previews. Screens show shades differently, and real fabric or paint may not match exactly. Look at a physical sample before you buy materials or place a large order.</p>
+<h2 id="s6">Practise on a Simple Picture First</h2>
+<p>If you are new to recoloring, start with an easy photo: one bright object on a plain background. Tap it, watch what changes and then move the range slider before trying again. Within a few attempts you will understand how far a setting reaches. This short practice saves time later with busy pictures.</p><p>Notice how light affects the result. A glossy cup has white highlights that may stay white after the change, and that is usually correct, because a real red cup and a real green cup both reflect the light in the same way. Leaving those spots alone keeps the object looking solid.</p><p>Once you are comfortable, try a harder picture, such as clothing with folds. Work from the largest area to the smallest, and stop when the change looks convincing at normal viewing size. Chasing every last pixel often spills color onto nearby things, and most viewers will never zoom in that far.</p>
+<h2 id="s7">Size, Saving and Privacy</h2>
+<p>Large photos are reduced to 1800 pixels on the longest side, which keeps tapping responsive on ordinary phones. The saved JPG suits chats and websites. Keep your original file, because the downloaded copy has the new colors built into it.</p><p>Undo steps back one change at a time, and Reset returns to the photo you opened. Closing or reloading the page removes everything from the tool, so download the version you like before leaving.</p><p>Edit only photos you own or may use. Do not alter pictures to mislead people about a product, a document or a person.</p>
+<h2 id="s8">Tips for Better Color Choices</h2>
+<p>A new color looks most believable when its brightness is not too far from the old one. Turning a dark navy object into pale yellow asks the tool to lift deep shadows, which can look flat. A medium shade usually keeps more texture. Try a slightly softer color first and compare it with a strong one.</p><p>Think about the whole picture, not only the object. A bright pink chair may look fine alone and feel out of place beside a brown table. Use the Color Palette Extractor on the same photo to see which shades are already there, then choose a new color that sits comfortably with them. Small, careful changes are often the most convincing ones.</p>
+<h2 id="faq">Frequently Asked Questions</h2>
+<div class="faq-item"><h3>Can I change dress color in a photo?</h3><p>Yes, if the dress color differs clearly from the rest. Adjust the range.</p></div>
+<div class="faq-item"><h3>Is my photo uploaded?</h3><p>No. It stays in your browser.</p></div>
+<div class="faq-item"><h3>Why did the background change too?</h3><p>It had a similar color. Lower the range or crop first.</p></div>
+<div class="faq-item"><h3>Can I change several colors?</h3><p>Yes. Tap them one by one.</p></div>
+<div class="faq-item"><h3>Can I undo?</h3><p>Yes, step by step, or use Reset.</p></div>
+<div class="faq-item"><h3>Is it free?</h3><p>Yes, with no watermark.</p></div>
+<div class="faq-item"><h3>Does it use AI?</h3><p>No. It matches colors, so shapes are not detected.</p></div>
+<h2>More Free Tools You May Need</h2>
+<div class="related"><a href="/tools/photo-editor/"><strong>Photo Editor</strong><span>Brightness and filters.</span></a><a href="/tools/image-color-picker/"><strong>Image Color Picker</strong><span>Read a HEX code.</span></a><a href="/tools/color-palette-extractor/"><strong>Color Palette Extractor</strong><span>Main photo colors.</span></a><a href="/tools/image-cropper/"><strong>Image Cropper</strong><span>Crop first.</span></a><a href="/tools/image-collage-maker/"><strong>Image Collage Maker</strong><span>Compare versions.</span></a><a href="/tools/image-watermark-adder/"><strong>Image Watermark Adder</strong><span>Add your name.</span></a></div>
+</div></article>
 </main>
-
 <div id="site-footer"></div>
-
 <script>
-(function(){
-  "use strict";
-  var _miss = {};
-  var $ = function(id){ var e = document.getElementById(id); if(e) return e; if(!_miss[id]) _miss[id] = document.createElement(/Canvas$/.test(id) ? "canvas" : "div"); return _miss[id]; };
-  var MAX_BYTES = 10 * 1024 * 1024, MAX_WORK = 2000, MAX_OPS = 8;
-  var canvas = $("mainCanvas"), ctx = canvas.getContext ? canvas.getContext("2d", { willReadFrequently: true }) : null;
-  var W = 0, H = 0, N = 0, orig = null, labL = null, labA = null, labB = null, restore = null;
-  var ops = [], active = -1, opId = 0, tool = "pick", showOrig = false, raf = 0, baseName = "photo", painting = false;
-  var SWATCHES = ["#ef4444", "#f97316", "#facc15", "#22c55e", "#14b8a6", "#3b82f6", "#8b5cf6", "#ec4899", "#ffffff", "#9ca3af", "#111111", "#7c2d12"];
-
-  function setText(el, m, err){ el.textContent = m || ""; el.className = "status" + (err ? " error" : ""); }
-  function show(el, on){ el.classList.toggle("hidden", !on); }
-
-  /* ---------- colors ---------- */
-  function hexToRgb(h){ var n = parseInt(h.slice(1), 16); return [(n >> 16) & 255, (n >> 8) & 255, n & 255]; }
-  function rgbHex(r, g, b){ return "#" + [r, g, b].map(function(v){ return Math.max(0, Math.min(255, Math.round(v))).toString(16).padStart(2, "0"); }).join(""); }
-  function rgbToHsl(r, g, b){
-    r /= 255; g /= 255; b /= 255;
-    var mx = Math.max(r, g, b), mn = Math.min(r, g, b), h = 0, s = 0, l = (mx + mn) / 2;
-    if(mx !== mn){
-      var d = mx - mn; s = l > 0.5 ? d / (2 - mx - mn) : d / (mx + mn);
-      if(mx === r) h = (g - b) / d + (g < b ? 6 : 0); else if(mx === g) h = (b - r) / d + 2; else h = (r - g) / d + 4; h /= 6;
-    }
-    return [h, s, l];
-  }
-  function hue2rgb(p, q, t){ if(t < 0) t += 1; if(t > 1) t -= 1; if(t < 1 / 6) return p + (q - p) * 6 * t; if(t < 1 / 2) return q; if(t < 2 / 3) return p + (q - p) * (2 / 3 - t) * 6; return p; }
-  function hslToRgb(h, s, l){
-    if(s === 0){ var v = l * 255; return [v, v, v]; }
-    var q = l < 0.5 ? l * (1 + s) : l + s - l * s, p = 2 * l - q;
-    return [hue2rgb(p, q, h + 1 / 3) * 255, hue2rgb(p, q, h) * 255, hue2rgb(p, q, h - 1 / 3) * 255];
-  }
-  function lin(c){ c /= 255; return c <= 0.04045 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4); }
-  function fl(t){ return t > 0.008856 ? Math.cbrt(t) : 7.787 * t + 16 / 116; }
-  function rgbToLab(r, g, b){
-    var R = lin(r), G = lin(g), B = lin(b), x = (0.4124 * R + 0.3576 * G + 0.1805 * B) / 0.95047, y = 0.2126 * R + 0.7152 * G + 0.0722 * B, z = (0.0193 * R + 0.1192 * G + 0.9505 * B) / 1.08883;
-    var fx = fl(x), fy = fl(y), fz = fl(z); return [116 * fy - 16, 500 * (fx - fy), 200 * (fy - fz)];
-  }
-
-  /* ---------- loading ---------- */
-  var dropZone = $("dropZone"), fileInput = $("fileInput");
-  $("selectBtn").addEventListener("click", function(e){ e.stopPropagation(); fileInput.click(); });
-  dropZone.addEventListener("click", function(e){ if(e.target.id !== "selectBtn") fileInput.click(); });
-  dropZone.addEventListener("keydown", function(e){ if(e.key === "Enter" || e.key === " "){ e.preventDefault(); fileInput.click(); } });
-  dropZone.addEventListener("dragover", function(e){ e.preventDefault(); dropZone.classList.add("drag"); });
-  dropZone.addEventListener("dragleave", function(){ dropZone.classList.remove("drag"); });
-  dropZone.addEventListener("drop", function(e){ e.preventDefault(); dropZone.classList.remove("drag"); var fl = e.dataTransfer.files; if(fl && fl[0]){ handleFile(fl[0]); if(fl.length > 1) setText($("uploadStatus"), "Only the first photo was used."); } });
-  fileInput.addEventListener("change", function(){ if(fileInput.files && fileInput.files[0]) handleFile(fileInput.files[0]); fileInput.value = ""; });
-  document.addEventListener("paste", function(e){
-    if(!e.clipboardData || !e.clipboardData.items) return;
-    for(var i = 0; i < e.clipboardData.items.length; i++){ var it = e.clipboardData.items[i]; if(it.kind === "file" && it.type.indexOf("image/") === 0){ var f = it.getAsFile(); if(f){ e.preventDefault(); handleFile(f); return; } } }
-  });
-  function handleFile(file){
-    var st = $("uploadStatus");
-    if(!file.size){ setText(st, "That file is empty. Please choose another photo.", true); return; }
-    if(!/^image\/(jpeg|png|webp)$/.test(file.type)){ setText(st, "Please choose a JPG, PNG or WebP photo.", true); return; }
-    if(file.size > MAX_BYTES){ setText(st, "That photo is larger than 10 MB. Please choose a smaller one.", true); return; }
-    var url = URL.createObjectURL(file), img = new Image();
-    img.onload = function(){
-      URL.revokeObjectURL(url);
-      if(!img.naturalWidth){ setText(st, "Could not read that photo.", true); return; }
-      try{ init(img, (file.name || "photo").replace(/\.[^.]+$/, "") || "photo"); }
-      catch(err){ setText(st, "This photo is too large for your device. Please try a smaller one.", true); return; }
-      setText(st, ""); show($("uploadView"), false); show($("editorView"), true);
-    };
-    img.onerror = function(){ URL.revokeObjectURL(url); setText(st, "Could not read that photo. Please try another file.", true); };
-    img.src = url;
-  }
-  function init(img, name){
-    var k = Math.min(1, MAX_WORK / Math.max(img.naturalWidth, img.naturalHeight));
-    var w = Math.max(1, Math.round(img.naturalWidth * k)), h = Math.max(1, Math.round(img.naturalHeight * k));
-    canvas.width = w; canvas.height = h;
-    ctx.drawImage(img, 0, 0, w, h);
-    var data = ctx.getImageData(0, 0, w, h);
-    W = w; H = h; N = w * h; orig = data; baseName = name;
-    labL = new Float32Array(N); labA = new Float32Array(N); labB = new Float32Array(N);
-    var d = data.data, i, lab;
-    for(i = 0; i < N; i++){ lab = rgbToLab(d[i * 4], d[i * 4 + 1], d[i * 4 + 2]); labL[i] = lab[0]; labA[i] = lab[1]; labB[i] = lab[2]; }
-    restore = new Uint8Array(N); ops = []; active = -1; showOrig = false;
-    renderOps(); syncControls(); setTool("pick"); paint();
-    setText($("actionStatus"), k < 1 ? "Large photo resized to " + w + "\u00d7" + h + " px for editing and saving." : "");
-  }
-
-  /* ---------- masks ---------- */
-  function computeMask(op){
-    var mask = new Uint8Array(N), tol = op.tol, soft = Math.max(0.0001, op.soft), t1 = tol * tol, t2 = (tol + soft) * (tol + soft), lw = op.shadows ? 0.35 : 1;
-    var L0 = op.lab[0], A0 = op.lab[1], B0 = op.lab[2], i;
-    function weight(i){
-      var dl = (labL[i] - L0) * lw, da = labA[i] - A0, db = labB[i] - B0, d2 = dl * dl + da * da + db * db;
-      if(d2 <= t1) return 255; if(d2 >= t2 || op.soft === 0) return 0; return Math.round(255 * (1 - (Math.sqrt(d2) - tol) / soft));
-    }
-    if(op.area === "similar"){ for(i = 0; i < N; i++) mask[i] = weight(i); }
-    else {
-      var seen = new Uint8Array(N), q = new Int32Array(N), qh = 0, qt = 0, s = op.sy * W + op.sx;
-      q[qt++] = s; seen[s] = 1;
-      while(qh < qt){
-        var p = q[qh++], w = weight(p); if(!w) continue; mask[p] = w;
-        var x = p % W, y = (p - x) / W, nb;
-        if(x > 0 && !seen[nb = p - 1]){ seen[nb] = 1; q[qt++] = nb; }
-        if(x < W - 1 && !seen[nb = p + 1]){ seen[nb] = 1; q[qt++] = nb; }
-        if(y > 0 && !seen[nb = p - W]){ seen[nb] = 1; q[qt++] = nb; }
-        if(y < H - 1 && !seen[nb = p + W]){ seen[nb] = 1; q[qt++] = nb; }
-      }
-    }
-    op.mask = mask; op.mkey = op.tol + "|" + op.soft + "|" + op.area + "|" + op.shadows;
-  }
-  function applyOp(op, data){
-    if(!op.mask || op.mkey !== op.tol + "|" + op.soft + "|" + op.area + "|" + op.shadows) computeMask(op);
-    var m = op.mask, t = rgbToHsl.apply(null, hexToRgb(op.color)), ph = op.pickedHsl, shift = op.shift / 360, i, w, r, g, b, hsl, h, s, l, out;
-    for(i = 0; i < N; i++){
-      w = m[i]; if(!w) continue;
-      r = data[i * 4]; g = data[i * 4 + 1]; b = data[i * 4 + 2]; hsl = rgbToHsl(r, g, b);
-      if(op.method === "shift"){ h = (hsl[0] + shift) % 1; s = hsl[1]; l = hsl[2]; }
-      else {
-        h = t[0];
-        if(ph[1] < 0.06) s = t[1]; else s = Math.min(1, t[1] * Math.min(1.4, hsl[1] / ph[1]));
-        l = op.keep ? Math.max(0, Math.min(1, hsl[2] + (t[2] - ph[2]) * 0.75)) : t[2];
-      }
-      out = hslToRgb(h, s, l); w /= 255;
-      data[i * 4] = r + (out[0] - r) * w; data[i * 4 + 1] = g + (out[1] - g) * w; data[i * 4 + 2] = b + (out[2] - b) * w;
-    }
-  }
-  function compose(){
-    var out = new ImageData(new Uint8ClampedArray(orig.data), W, H), d = out.data;
-    if(!showOrig){
-      ops.forEach(function(op){ applyOp(op, d); });
-      var o = orig.data;
-      for(var i = 0; i < N; i++){ var rv = restore[i]; if(!rv) continue; var f = rv / 255, k = i * 4; d[k] += (o[k] - d[k]) * f; d[k + 1] += (o[k + 1] - d[k + 1]) * f; d[k + 2] += (o[k + 2] - d[k + 2]) * f; }
-    }
-    return out;
-  }
-  function paint(){ if(raf) return; raf = requestAnimationFrame(function(){ raf = 0; if(!orig) return; try{ ctx.putImageData(compose(), 0, 0); }catch(e){ setText($("actionStatus"), "Could not update the photo. Try a smaller photo.", true); } }); }
-
-  /* ---------- picking ---------- */
-  function pos(e){ var r = canvas.getBoundingClientRect(); return { x: Math.min(W - 1, Math.max(0, Math.floor((e.clientX - r.left) * W / r.width))), y: Math.min(H - 1, Math.max(0, Math.floor((e.clientY - r.top) * H / r.height))) }; }
-  function pixelAvg(x, y, rad){
-    var s = [0, 0, 0], c = 0, d = orig.data;
-    for(var yy = Math.max(0, y - rad); yy <= Math.min(H - 1, y + rad); yy++) for(var xx = Math.max(0, x - rad); xx <= Math.min(W - 1, x + rad); xx++){ var k = (yy * W + xx) * 4; s[0] += d[k]; s[1] += d[k + 1]; s[2] += d[k + 2]; c++; }
-    return [s[0] / c, s[1] / c, s[2] / c];
-  }
-  function addOp(x, y){
-    if(ops.length >= MAX_OPS){ setText($("actionStatus"), "You can make up to " + MAX_OPS + " changes. Remove one first.", true); return; }
-    var rgb = pixelAvg(x, y, 2), op = { id: ++opId, sx: x, sy: y, rgb: rgb, lab: rgbToLab(rgb[0], rgb[1], rgb[2]), pickedHsl: rgbToHsl(rgb[0], rgb[1], rgb[2]),
-      color: $("newColor").value || "#2563eb", method: "replace", shift: 120, tol: +$("tolRange").value || 22, soft: +$("softRange").value || 0, area: $("areaSel").value, shadows: $("shadowChk").checked, keep: $("keepChk").checked };
-    if(op.color.toLowerCase() === rgbHex(rgb[0], rgb[1], rgb[2])) op.color = "#2563eb";
-    ops.push(op); active = ops.length - 1; setText($("actionStatus"), ""); renderOps(); syncControls(); paint();
-  }
-  function renderOps(){
-    var box = $("opsList"); box.innerHTML = "";
-    ops.forEach(function(op, i){
-      var w = document.createElement("div"); w.className = "op" + (i === active ? " on" : ""); w.setAttribute("role", "listitem");
-      var b = document.createElement("button"); b.type = "button"; b.className = "op-main"; b.setAttribute("aria-label", "Edit change " + (i + 1));
-      b.innerHTML = '<i style="background:' + rgbHex(op.rgb[0], op.rgb[1], op.rgb[2]) + '"></i><span>\u2192</span><i style="background:' + (op.method === "shift" ? "conic-gradient(red,yellow,lime,cyan,blue,magenta,red)" : op.color) + '"></i>';
-      b.addEventListener("click", function(){ active = i; renderOps(); syncControls(); });
-      var x = document.createElement("button"); x.type = "button"; x.className = "op-x"; x.textContent = "\u00d7"; x.setAttribute("aria-label", "Remove change " + (i + 1));
-      x.addEventListener("click", function(){ ops.splice(i, 1); active = Math.min(active, ops.length - 1); if(i < active) active--; renderOps(); syncControls(); paint(); });
-      w.appendChild(b); w.appendChild(x); box.appendChild(w);
-    });
-  }
-  function syncControls(){
-    var op = ops[active];
-    show($("opControls"), !!op); $("pickHint").style.display = op ? "none" : "block";
-    if(!op) return;
-    $("newColor").value = op.color; $("methodSel").value = op.method; $("shiftRange").value = op.shift; $("shiftVal").textContent = op.shift; show($("shiftBlock"), op.method === "shift");
-    $("tolRange").value = op.tol; $("tolVal").textContent = op.tol; $("softRange").value = op.soft; $("softVal").textContent = op.soft;
-    $("areaSel").value = op.area; $("shadowChk").checked = op.shadows; $("keepChk").checked = op.keep;
-    Array.prototype.forEach.call($("newSwatches").children, function(b){ b.classList.toggle("on", b.getAttribute("data-color") === op.color.toLowerCase()); });
-  }
-  function edit(fn){ var op = ops[active]; if(!op) return; fn(op); renderOps(); paint(); }
-  SWATCHES.forEach(function(c){
-    var b = document.createElement("button"); b.type = "button"; b.className = "sw"; b.style.background = c; b.setAttribute("data-color", c); b.setAttribute("aria-label", "Use color " + c);
-    b.addEventListener("click", function(){ edit(function(op){ op.color = c; op.method = op.method === "shift" ? "replace" : op.method; }); syncControls(); });
-    $("newSwatches").appendChild(b);
-  });
-  $("newColor").addEventListener("input", function(){ edit(function(op){ op.color = $("newColor").value; if(op.method === "shift") op.method = "replace"; }); Array.prototype.forEach.call($("newSwatches").children, function(b){ b.classList.remove("on"); }); $("methodSel").value = ops[active] ? ops[active].method : "replace"; show($("shiftBlock"), !!ops[active] && ops[active].method === "shift"); });
-  $("methodSel").addEventListener("change", function(){ edit(function(op){ op.method = $("methodSel").value; }); show($("shiftBlock"), $("methodSel").value === "shift"); });
-  $("shiftRange").addEventListener("input", function(){ $("shiftVal").textContent = $("shiftRange").value; edit(function(op){ op.shift = +$("shiftRange").value; }); });
-  $("tolRange").addEventListener("input", function(){ $("tolVal").textContent = $("tolRange").value; edit(function(op){ op.tol = +$("tolRange").value; }); });
-  $("softRange").addEventListener("input", function(){ $("softVal").textContent = $("softRange").value; edit(function(op){ op.soft = +$("softRange").value; }); });
-  $("areaSel").addEventListener("change", function(){ edit(function(op){ op.area = $("areaSel").value; }); });
-  $("shadowChk").addEventListener("change", function(){ edit(function(op){ op.shadows = $("shadowChk").checked; }); });
-  $("keepChk").addEventListener("change", function(){ edit(function(op){ op.keep = $("keepChk").checked; }); });
-  $("undoBtn").addEventListener("click", function(){ if(!ops.length) return; ops.pop(); active = ops.length - 1; renderOps(); syncControls(); paint(); });
-  $("clearBtn").addEventListener("click", function(){ ops = []; active = -1; renderOps(); syncControls(); paint(); });
-
-  /* ---------- tools ---------- */
-  function setTool(t){
-    tool = t; $("pickTab").classList.toggle("on", t === "pick"); $("brushTab").classList.toggle("on", t === "brush");
-    $("pickTab").setAttribute("aria-pressed", t === "pick"); $("brushTab").setAttribute("aria-pressed", t === "brush");
-    show($("pickBox"), t === "pick"); show($("brushBox"), t === "brush");
-    canvas.style.touchAction = t === "brush" ? "none" : "manipulation"; canvas.style.cursor = t === "brush" ? "crosshair" : "crosshair";
-  }
-  $("pickTab").addEventListener("click", function(){ setTool("pick"); });
-  $("brushTab").addEventListener("click", function(){ setTool("brush"); });
-  $("brushSize").addEventListener("input", function(){ $("brushVal").textContent = $("brushSize").value; });
-  $("brushClear").addEventListener("click", function(){ if(restore) restore.fill(0); paint(); });
-  function stamp(cx, cy){
-    var scale = W / canvas.getBoundingClientRect().width, r = (+$("brushSize").value || 40) * scale / 2, mode = $("brushMode").value;
-    var x0 = Math.max(0, Math.floor(cx - r)), x1 = Math.min(W - 1, Math.ceil(cx + r)), y0 = Math.max(0, Math.floor(cy - r)), y1 = Math.min(H - 1, Math.ceil(cy + r));
-    for(var y = y0; y <= y1; y++) for(var x = x0; x <= x1; x++){
-      var d = Math.sqrt((x - cx) * (x - cx) + (y - cy) * (y - cy)); if(d > r) continue;
-      var a = Math.round(255 * Math.min(1, (1 - d / r) * 2.2)), i = y * W + x;
-      if(mode === "restore"){ if(a > restore[i]) restore[i] = a; } else { restore[i] = Math.max(0, restore[i] - a); }
-    }
-  }
-  function px(e){ var r = canvas.getBoundingClientRect(); return { x: (e.clientX - r.left) * W / r.width, y: (e.clientY - r.top) * H / r.height }; }
-  canvas.addEventListener("pointerdown", function(e){
-    if(!orig) return; if(e.pointerType === "mouse" && e.button !== 0) return;
-    if(tool === "brush"){ painting = true; try{ canvas.setPointerCapture(e.pointerId); }catch(err){} var p = px(e); stamp(p.x, p.y); paint(); e.preventDefault(); }
-  });
-  canvas.addEventListener("pointermove", function(e){
-    if(!orig) return;
-    if(tool === "brush" && painting){ var p = px(e); stamp(p.x, p.y); paint(); e.preventDefault(); }
-    var q = pos(e), k = (q.y * W + q.x) * 4, d = orig.data, h = rgbHex(d[k], d[k + 1], d[k + 2]);
-    $("hoverDot").style.background = h; $("hoverText").textContent = tool === "pick" ? h + " \u2014 click to change this color" : "Painting with the restore brush";
-  });
-  function endPaint(e){ if(painting){ painting = false; try{ canvas.releasePointerCapture(e.pointerId); }catch(err){} } }
-  canvas.addEventListener("pointerup", endPaint); canvas.addEventListener("pointercancel", endPaint);
-  canvas.addEventListener("click", function(e){ if(tool === "pick" && orig){ var q = pos(e); addOp(q.x, q.y); } });
-
-  /* ---------- compare ---------- */
-  var cmp = $("compareBtn");
-  function setCmp(on){ if(showOrig === on) return; showOrig = on; cmp.setAttribute("aria-pressed", on); cmp.textContent = on ? "Showing Original\u2026" : "Hold to Compare with Original"; paint(); }
-  cmp.addEventListener("pointerdown", function(e){ setCmp(true); try{ cmp.setPointerCapture(e.pointerId); }catch(err){} e.preventDefault(); });
-  cmp.addEventListener("pointerup", function(){ setCmp(false); }); cmp.addEventListener("pointercancel", function(){ setCmp(false); }); cmp.addEventListener("pointerleave", function(){ setCmp(false); });
-  cmp.addEventListener("keydown", function(e){ if(e.key === " " || e.key === "Enter"){ e.preventDefault(); setCmp(true); } }); cmp.addEventListener("keyup", function(e){ if(e.key === " " || e.key === "Enter") setCmp(false); });
-  cmp.addEventListener("contextmenu", function(e){ e.preventDefault(); });
-
-  /* ---------- export ---------- */
-  $("outFmt").addEventListener("change", function(){ show($("qBlock"), $("outFmt").value !== "png"); });
-  $("outQ").addEventListener("input", function(){ $("outQVal").textContent = $("outQ").value; });
-  var EXT = { png: "png", jpeg: "jpg", webp: "webp" };
-  $("downloadBtn").addEventListener("click", function(){
-    if(!orig) return; var fmt = $("outFmt").value, st = $("actionStatus");
-    try{
-      var was = showOrig; showOrig = false;
-      var c = document.createElement("canvas"); c.width = W; c.height = H; var x = c.getContext("2d");
-      if(fmt === "jpeg"){ x.fillStyle = "#fff"; x.fillRect(0, 0, W, H); }
-      var tmp = document.createElement("canvas"); tmp.width = W; tmp.height = H; tmp.getContext("2d").putImageData(compose(), 0, 0); x.drawImage(tmp, 0, 0); showOrig = was;
-      c.toBlob(function(b){
-        if(!b){ setText(st, "Could not create the file. Try a smaller photo.", true); return; }
-        var u = URL.createObjectURL(b), a = document.createElement("a"); a.href = u; a.download = baseName + "-recolored." + EXT[fmt]; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function(){ URL.revokeObjectURL(u); }, 4000);
-        setText(st, "Downloaded " + baseName + "-recolored." + EXT[fmt]);
-      }, "image/" + fmt, fmt === "png" ? undefined : (+$("outQ").value || 92) / 100);
-    }catch(e){ setText(st, "Could not create the file. Try a smaller photo.", true); }
-  });
-  $("chooseAnotherBtn").addEventListener("click", function(){
-    orig = null; labL = labA = labB = restore = null; ops = []; active = -1; W = H = N = 0;
-    show($("editorView"), false); show($("uploadView"), true); setText($("actionStatus"), "");
-  });
-  renderOps(); syncControls();
+(()=>{
+const $=(i)=>document.getElementById(i),cv=$("cv"),c=cv.getContext("2d");
+const load=(f)=>new Promise((r)=>{const i=new Image(),u=URL.createObjectURL(f);i.onload=()=>{URL.revokeObjectURL(u);r(i);};i.onerror=()=>r(null);i.src=u;});
+const save=(name)=>new Promise((r)=>cv.toBlob((b)=>{const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=name;document.body.appendChild(a);a.click();a.remove();r();},"image/jpeg",.92));
+const pos=(e)=>{const q=cv.getBoundingClientRect();return[(e.clientX-q.left)/q.width,(e.clientY-q.top)/q.height];};
+let orig=null,hist=[];
+$("file").addEventListener("change",async(e)=>{const f=e.target.files[0];e.target.value="";if(!f)return;const i=await load(f);if(!i){$("msg").textContent="This picture could not be opened.";return;}const k=Math.min(1,1800/Math.max(i.width,i.height));cv.width=Math.round(i.width*k);cv.height=Math.round(i.height*k);c.fillStyle="#fff";c.fillRect(0,0,cv.width,cv.height);c.drawImage(i,0,0,cv.width,cv.height);orig=c.getImageData(0,0,cv.width,cv.height);hist=[];$("ed").hidden=false;$("msg").textContent="Photo opened.";});
+cv.addEventListener("click",(e)=>{const[px,py]=pos(e),W=cv.width,H=cv.height,x=Math.min(W-1,Math.floor(px*W)),y=Math.min(H-1,Math.floor(py*H)),d=c.getImageData(0,0,W,H),a=d.data;hist.push(c.getImageData(0,0,W,H));if(hist.length>5)hist.shift();
+const o=(y*W+x)*4,r=a[o],g=a[o+1],b=a[o+2],lum=(r,g,b)=>r*.3+g*.59+b*.11,L0=lum(r,g,b),h=$("to").value,n=[1,3,5].map((i)=>parseInt(h.slice(i,i+2),16)),N=lum(...n),tol=+$("tol").value;let count=0;
+for(let i=0;i<a.length;i+=4){const L1=lum(a[i],a[i+1],a[i+2]),cb=(a[i+2]-L1)-(b-L0),cr=(a[i]-L1)-(r-L0),dist=Math.hypot(cb,cr,(L1-L0)*.35);if(dist>=tol)continue;const m=Math.min(1,(tol-dist)/(tol*.25));for(let j=0;j<3;j++)a[i+j]+=(n[j]+(L1-L0)*(N>200||N<55?.6:1)-a[i+j])*m;count++;}
+c.putImageData(d,0,0);$("msg").textContent="Color changed in "+Math.max(1,Math.round(count/(W*H)*100))+"% of the photo.";});
+$("undo").addEventListener("click",()=>{const d=hist.pop();if(d)c.putImageData(d,0,0);});
+$("reset").addEventListener("click",()=>{if(orig){c.putImageData(orig,0,0);hist=[];}});
+$("dl").addEventListener("click",()=>save("recolored.jpg"));
 })();
-
 </script>
-
 <script src="/shared/shared.js" defer></script>
 </body>
 </html>
