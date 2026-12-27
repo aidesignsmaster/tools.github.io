@@ -2,388 +2,84 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rubik's Cube Solver 3x3: Step by Step | Working Tools Box</title>
-<meta name="description" content="Solve a Rubik&#x27;s Cube 3x3 online free: enter your colors, press Solve and follow every move step by step on a 3D cube. Also 2x2. No sign-up, works on phone.">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#7c3aed">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rubik&#x27;s Cube Solver 3x3 &amp; 2x2: Free Step by Step 3D</title>
+<meta name="description" content="Free Rubik&#x27;s Cube solver: enter your colors, press Solve and follow every move step by step on a 3D cube. Solves 3x3 and 2x2 on any phone.">
 <link rel="canonical" href="https://wtoolsbox.com/tools/cube-solver/">
-
+<meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Rubik&#x27;s Cube Solver 3x3: Step by Step | Working Tools Box">
-<meta property="og:description" content="Solve a Rubik&#x27;s Cube 3x3 online free: enter your colors, press Solve and follow every move step by step on a 3D cube. Also 2x2. No sign-up, works on phone.">
+<meta property="og:title" content="Rubik&#x27;s Cube Solver 3x3 &amp; 2x2: Free Step by Step 3D">
+<meta property="og:description" content="Free Rubik&#x27;s Cube solver: enter your colors, press Solve and follow every move step by step on a 3D cube. Solves 3x3 and 2x2 on any phone.">
 <meta property="og:url" content="https://wtoolsbox.com/tools/cube-solver/">
-<meta property="og:site_name" content="Working Tools Box">
-<meta property="og:image" content="https://wtoolsbox.com/images/tools/cube-solver-og.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="800">
-<meta property="og:image:alt" content="Banner of a 3D Rubik&#x27;s Cube solver with a color palette, previous and next arrows, and Solve and Play buttons">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Rubik&#x27;s Cube Solver 3x3: Step by Step | Working Tools Box">
-<meta name="twitter:description" content="Solve a Rubik&#x27;s Cube 3x3 online free: enter your colors, press Solve and follow every move step by step on a 3D cube. Also 2x2. No sign-up, works on phone.">
-<meta name="twitter:image" content="https://wtoolsbox.com/images/tools/cube-solver-og.jpg">
-
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "WebApplication",
- "name": "Cube Solver",
- "url": "https://wtoolsbox.com/tools/cube-solver/",
- "applicationCategory": "UtilitiesApplication",
- "operatingSystem": "Any",
- "image": "https://wtoolsbox.com/images/tools/cube-solver-og.jpg",
- "description": "Free Rubik's Cube solver for the 3x3 and 2x2 in the browser. Enter your colors on a 3D cube, press Solve and follow the solution step by step with previous and next arrows or automatic play. Nothing is uploaded.",
- "featureList": [
-  "Solves the 3x3 Rubik's Cube and the 2x2 pocket cube",
-  "Drag the 3D cube to rotate it and tap stickers to paint colors",
-  "Step by step solution with previous and next arrows and a move list",
-  "Play button turns the cube automatically with smooth animation",
-  "Checks that the colors can exist on a real cube",
-  "Runs in your browser with no sign-up and no upload"
- ],
- "isAccessibleForFree": true,
- "offers": {
-  "@type": "Offer",
-  "price": "0",
-  "priceCurrency": "USD"
- }
-}
-</script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "FAQPage",
- "mainEntity": [
-  {
-   "@type": "Question",
-   "name": "How do I use the cube solver?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Choose 3x3 or 2x2, pick a color from the palette under the cube and tap each sticker until the cube on screen matches the one in your hand. Press Solve Cube, then press Play to watch the solution or use the arrows beside the cube to go one move at a time. Hold your cube with white on top and green in front so it lines up with the screen."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Does it show the solution step by step?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Yes. The solution is listed move by move. The right arrow turns the cube by the next move and the left arrow takes one move back, while Play runs all the moves and changes to Pause so you can stop at any point. A message under the cube names the face to turn by its color."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Is this Rubik's Cube solver free?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Yes. There is no account, no payment and no limit on how many cubes you solve."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Is my cube data private?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Yes. The colors you paint are handled by the solver inside your own browser and are never sent to a server. After the page has loaded, the solver also keeps working without an internet connection."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Which cubes can it solve?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "It solves the classic 3x3 Rubik's Cube and the 2x2 pocket cube. Bigger puzzles such as the 4x4 and 5x5 are not supported."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "How long are the solutions?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "On a 3x3 the answer is usually around 19 to 22 moves, which is short for a computer solution but not always the shortest possible. On a 2x2 the solver finds a shortest solution, never more than 11 moves. Every answer is replayed on a virtual cube and checked before it is shown to you."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "How do I get the colors right?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Copy one face at a time while holding the cube with white on top and green in front, and check that each color appears 9 times on a 3x3 or 4 times on a 2x2. Good daylight helps you tell orange from red and white from yellow."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Why does it say my cube is invalid?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "The solver checks that your colors could exist on a real cube. The usual causes are one sticker painted the wrong color, a twisted corner, a flipped edge or two swapped pieces. Compare each face with your cube again, fix the sticker named in the message and press Solve again."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Why does the first solve take a few seconds?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "The first time you press Solve, the tool prepares its lookup tables inside your browser. This can take a few seconds on a slow phone. Later solves are usually much faster."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Does it work on a phone?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Yes. The page fits a phone screen, you drag the cube with one finger to rotate it, and tap a sticker to paint it. The color palette, the arrows and the Solve and Play buttons all stay together on one screen."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Can I scan my cube with the camera?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Not yet. This solver works by color entry: you tap each sticker to paint it. Take a photo of each face and zoom in while you paint, or use the Image Color Picker if two colors look alike, then press Solve."
-   }
-  }
- ]
-}
-</script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "BreadcrumbList",
- "itemListElement": [
-  {
-   "@type": "ListItem",
-   "position": 1,
-   "name": "Working Tools Box",
-   "item": "https://wtoolsbox.com/"
-  },
-  {
-   "@type": "ListItem",
-   "position": 2,
-   "name": "Cube Solver",
-   "item": "https://wtoolsbox.com/tools/cube-solver/"
-  }
- ]
-}
-</script>
-
-<style>
-  *{box-sizing:border-box}
-  :root{
-    --purple:#7c3aed;--pink:#ec4899;--blue:#2563eb;
-    --white:#ffffff;--bg:#fbfbfd;--border:#e6e4ee;--text:#1c1b26;--muted:#5f5c6e;
-    --soft:#fbf9ff;--success:#0f9d58;--error:#c0392b;--focus:#4338ca;
-    --radius:16px;--shadow:0 4px 24px rgba(40,20,80,0.06);
-  }
-  body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,"Noto Sans Devanagari",sans-serif;line-height:1.6}
-  .container{width:min(1100px,calc(100% - 32px));margin:auto}
-  .grad-text{background:linear-gradient(90deg,var(--purple),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
-
-  .site-header{border-bottom:1px solid var(--border);background:#fff;position:sticky;top:0;z-index:10}
-  .nav{height:64px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
-  .brand{font-weight:800;text-decoration:none;font-size:19px}
-  .nav nav{display:flex;gap:20px;flex-wrap:wrap}
-  .nav nav a{color:var(--text);text-decoration:none;font-weight:600;font-size:14px}
-  .nav nav a:hover{color:var(--purple)}
-
-  .hero{text-align:center;padding:28px 0 6px}
-  .hero h1{font-size:clamp(26px,5vw,40px);margin:0 0 6px;font-weight:800;line-height:1.15}
-  .hero p{color:var(--muted);max-width:640px;margin:auto;font-size:.95rem}
-
-  .tool{margin:12px auto 28px;max-width:640px;border:1px solid var(--border);border-radius:20px;padding:18px;background:#fff;box-shadow:var(--shadow)}
-  .tool-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:2px}
-  .tool-top p{margin:0;font-size:12px;color:var(--muted);line-height:1.3}
-  .size-toggle{display:inline-flex;border:1.5px solid #cabdf7;border-radius:999px;overflow:hidden;flex:none}
-  .size-toggle button{border:0;background:#fff;color:#3b1a85;font:inherit;font-weight:800;font-size:13px;padding:6px 14px;cursor:pointer;min-height:34px}
-  .size-toggle button.on{background:linear-gradient(90deg,var(--blue),var(--purple));color:#fff}
-
-  .stage{position:relative}
-  .scene{--S:180px;position:relative;z-index:1;perspective:1000px;display:flex;align-items:center;justify-content:center;height:calc(var(--S)*1.5);touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
-  .scene:active{cursor:grabbing}
-  .scene::before{content:"";position:absolute;left:10%;right:10%;top:6%;bottom:6%;background:radial-gradient(closest-side,rgba(124,58,237,.13),rgba(124,58,237,0));pointer-events:none}
-  .cube3d{position:relative;width:var(--S);height:var(--S);transform-style:preserve-3d;will-change:transform}
-  .cubie{position:absolute;left:50%;top:50%;width:var(--s);height:var(--s);margin:calc(var(--s)/-2) 0 0 calc(var(--s)/-2);transform-style:preserve-3d}
-  .cf{position:absolute;left:0;top:0;width:100%;height:100%;background:#16141f;backface-visibility:hidden;-webkit-backface-visibility:hidden}
-  .cf.f0{transform:rotateX(90deg) translateZ(calc(var(--s)/2))}
-  .cf.f1{transform:rotateY(90deg) translateZ(calc(var(--s)/2))}
-  .cf.f2{transform:translateZ(calc(var(--s)/2))}
-  .cf.f3{transform:rotateX(-90deg) translateZ(calc(var(--s)/2))}
-  .cf.f4{transform:rotateY(-90deg) translateZ(calc(var(--s)/2))}
-  .cf.f5{transform:rotateY(180deg) translateZ(calc(var(--s)/2))}
-  .stk{position:absolute;left:7%;top:7%;width:86%;height:86%;border:0;padding:0;margin:0;border-radius:16%;cursor:pointer;box-shadow:inset 0 0 0 1px rgba(0,0,0,.2);-webkit-tap-highlight-color:transparent}
-
-  .navb{position:absolute;top:50%;margin-top:-22px;z-index:3;width:44px;height:44px;border-radius:50%;border:0;background:linear-gradient(90deg,var(--blue),var(--purple));color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 4px 12px rgba(80,40,160,.28);padding:0}
-  .navb svg{width:22px;height:22px}
-  .navb.prev{left:0}.navb.next{right:0}
-  .navb:disabled{opacity:.35;cursor:not-allowed;box-shadow:none}
-
-  .palette{display:flex;justify-content:center;gap:10px;margin:2px 0 14px;flex-wrap:wrap}
-  .sw{width:42px;height:42px;border-radius:50%;border:1.5px solid #cfcfda;font:inherit;font-weight:800;font-size:13px;color:#1f1c2e;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center}
-  .sw[aria-pressed="true"]{box-shadow:0 0 0 3px #fff,0 0 0 6px var(--purple);transform:scale(1.04)}
-
-  .button{border:2px solid transparent;border-radius:12px;padding:12px 18px;font-weight:700;cursor:pointer;font-size:16px;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:inherit;line-height:1.2;min-height:48px}
-  .primary{background:linear-gradient(90deg,var(--blue),var(--purple));color:#fff}
-  .primary:hover{opacity:.92}
-  .secondary{background:#fff;color:#3b1a85;border-color:#cabdf7}
-  .secondary:hover:not(:disabled){background:#f8f6ff}
-  .button:disabled{opacity:.5;cursor:not-allowed}
-  .button:focus-visible,.navb:focus-visible,.sw:focus-visible,.size-toggle button:focus-visible,a:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
-  .actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-  .button svg{width:18px;height:18px;flex:none}
-  #play-btn .i-pause{display:none}
-  #play-btn[data-playing="true"] .i-pause{display:block}
-  #play-btn[data-playing="true"] .i-play{display:none}
-
-  .progress-wrap{background:#f1eefb;border-radius:999px;height:6px;overflow:hidden;margin-top:12px}
-  .progress-bar{height:100%;background:linear-gradient(90deg,var(--blue),var(--purple));width:0%;transition:width .25s ease}
-  .status{margin:10px 0 0;min-height:2.9em;font-size:14px;font-weight:600;color:var(--text);text-align:center;line-height:1.4;display:flex;align-items:center;justify-content:center}
-  .status.error{color:var(--error)}
-  .status.ok{color:var(--success)}
-  .status.loading::before{content:"";width:16px;height:16px;border-radius:50%;border:3px solid #e6e0f7;border-top-color:var(--purple);animation:spin .8s linear infinite;margin-right:8px;flex:none}
-  @keyframes spin{to{transform:rotate(360deg)}}
-  .sol-line{margin:4px 0 0;text-align:center;font-size:14px;line-height:2;color:var(--muted);word-spacing:2px}
-  .sol-line span{display:inline-block;padding:0 7px;border-radius:8px;font-weight:700}
-  .sol-line span.done{color:#b9b4cc}
-  .sol-line span.next{background:#efe8ff;color:#3b1a85}
-
-  .notice{background:#f0fdf4;border:1px solid #bbf7d0;color:#166534;border-radius:12px;padding:12px 18px;font-size:.9rem;margin:0 auto 24px;max-width:640px}
-
-  .content{padding:0 0 55px}
-  .content h2{font-size:1.4rem;margin:34px 0 10px;font-weight:800}
-  .content h3{font-size:1.02rem;margin:0 0 4px;color:var(--text)}
-  .content p,.content li{color:#3c3a46}
-  .steps{counter-reset:s;list-style:none;padding:0;margin:14px 0 0;display:grid;gap:12px}
-  .steps li{counter-increment:s;position:relative;padding:12px 14px 12px 54px;border:1px solid var(--border);border-radius:14px;background:#fff}
-  .steps li::before{content:counter(s);position:absolute;left:14px;top:12px;width:28px;height:28px;border-radius:50%;background:linear-gradient(90deg,var(--blue),var(--purple));color:#fff;font-weight:800;font-size:.85rem;display:flex;align-items:center;justify-content:center}
-  .notation{list-style:none;padding:0;margin:12px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
-  .notation li{border:1px solid var(--border);border-radius:12px;padding:10px 14px;background:#fff}
-  .faq-list{display:grid;gap:12px;margin-top:12px}
-  .faq-item{border:1px solid var(--border);border-radius:12px;padding:14px 18px;background:#fff}
-  .faq-item h3{margin:0 0 6px;font-size:1rem;font-weight:700}
-  .faq-item p{margin:0}
-  .tool-figure{margin:22px 0;text-align:center}
-  .tool-figure img{max-width:100%;height:auto;border-radius:16px;border:1px solid var(--border);box-shadow:var(--shadow)}
-  .tool-figure figcaption{font-size:.85rem;color:var(--muted);margin-top:8px}
-  .related-section{padding-bottom:55px}
-  .related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:12px}
-  .related-grid a{display:flex;flex-direction:column;gap:2px;padding:14px 16px;border:1px solid var(--border);border-radius:14px;background:#fff;color:var(--text);text-decoration:none;min-height:64px}
-  .related-grid a:hover{border-color:var(--purple);background:#faf7ff}
-  .related-grid strong{color:#3b1a85}
-  .related-grid span{font-size:.88rem;color:var(--muted)}
-  img,canvas,video{max-width:100%}
-  html,body{overflow-x:hidden}
-
-  .site-footer{border-top:1px solid var(--border);padding:28px 0;color:var(--muted);font-size:14px}
-  .footer-inner{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
-  .footer-inner nav{display:flex;gap:20px}
-  .footer-inner nav a{color:var(--muted);text-decoration:none;font-weight:600}
-  .footer-inner nav a:hover{color:var(--purple)}
-  .hidden,[hidden]{display:none!important}
-  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
-  @media(max-width:640px){
-    .hero{padding:16px 0 2px}.hero p{font-size:.88rem}
-    .tool{padding:12px;margin:10px auto 22px;border-radius:18px}
-    .button{font-size:15px}
-  }
-  @media (prefers-reduced-motion:reduce){.progress-bar{transition:none}.status.loading::before{animation-duration:2s}}
-
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="stylesheet" href="/assets/css/style.css">
+<style>.tool textarea{width:100%;box-sizing:border-box}.d{font-family:monospace;white-space:pre-wrap;word-break:break-word;padding:2px 8px}.d.add{background:rgba(34,197,94,.22)}.d.del{background:rgba(239,68,68,.22)}#canvas{max-width:100%;height:auto;cursor:crosshair}#swatch{height:56px;border-radius:8px;margin:12px 0}.sw{width:40px;height:40px;border:1px solid #888;border-radius:6px;margin:4px;cursor:pointer}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Scrambled Cube? Solve Your Rubik's Cube Step by Step in 3D", "url": "https://wtoolsbox.com/tools/cube-solver/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I use the cube solver?", "acceptedAnswer": {"@type": "Answer", "text": "Choose 3x3 or 2x2, pick a color from the palette under the cube and tap each sticker until the cube on screen matches the one in your hand. Press Solve Cube, then press Play to watch the solution or use the Previous and Next buttons to go one move at a time. Hold your cube with white on top and green in front so it lines up with the screen."}}, {"@type": "Question", "name": "Does it show the solution step by step?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The solution is listed move by move. The Next button turns the cube by the next move and the Previous button takes one move back, while Play runs all the moves and changes to Pause so you can stop at any point. A message under the cube names the face to turn by its color."}}, {"@type": "Question", "name": "Is this Rubik's Cube solver free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. There is no account, no payment and no limit on how many cubes you solve."}}, {"@type": "Question", "name": "Is my cube data private?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The colors you paint are handled by the solver inside your own browser and are never sent to a server. After the page has loaded, the solver also keeps working without an internet connection."}}, {"@type": "Question", "name": "Which cubes can it solve?", "acceptedAnswer": {"@type": "Answer", "text": "It solves the classic 3x3 Rubik's Cube and the 2x2 pocket cube. Bigger puzzles such as the 4x4 and 5x5 are not supported."}}, {"@type": "Question", "name": "How long are the solutions?", "acceptedAnswer": {"@type": "Answer", "text": "On a 3x3 the answer is usually around 19 to 22 moves, which is short for a computer solution but not always the shortest possible. On a 2x2 the solver finds a shortest solution, never more than 11 moves. Every answer is replayed on a virtual cube and checked before it is shown to you."}}, {"@type": "Question", "name": "How do I get the colors right?", "acceptedAnswer": {"@type": "Answer", "text": "Copy one face at a time while holding the cube with white on top and green in front, and check that each color appears 9 times on a 3x3 or 4 times on a 2x2. Good daylight helps you tell orange from red and white from yellow."}}, {"@type": "Question", "name": "Why does it say my cube is invalid?", "acceptedAnswer": {"@type": "Answer", "text": "The solver checks that your colors could exist on a real cube. The usual causes are one sticker painted the wrong color, a twisted corner, a flipped edge or two swapped pieces. Compare each face with your cube again, fix the sticker named in the message and press Solve again."}}, {"@type": "Question", "name": "Why does the first solve take a few seconds?", "acceptedAnswer": {"@type": "Answer", "text": "The first time you press Solve, the tool prepares its lookup tables inside your browser. This can take a few seconds on a slow phone. Later solves are usually much faster."}}, {"@type": "Question", "name": "Does it work on a phone?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The page fits a phone screen, you drag the cube with one finger to rotate it, and tap a sticker to paint it. The color palette, the Previous, Next, Solve and Play buttons all stay together on one screen."}}, {"@type": "Question", "name": "Can I scan my cube with the camera?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet. This solver works by color entry: you tap each sticker to paint it. Take a photo of each face and zoom in while you paint, or use the Image Color Picker if two colors look alike, then press Solve."}}]}</script>
+<style id="pro">.hero h1{font-size:clamp(1.6rem,6vw,2.6rem);line-height:1.2}.hero h1 span{background:linear-gradient(90deg,#1d4ed8,#7c3aed,#db2777);-webkit-background-clip:text;background-clip:text;color:transparent}#tool{border:2px solid transparent;background:linear-gradient(#f8fbff,#fff) padding-box,linear-gradient(120deg,#2563eb,#7c3aed,#db2777) border-box;color:#0f172a}.fq{margin:12px 0;padding:14px 16px;border-radius:14px;border:1px solid #c7d2fe;background:#eef2ff;color:#0f172a}.fq h3{margin:0 0 8px;font-size:1rem;color:#1e1b4b}.fq p{margin:0}
 </style>
+<style>#tool{--purple:#7c3aed;--blue:#2563eb;--pink:#ec4899;--border:#e6e4ee;--text:#1c1b26;--muted:#5f5c6e;--error:#c0392b;--success:#0f9d58}#tool .size-toggle{display:inline-flex;border:1.5px solid #cabdf7;border-radius:999px;overflow:hidden;flex:none}#tool .size-toggle button{border:0;background:#fff;color:#3b1a85;font:inherit;font-weight:800;font-size:13px;padding:6px 14px;cursor:pointer;min-height:34px}#tool .size-toggle button.on{background:linear-gradient(90deg,var(--blue),var(--purple));color:#fff}#tool .stage{position:relative}#tool .scene{--S:180px;position:relative;z-index:1;perspective:1000px;display:flex;align-items:center;justify-content:center;height:calc(var(--S)*1.5);touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}#tool .scene:active{cursor:grabbing}#tool .scene::before{content:"";position:absolute;left:10%;right:10%;top:6%;bottom:6%;background:radial-gradient(closest-side,rgba(124,58,237,.13),rgba(124,58,237,0));pointer-events:none}#tool .cube3d{position:relative;width:var(--S);height:var(--S);transform-style:preserve-3d;will-change:transform}#tool .cubie{position:absolute;left:50%;top:50%;width:var(--s);height:var(--s);margin:calc(var(--s)/-2) 0 0 calc(var(--s)/-2);transform-style:preserve-3d}#tool .cf{position:absolute;left:0;top:0;width:100%;height:100%;background:#16141f;backface-visibility:hidden;-webkit-backface-visibility:hidden}#tool .cf.f0{transform:rotateX(90deg) translateZ(calc(var(--s)/2))}#tool .cf.f1{transform:rotateY(90deg) translateZ(calc(var(--s)/2))}#tool .cf.f2{transform:translateZ(calc(var(--s)/2))}#tool .cf.f3{transform:rotateX(-90deg) translateZ(calc(var(--s)/2))}#tool .cf.f4{transform:rotateY(-90deg) translateZ(calc(var(--s)/2))}#tool .cf.f5{transform:rotateY(180deg) translateZ(calc(var(--s)/2))}#tool .stk{position:absolute;left:7%;top:7%;width:86%;height:86%;border:0;padding:0;margin:0;border-radius:16%;cursor:pointer;box-shadow:inset 0 0 0 1px rgba(0,0,0,.2);-webkit-tap-highlight-color:transparent}#tool .palette{display:flex;justify-content:center;gap:10px;margin:2px 0 14px;flex-wrap:wrap}#tool .sw{width:42px;height:42px;border-radius:50%;border:1.5px solid #cfcfda;font:inherit;font-weight:800;font-size:13px;color:#1f1c2e;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center}#tool .sw[aria-pressed="true"]{box-shadow:0 0 0 3px #fff,0 0 0 6px var(--purple);transform:scale(1.04)}#tool .progress-wrap{background:#f1eefb;border-radius:999px;height:6px;overflow:hidden;margin-top:12px}#tool .progress-bar{height:100%;background:linear-gradient(90deg,var(--blue),var(--purple));width:0%;transition:width .25s ease}#tool .status{margin:10px 0 0;min-height:2.9em;font-size:14px;font-weight:600;color:var(--text);text-align:center;line-height:1.4;display:flex;align-items:center;justify-content:center}#tool .status.error{color:var(--error)}#tool .status.ok{color:var(--success)}#tool .status.loading::before{content:"";width:16px;height:16px;border-radius:50%;border:3px solid #e6e0f7;border-top-color:var(--purple);animation:spin .8s linear infinite;margin-right:8px;flex:none}@keyframes spin{to{transform:rotate(360deg)}}#tool .sol-line{margin:4px 0 0;text-align:center;font-size:14px;line-height:2;color:var(--muted);word-spacing:2px}#tool .sol-line span{display:inline-block;padding:0 7px;border-radius:8px;font-weight:700}#tool .sol-line span.done{color:#b9b4cc}#tool .sol-line span.next{background:#efe8ff;color:#3b1a85}#tool .size-toggle{margin:6px 0}#tool .cx-row{display:flex;gap:8px;justify-content:center;margin:10px 0}#tool .cx-row .button{flex:1;padding-left:8px;padding-right:8px}#tool .button:disabled{opacity:.45}</style>
 </head>
 <body>
-<a class="sr-only" href="#tool">Skip to the cube solver</a>
+<a class="skip-link" href="#tool">Skip to the tool</a>
 <div id="site-header"></div>
-
 <main class="container">
+<section class="hero compact"><h1><span class="blue-text">Scrambled Cube? Solve Your Rubik's Cube Step by Step in 3D</span></h1><p>Enter your colors, press Solve and follow each turn.</p><div class="trust"><span>Free</span><span>No sign-up</span><span>Works on mobile</span></div></section>
+<section class="tool" id="tool"><p>Hold your cube with <b>white on top</b> and <b>green in front</b>. Pick a color, then tap the stickers.</p><div class="size-toggle" role="group" aria-label="Cube size"><button type="button" id="size-3" class="on" aria-pressed="true">3x3</button><button type="button" id="size-2" aria-pressed="false">2x2</button></div><div class="stage"><div class="scene" id="scene"><div class="cube3d" id="net"></div></div></div><div class="palette" id="palette" role="group" aria-label="Paint color"></div><div class="cx-row"><button type="button" class="button primary" id="solve-btn"><span id="solve-txt">Solve Cube</span></button></div><div class="cx-row"><button type="button" class="button secondary" id="back-btn" disabled>⏮ Previous</button><button type="button" class="button secondary" id="play-btn" data-playing="false" disabled>⏯ <span id="play-txt">Play</span></button><button type="button" class="button secondary" id="fwd-btn" disabled>Next ⏭</button></div><div class="field"><label for="speed">Play speed</label><select id="speed"><option value="2.2">Very slow</option><option value="1.5">Slow</option><option value="1" selected>Normal</option><option value="0.55">Fast</option></select></div><div class="progress-wrap" aria-hidden="true"><div class="progress-bar" id="prog"></div></div><p class="status" id="status" role="status" aria-live="polite"></p><p class="sol-line" id="sol-line" hidden></p></section>
+<noscript><p class="notice">This tool needs JavaScript.</p></noscript>
+<article class="content"><div class="content-card">
+<nav class="toc" aria-label="On this page"><a href="#s1">How to use</a><a href="#s2">Guide</a><a href="#faq">FAQ</a></nav>
+<h2 id="s0">Free Rubik's Cube Solver for 3x3 and 2x2</h2>
 
-  <section class="hero">
-    <h1 class="grad-text">Rubik's Cube Solver Online</h1>
-    <p>Solve a Rubik's Cube 3x3 online free: enter your colors, press Solve and follow every move step by step on a smooth 3D cube. It also solves the 2x2.</p>
-  </section>
-
-  <section class="tool" id="tool" aria-label="Cube solver tool">
-    <noscript><p class="status error">This cube solver needs JavaScript. Please turn JavaScript on in your browser.</p></noscript>
-    <div class="tool-top">
-      <p>Hold your cube with <b>white on top</b> and <b>green in front</b>.</p>
-      <div class="size-toggle" role="group" aria-label="Cube size">
-        <button type="button" id="size-3" class="on" aria-pressed="true">3x3</button>
-        <button type="button" id="size-2" aria-pressed="false">2x2</button>
-      </div>
-    </div>
-
-    <div class="stage">
-      <button type="button" class="navb prev" id="back-btn" aria-label="Previous move" title="Previous move" disabled><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-      <div class="scene" id="scene"><div class="cube3d" id="net"></div></div>
-      <button type="button" class="navb next" id="fwd-btn" aria-label="Next move" title="Next move" disabled><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-    </div>
-
-    <div class="palette" id="palette" role="group" aria-label="Paint color"></div>
-
-    <div class="actions">
-      <button type="button" class="button primary" id="solve-btn"><span id="solve-txt">Solve Cube</span></button>
-      <button type="button" class="button secondary" id="play-btn" data-playing="false" disabled>
-        <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>
-        <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 4h4v16H6zM14 4h4v16h-4z" fill="currentColor"/></svg>
-        <span id="play-txt">Play</span>
-      </button>
-    </div>
-
-    <div class="progress-wrap" aria-hidden="true"><div class="progress-bar" id="prog"></div></div>
-    <p class="status" id="status" role="status" aria-live="polite"></p>
-    <p class="sol-line" id="sol-line" hidden></p>
-  </section>
-
-  <div class="notice"><b>Private by design:</b> your cube is solved on your own device. Nothing you paint is uploaded.</div>
-
-  <section class="content" aria-labelledby="about-heading">
-    <h2 class="grad-text" id="about-heading">Solve a Scrambled Rubik's Cube One Move at a Time</h2>
-    <p>This free Rubik's Cube solver reads the colors you enter on a 3D cube and works out the moves that bring it back to solved. You watch each move turn the cube on screen, then copy the same turn on the cube in your hands. It handles the classic 3x3 Rubik's Cube and the small 2x2 pocket cube, and it runs entirely in your browser.</p>
-    <figure class="tool-figure"><img src="/images/tools/cube-solver.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Banner of a 3D Rubik&#x27;s Cube solver with a color palette, previous and next arrows, and Solve and Play buttons" title="Cube Solver by Working Tools Box"><figcaption>Paint the colors, press Solve, then step through the moves with the arrows or press Play.</figcaption></figure>
+<h2 id="s1">Solve a Scrambled Rubik's Cube One Move at a Time</h2>
+<p>This free Rubik's Cube solver reads the colors you enter on a 3D cube and works out the moves that bring it back to solved. You watch each move turn the cube on screen, then copy the same turn on the cube in your hands. It handles the classic 3x3 Rubik's Cube and the small 2x2 pocket cube, and it runs entirely in your browser.</p>
+    
     <p>It helps when you are stuck on the last layer, when a second-hand cube arrives scrambled, or when you simply want to see how a position is solved before you learn a method.</p>
-
-    <h2 class="grad-text">How to Use the Cube Solver</h2>
-    <ol class="steps"><li>Choose <strong>3x3</strong> or <strong>2x2</strong> at the top of the tool.</li><li>Hold your real cube with white on top and green in front. Pick a color under the cube, then tap each sticker to match your cube. Drag the cube to turn it and reach the other faces.</li><li>Check that every color appears the right number of times, then press <strong>Solve Cube</strong>.</li><li>Press <strong>Play</strong> to watch the solution, or use the <strong>left and right arrows</strong> beside the cube to go one move at a time. Copy each move on your own cube.</li></ol>
-
-    <h2 class="grad-text">Solve a Rubik's Cube 3x3 Online Free</h2>
-    <p>There is no account, no payment and no limit on how many cubes you solve. Enter the colors of your scrambled 3x3, press <em>Solve Cube</em> and the tool works out a full solution that brings it back to solved. On a 3x3 the answer is usually around 19 to 22 moves. Every solution is replayed on a virtual cube and checked before it is shown to you, so a move list that appears is a move list that works. Your colors stay in your browser and nothing is uploaded, and after the page has loaded the solver keeps working without an internet connection.</p>
-
-    <h2 class="grad-text">Rubik's Cube Solver Step by Step</h2>
-    <p>The solution is not a wall of letters you have to decode. It appears as a move list, and you go through it one move at a time. The right arrow turns the cube on screen by the next move, the left arrow goes one move back, and <em>Play</em> runs every move on its own with <em>Pause</em> to stop at any point. A progress bar and a message under the cube tell you which move you are on and which face to turn by its color, for example the white face a clockwise quarter turn. Copy each move on your own cube, wait for the next one, and the cube solves itself in your hands.</p>
-
-    <h2 class="grad-text">Enter Colors: Rubik's Cube Solver Without a Camera</h2>
-    <p>This solver uses color entry. There is no camera scan, so you paint the stickers yourself. It is quicker than it sounds if you follow a few habits. Hold your cube with white on top and green in front, pick a color under the cube and tap each sticker, then drag the cube to reach the next face. Paint one face at a time and count the colors at the end: a 3x3 has 9 stickers of each color. If orange and red or white and yellow look alike in dim light, take a clear photo of each face, zoom in while you paint, or read the exact color with the <a href="/tools/image-color-picker/">Image Color Picker</a>.</p>
-
-    <h2 class="grad-text">Rubik's Cube Solution Finder for 3x3 and 2x2</h2>
-    <p>Think of the tool as a solution finder for the position of your cube, whatever way it got scrambled. Choose 3x3 or 2x2 at the top. On a 2x2 the solver finds a shortest solution of at most 11 moves, while on a 3x3 the solution is correct but not always the shortest possible. Before it solves, the tool checks that your colors could exist on a real cube. If they could not, it tells you so, and the usual cause is one sticker painted the wrong color, a twisted corner or a flipped edge. Cubes bigger than 3x3 are not supported for automatic solving.</p>
-
-    <h2 class="grad-text">How to Read the Moves</h2>
-    <p>The solution uses standard cube notation, the same letters you see in most Rubik's Cube guides. Each letter is one face of the cube.</p>
+<h2 id="s2">Play, Previous, Next and Speed</h2>
+<p>After the cube is solved, press Play to watch every move in order, or use Previous and Next to go one turn at a time. The speed list controls Play: choose Very slow or Slow while turning a real cube in your hands, Normal to watch comfortably and Fast to see the whole solution quickly.</p>
+<h2 id="s3">How to Use the Cube Solver</h2>
+<ol class="steps"><li><strong>Choose size</strong><br>Choose <strong>3x3</strong> or <strong>2x2</strong> at the top of the tool.</li><li><strong>Enter colors</strong><br>Hold your real cube with white on top and green in front. Pick a color under the cube, then tap each sticker to match your cube. Drag the cube to turn it and reach the other faces.</li><li><strong>Solve</strong><br>Check that every color appears the right number of times, then press <strong>Solve Cube</strong>.</li><li><strong>Follow moves</strong><br>Press <strong>Play</strong> to watch the solution, or use the <strong>Left and Right arrow keys</strong> beside the cube to go one move at a time. Copy each move on your own cube.</li></ol>
+<h2 id="s4">Solve a Rubik's Cube 3x3 Online Free</h2>
+<p>There is no account, no payment and no limit on how many cubes you solve. Enter the colors of your scrambled 3x3, press <em>Solve Cube</em> and the tool works out a full solution that brings it back to solved. On a 3x3 the answer is usually around 19 to 22 moves. Every solution is replayed on a virtual cube and checked before it is shown to you, so a move list that appears is a move list that works. Your colors stay in your browser and nothing is uploaded, and after the page has loaded the solver keeps working without an internet connection.</p>
+<h2 id="s5">Rubik's Cube Solver Step by Step</h2>
+<p>The solution is not a wall of letters you have to decode. It appears as a move list, and you go through it one move at a time. The Next button turns the cube on screen by the next move, the Previous button goes one move back, and <em>Play</em> runs every move on its own with <em>Pause</em> to stop at any point. A progress bar and a message under the cube tell you which move you are on and which face to turn by its color, for example the white face a clockwise quarter turn. Copy each move on your own cube, wait for the next one, and the cube solves itself in your hands.</p>
+<h2 id="s6">Enter Colors: Rubik's Cube Solver Without a Camera</h2>
+<p>This solver uses color entry. There is no camera scan, so you paint the stickers yourself. It is quicker than it sounds if you follow a few habits. Hold your cube with white on top and green in front, pick a color under the cube and tap each sticker, then drag the cube to reach the next face. Paint one face at a time and count the colors at the end: a 3x3 has 9 stickers of each color. If orange and red or white and yellow look alike in dim light, take a clear photo of each face, zoom in while you paint, or read the exact color with the <a href="/tools/image-color-picker/">Image Color Picker</a>.</p>
+<h2 id="s7">Rubik's Cube Solution Finder for 3x3 and 2x2</h2>
+<p>Think of the tool as a solution finder for the position of your cube, whatever way it got scrambled. Choose 3x3 or 2x2 at the top. On a 2x2 the solver finds a shortest solution of at most 11 moves, while on a 3x3 the solution is correct but not always the shortest possible. Before it solves, the tool checks that your colors could exist on a real cube. If they could not, it tells you so, and the usual cause is one sticker painted the wrong color, a twisted corner or a flipped edge. Cubes bigger than 3x3 are not supported for automatic solving.</p>
+<h2 id="s8">How to Read the Moves</h2>
+<p>The solution uses standard cube notation, the same letters you see in most Rubik's Cube guides. Each letter is one face of the cube.</p>
     <ul class="notation">
       <li><strong>U and D</strong> – the Up and Down faces.</li>
       <li><strong>L and R</strong> – the Left and Right faces.</li>
       <li><strong>F and B</strong> – the Front and Back faces.</li>
     </ul>
     <p>A letter on its own, such as R, is a clockwise quarter turn when you look straight at that face. A letter with an apostrophe, such as R', is a counter-clockwise quarter turn. A letter with a 2, such as F2, is a half turn. Under the cube the tool also says which face to turn by its color, so you never have to guess which side is meant.</p>
-
-    <h2 class="grad-text">Tips for the Best Result</h2>
-    <p><strong>Copy the colors carefully.</strong> Most errors come from one sticker painted the wrong color, often orange for red or yellow for white. <strong>Paint one face at a time</strong> and turn the cube on screen to reach the faces you cannot see. <strong>Count the colors.</strong> A 3x3 has 9 stickers of each color and a 2x2 has 4. <strong>Keep the same orientation</strong> while you copy: white on top and green in front.</p>
+<h2 id="s9">Tips for the Best Result</h2>
+<p><strong>Copy the colors carefully.</strong> Most errors come from one sticker painted the wrong color, often orange for red or yellow for white. <strong>Paint one face at a time</strong> and turn the cube on screen to reach the faces you cannot see. <strong>Count the colors.</strong> A 3x3 has 9 stickers of each color and a 2x2 has 4. <strong>Keep the same orientation</strong> while you copy: white on top and green in front.</p>
     <p>The solver gives a correct solution but not always the shortest one on a 3x3, and speedcubers use methods that are faster to perform by hand. The first solve needs a few seconds to prepare, and cubes bigger than 3x3 are not supported.</p>
-
-    <h2 class="grad-text">When a Cube Solver Helps</h2>
-    <p>Beginners use it to get unstuck. Parents and teachers use it to rescue a cube that was scrambled beyond repair. Hobbyists use it to check a scramble or to compare their own solution with a computer answer. Because you can step backward and forward, it also works as a small training tool: try a position yourself first, then replay the computer solution and see where it differs.</p>
-  </section>
+<h2 id="s10">When a Cube Solver Helps</h2>
+<p>Beginners use it to get unstuck. Parents and teachers use it to rescue a cube that was scrambled beyond repair. Hobbyists use it to check a scramble or to compare their own solution with a computer answer. Because you can step backward and forward, it also works as a small training tool: try a position yourself first, then replay the computer solution and see where it differs.</p>
+  
 
   <section class="content" aria-labelledby="faq-heading">
-    <h2 class="grad-text" id="faq-heading">Frequently Asked Questions</h2>
-    <div class="faq-list"><div class="faq-item"><h3>How do I use the cube solver?</h3><p>Choose 3x3 or 2x2, pick a color from the palette under the cube and tap each sticker until the cube on screen matches the one in your hand. Press Solve Cube, then press Play to watch the solution or use the arrows beside the cube to go one move at a time. Hold your cube with white on top and green in front so it lines up with the screen.</p></div><div class="faq-item"><h3>Does it show the solution step by step?</h3><p>Yes. The solution is listed move by move. The right arrow turns the cube by the next move and the left arrow takes one move back, while Play runs all the moves and changes to Pause so you can stop at any point. A message under the cube names the face to turn by its color.</p></div><div class="faq-item"><h3>Is this Rubik's Cube solver free?</h3><p>Yes. There is no account, no payment and no limit on how many cubes you solve.</p></div><div class="faq-item"><h3>Is my cube data private?</h3><p>Yes. The colors you paint are handled by the solver inside your own browser and are never sent to a server. After the page has loaded, the solver also keeps working without an internet connection.</p></div><div class="faq-item"><h3>Which cubes can it solve?</h3><p>It solves the classic 3x3 Rubik's Cube and the 2x2 pocket cube. Bigger puzzles such as the 4x4 and 5x5 are not supported.</p></div><div class="faq-item"><h3>How long are the solutions?</h3><p>On a 3x3 the answer is usually around 19 to 22 moves, which is short for a computer solution but not always the shortest possible. On a 2x2 the solver finds a shortest solution, never more than 11 moves. Every answer is replayed on a virtual cube and checked before it is shown to you.</p></div><div class="faq-item"><h3>How do I get the colors right?</h3><p>Copy one face at a time while holding the cube with white on top and green in front, and check that each color appears 9 times on a 3x3 or 4 times on a 2x2. Good daylight helps you tell orange from red and white from yellow.</p></div><div class="faq-item"><h3>Why does it say my cube is invalid?</h3><p>The solver checks that your colors could exist on a real cube. The usual causes are one sticker painted the wrong color, a twisted corner, a flipped edge or two swapped pieces. Compare each face with your cube again, fix the sticker named in the message and press Solve again.</p></div><div class="faq-item"><h3>Why does the first solve take a few seconds?</h3><p>The first time you press Solve, the tool prepares its lookup tables inside your browser. This can take a few seconds on a slow phone. Later solves are usually much faster.</p></div><div class="faq-item"><h3>Does it work on a phone?</h3><p>Yes. The page fits a phone screen, you drag the cube with one finger to rotate it, and tap a sticker to paint it. The color palette, the arrows and the Solve and Play buttons all stay together on one screen.</p></div><div class="faq-item"><h3>Can I scan my cube with the camera?</h3><p>Not yet. This solver works by color entry: you tap each sticker to paint it. Take a photo of each face and zoom in while you paint, or use the Image Color Picker if two colors look alike, then press Solve.</p></div></div>
-  </section>
-
-  <section class="content related-section" aria-labelledby="related-heading">
-    <h2 class="grad-text" id="related-heading">More Free Tools You May Need</h2>
-    <div class="related-grid"><a href="/tools/image-color-picker/"><strong>Image Color Picker</strong><span>Pick exact colors from a photo of your cube.</span></a><a href="/tools/color-palette-extractor/"><strong>Color Palette Extractor</strong><span>Pull the main colors out of a picture.</span></a><a href="/tools/text-diff-checker/"><strong>Text Diff Checker</strong><span>Compare two move lists or notes.</span></a><a href="/tools/qr-code-generator/"><strong>QR Code Generator</strong><span>Share this solver with a QR code.</span></a><a href="/games/"><strong>Free Browser Games</strong><span>More puzzle and board games to play.</span></a><a href="/games/chess/"><strong>Chess</strong><span>Play a quick game of chess online.</span></a></div>
-  </section>
+<h2 id="faq">Frequently Asked Questions</h2>
+<div class="fq"><h3>How do I use the cube solver?</h3><p>Choose 3x3 or 2x2, pick a color from the palette under the cube and tap each sticker until the cube on screen matches the one in your hand. Press Solve Cube, then press Play to watch the solution or use the Previous and Next buttons to go one move at a time. Hold your cube with white on top and green in front so it lines up with the screen.</p></div>
+<div class="fq"><h3>Does it show the solution step by step?</h3><p>Yes. The solution is listed move by move. The Next button turns the cube by the next move and the Previous button takes one move back, while Play runs all the moves and changes to Pause so you can stop at any point. A message under the cube names the face to turn by its color.</p></div>
+<div class="fq"><h3>Is this Rubik's Cube solver free?</h3><p>Yes. There is no account, no payment and no limit on how many cubes you solve.</p></div>
+<div class="fq"><h3>Is my cube data private?</h3><p>Yes. The colors you paint are handled by the solver inside your own browser and are never sent to a server. After the page has loaded, the solver also keeps working without an internet connection.</p></div>
+<div class="fq"><h3>Which cubes can it solve?</h3><p>It solves the classic 3x3 Rubik's Cube and the 2x2 pocket cube. Bigger puzzles such as the 4x4 and 5x5 are not supported.</p></div>
+<div class="fq"><h3>How long are the solutions?</h3><p>On a 3x3 the answer is usually around 19 to 22 moves, which is short for a computer solution but not always the shortest possible. On a 2x2 the solver finds a shortest solution, never more than 11 moves. Every answer is replayed on a virtual cube and checked before it is shown to you.</p></div>
+<div class="fq"><h3>How do I get the colors right?</h3><p>Copy one face at a time while holding the cube with white on top and green in front, and check that each color appears 9 times on a 3x3 or 4 times on a 2x2. Good daylight helps you tell orange from red and white from yellow.</p></div>
+<div class="fq"><h3>Why does it say my cube is invalid?</h3><p>The solver checks that your colors could exist on a real cube. The usual causes are one sticker painted the wrong color, a twisted corner, a flipped edge or two swapped pieces. Compare each face with your cube again, fix the sticker named in the message and press Solve again.</p></div>
+<div class="fq"><h3>Why does the first solve take a few seconds?</h3><p>The first time you press Solve, the tool prepares its lookup tables inside your browser. This can take a few seconds on a slow phone. Later solves are usually much faster.</p></div>
+<div class="fq"><h3>Does it work on a phone?</h3><p>Yes. The page fits a phone screen, you drag the cube with one finger to rotate it, and tap a sticker to paint it. The color palette, the Previous, Next, Solve and Play buttons all stay together on one screen.</p></div>
+<div class="fq"><h3>Can I scan my cube with the camera?</h3><p>Not yet. This solver works by color entry: you tap each sticker to paint it. Take a photo of each face and zoom in while you paint, or use the Image Color Picker if two colors look alike, then press Solve.</p></div>
+<h2>More Free Tools You May Need</h2>
+<div class="related"><a href="/tools/fancy-text-generator/"><strong>Fancy Text Generator</strong><span>Stylish names to copy.</span></a><a href="/tools/image-color-picker/"><strong>Image Color Picker</strong><span>Read a color from a photo.</span></a><a href="/tools/color-palette-extractor/"><strong>Color Palette</strong><span>Main colors of a picture.</span></a><a href="/tools/photo-editor/"><strong>Photo Editor</strong><span>Brighten your pictures.</span></a><a href="/tools/meme-generator/"><strong>Meme Generator</strong><span>Add funny text.</span></a><a href="/tools/emoji-copy-paste/"><strong>Emoji Copy Paste</strong><span>Copy emojis.</span></a></div>
+</div></article>
 </main>
-
 <div id="site-footer"></div>
-
 <script>
 (function () {
   "use strict";
@@ -1118,7 +814,7 @@
       for (i = 0; i < toks.length; i++) { mv = parse(toks[i], N); if (mv.err) throw new Error("badtok"); s = turn(s, N, mv.moves[0]); }
       if (!isSolved(s, N)) throw new Error("unverified");
       base = st.slice(); sol = toks; step = 0; faceCol = conv.cen; renderSol();
-      setMsg("status-success", "Solved in " + toks.length + " moves. Press Play or use the arrows beside the cube.");
+      setMsg("status-success", "Solved in " + toks.length + " moves. Press Play or use Previous and Next.");
     } catch (e) {
       clearTimeout(timeoutId);
       var m = e && e.message;
@@ -1170,6 +866,12 @@
     var t = e.target && e.target.tagName;
     if (t === "INPUT" || t === "SELECT" || t === "TEXTAREA" || e.altKey || e.ctrlKey || e.metaKey) return;
     if (e.key === "ArrowRight") stepBy(1); else if (e.key === "ArrowLeft") stepBy(-1);
+  });
+
+  var SPD = [DUR_Q, DUR_H, PLAY_GAP];
+  $("speed").addEventListener("change", function () {
+    var k = parseFloat(this.value);
+    DUR_Q = SPD[0] * k; DUR_H = SPD[1] * k; PLAY_GAP = SPD[2] * k;
   });
 
   buildPalette();
