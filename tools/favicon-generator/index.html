@@ -16,12 +16,14 @@
 <style>.tool textarea{width:100%;box-sizing:border-box}.d{font-family:monospace;white-space:pre-wrap;word-break:break-word;padding:2px 8px}.d.add{background:rgba(34,197,94,.22)}.d.del{background:rgba(239,68,68,.22)}#canvas{max-width:100%;height:auto;cursor:crosshair}#swatch{height:56px;border-radius:8px;margin:12px 0}.sw{width:40px;height:40px;border:1px solid #888;border-radius:6px;margin:4px;cursor:pointer}</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Favicon Generator", "url": "https://wtoolsbox.com/tools/favicon-generator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a favicon?", "acceptedAnswer": {"@type": "Answer", "text": "The small icon that represents a website in tabs and bookmarks."}}, {"@type": "Question", "name": "Is it free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with no sign-up."}}, {"@type": "Question", "name": "Is my logo uploaded?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is processed in your browser."}}, {"@type": "Question", "name": "Which image should I use?", "acceptedAnswer": {"@type": "Answer", "text": "A square PNG of at least 512 pixels works best."}}, {"@type": "Question", "name": "Do transparent areas stay transparent?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, in the generated PNG files."}}, {"@type": "Question", "name": "Where do I put the files?", "acceptedAnswer": {"@type": "Answer", "text": "In the main folder of your website."}}, {"@type": "Question", "name": "Why can I not see my new icon?", "acceptedAnswer": {"@type": "Answer", "text": "The browser may be showing a saved copy. Try a private window."}}]}</script>
+<style id="pro">.hero h1{font-size:clamp(1.6rem,6vw,2.6rem);line-height:1.2}.hero h1 span{background:linear-gradient(90deg,#1d4ed8,#7c3aed,#db2777);-webkit-background-clip:text;background-clip:text;color:transparent}#tool{border:2px solid transparent;background:linear-gradient(#f8fbff,#fff) padding-box,linear-gradient(120deg,#2563eb,#7c3aed,#db2777) border-box;color:#0f172a}.fq{margin:12px 0;padding:14px 16px;border-radius:14px;border:1px solid #c7d2fe;background:#eef2ff;color:#0f172a}.fq h3{margin:0 0 8px;font-size:1rem;color:#1e1b4b}.fq p{margin:0}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#tool">Skip to the tool</a>
 <div id="site-header"></div>
 <main class="container">
-<section class="hero compact"><h1><span class="blue-text">Favicon Generator: Make Website Icons from a Logo or Letter</span></h1><p>Add a logo or type a letter, then download every size.</p><div class="trust"><span>Free</span><span>No sign-up</span><span>Works on mobile</span></div></section>
+<section class="hero compact"><h1><span class="blue-text">Turn Your Logo or Letter into a Sharp Favicon for Your Website</span></h1><p>Add a logo or type a letter, then download every size.</p><div class="trust"><span>Free</span><span>No sign-up</span><span>Works on mobile</span></div></section>
 <section class="tool" id="tool"><div class="upload" id="upload"><p class="u-title">Add your logo</p><label class="button primary" for="file" style="cursor:pointer">Select a Picture</label><input type="file" id="file" accept="image/*" style="display:block;position:absolute;width:1px;height:1px;opacity:0"><p class="u-sub">JPG, PNG or WebP. Your picture stays on your device.</p></div><p class="help" id="msg" role="status"></p><div class="field"><label for="txt">Or type a letter</label><input type="text" id="txt" maxlength="2"></div><p><label>Letter background <input type="color" id="bg" value="#1b73ee"></label></p><div id="files"></div><p class="help">Paste this inside the head of your page:</p><pre id="code" style="overflow-x:auto"></pre><button type="button" class="button secondary" id="copy">Copy code</button></section>
 <noscript><p class="notice">This tool needs JavaScript.</p></noscript>
 <article class="content"><div class="content-card">
@@ -47,15 +49,15 @@
 <h2 id="s9">Before You Publish</h2>
 <p>Open your home page and one inner page and confirm that both show the new icon. Add the site to a phone home screen to check the larger version. Use only artwork that you own or are allowed to use; another company’s logo as your icon can mislead visitors.</p><p>Keep the large original in a safe place. If you redesign your site or need another size later, you will not have to rebuild the logo from a tiny copy, which never looks as clean when enlarged.</p>
 <h2 id="faq">Frequently Asked Questions</h2>
-<div class="faq-item"><h3>What is a favicon?</h3><p>The small icon that represents a website in tabs and bookmarks.</p></div>
-<div class="faq-item"><h3>Is it free?</h3><p>Yes, with no sign-up.</p></div>
-<div class="faq-item"><h3>Is my logo uploaded?</h3><p>No. It is processed in your browser.</p></div>
-<div class="faq-item"><h3>Which image should I use?</h3><p>A square PNG of at least 512 pixels works best.</p></div>
-<div class="faq-item"><h3>Do transparent areas stay transparent?</h3><p>Yes, in the generated PNG files.</p></div>
-<div class="faq-item"><h3>Where do I put the files?</h3><p>In the main folder of your website.</p></div>
-<div class="faq-item"><h3>Why can I not see my new icon?</h3><p>The browser may be showing a saved copy. Try a private window.</p></div>
+<div class="fq"><h3>What is a favicon?</h3><p>The small icon that represents a website in tabs and bookmarks.</p></div>
+<div class="fq"><h3>Is it free?</h3><p>Yes, with no sign-up.</p></div>
+<div class="fq"><h3>Is my logo uploaded?</h3><p>No. It is processed in your browser.</p></div>
+<div class="fq"><h3>Which image should I use?</h3><p>A square PNG of at least 512 pixels works best.</p></div>
+<div class="fq"><h3>Do transparent areas stay transparent?</h3><p>Yes, in the generated PNG files.</p></div>
+<div class="fq"><h3>Where do I put the files?</h3><p>In the main folder of your website.</p></div>
+<div class="fq"><h3>Why can I not see my new icon?</h3><p>The browser may be showing a saved copy. Try a private window.</p></div>
 <h2>More Free Tools You May Need</h2>
-<div class="related"><a href="/tools/image-cropper/"><strong>Image Cropper</strong><span>Make your logo square.</span></a><a href="/tools/image-background-remover/"><strong>Background Remover</strong><span>Clean up a logo.</span></a><a href="/tools/image-color-picker/"><strong>Color Picker</strong><span>Find your brand color.</span></a></div>
+<div class="related"><a href="/tools/image-cropper/"><strong>Image Cropper</strong><span>Make your logo square.</span></a><a href="/tools/image-resizer/"><strong>Image Resizer</strong><span>Resize your logo.</span></a><a href="/tools/image-color-picker/"><strong>Color Picker</strong><span>Find your brand color.</span></a></div>
 </div></article>
 </main>
 <div id="site-footer"></div>
