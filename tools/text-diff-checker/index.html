@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Text Compare: Spot Every Change in Seconds | Free Diff Checker</title>
+<title>Text Compare Online: Spot Every Change | Free Diff Checker</title>
 <meta name="description" content="Free text diff checker: paste two versions and see added and removed lines highlighted. Compare text online in your browser. No upload, no sign-up.">
 <link rel="canonical" href="https://wtoolsbox.com/tools/text-diff-checker/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Text Compare: Spot Every Change in Seconds | Free Diff Checker">
+<meta property="og:title" content="Text Compare Online: Spot Every Change | Free Diff Checker">
 <meta property="og:description" content="Free text diff checker: paste two versions and see added and removed lines highlighted. Compare text online in your browser. No upload, no sign-up.">
 <meta property="og:url" content="https://wtoolsbox.com/tools/text-diff-checker/">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -16,12 +16,14 @@
 <style>.tool textarea{width:100%;box-sizing:border-box}.d{font-family:monospace;white-space:pre-wrap;word-break:break-word;padding:2px 8px}.d.add{background:rgba(34,197,94,.22)}.d.del{background:rgba(239,68,68,.22)}#canvas{max-width:100%;height:auto;cursor:crosshair}#swatch{height:56px;border-radius:8px;margin:12px 0}.sw{width:40px;height:40px;border:1px solid #888;border-radius:6px;margin:4px;cursor:pointer}</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Text Diff Checker", "url": "https://wtoolsbox.com/tools/text-diff-checker/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I compare two texts online?", "acceptedAnswer": {"@type": "Answer", "text": "Paste the original into the first box, paste the changed copy into the second box and tap Compare text. Added lines are green and removed lines are red."}}, {"@type": "Question", "name": "Is my text uploaded?", "acceptedAnswer": {"@type": "Answer", "text": "No. The comparison happens in your browser."}}, {"@type": "Question", "name": "Can it compare code?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, any plain text works, including HTML, CSS and JavaScript. It compares line by line."}}, {"@type": "Question", "name": "Can I compare Word or PDF files?", "acceptedAnswer": {"@type": "Answer", "text": "Not directly. Copy the text out of each file and paste it into the boxes."}}, {"@type": "Question", "name": "Why is the whole line marked for one small edit?", "acceptedAnswer": {"@type": "Answer", "text": "The tool compares complete lines, so any change makes the old line removed and the new line added."}}, {"@type": "Question", "name": "Does it work in Hindi or other languages?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It compares characters as they are, so Hindi, Urdu, English and other scripts work."}}, {"@type": "Question", "name": "Does it work on a phone?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Paste each version by pressing and holding inside the box."}}]}</script>
+<style id="pro">.hero h1{font-size:clamp(1.6rem,6vw,2.6rem);line-height:1.2}.hero h1 span{background:linear-gradient(90deg,#1d4ed8,#7c3aed,#db2777);-webkit-background-clip:text;background-clip:text;color:transparent}#tool{border:2px solid transparent;background:linear-gradient(#f8fbff,#fff) padding-box,linear-gradient(120deg,#2563eb,#7c3aed,#db2777) border-box;color:#0f172a}.fq{margin:12px 0;padding:14px 16px;border-radius:14px;border:1px solid #c7d2fe;background:#eef2ff;color:#0f172a}.fq h3{margin:0 0 8px;font-size:1rem;color:#1e1b4b}.fq p{margin:0}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#tool">Skip to the tool</a>
 <div id="site-header"></div>
 <main class="container">
-<section class="hero compact"><h1><span class="blue-text">Text Diff Checker: Compare Two Texts Online</span></h1><p>Paste the old version and the new one. Changed lines light up in red and green.</p><div class="trust"><span>Free</span><span>No sign-up</span><span>Works on mobile</span></div></section>
+<section class="hero compact"><h1><span class="blue-text">Compare Two Texts Online and Spot Every Change in Seconds</span></h1><p>Paste the old version and the new one. Changed lines light up in red and green.</p><div class="trust"><span>Free</span><span>No sign-up</span><span>Works on mobile</span></div></section>
 <section class="tool" id="tool"><div class="field"><label for="old">Original text</label><textarea id="old" rows="8"></textarea></div><div class="field"><label for="new">Changed text</label><textarea id="new" rows="8"></textarea></div><p><label><input type="checkbox" id="case"> Ignore capital letters</label> <br><label><input type="checkbox" id="space"> Ignore extra spaces</label></p><button type="button" class="button primary" id="compare">Compare text</button> <button type="button" class="button secondary" id="swap">Swap</button> <button type="button" class="button secondary" id="clear">Clear</button> <button type="button" class="button secondary" id="copy">Copy result</button><p id="summary" role="status"></p><div id="result"></div></section>
 <noscript><p class="notice">This tool needs JavaScript.</p></noscript>
 <article class="content"><div class="content-card">
@@ -43,19 +45,19 @@
 <h2 id="s7">A Simple Habit Before You Send or Sign</h2>
 <p>Keep a copy of every version that you share. Name each one with the date, so you know which is older. When a changed copy returns, paste both into the boxes before you reply. This takes about a minute and saves you from agreeing to something you did not notice.</p><p>Read every colored line, even the ones that look harmless. A moved decimal point, a removed word or a new condition at the end of a sentence can change the meaning completely. After you fix your text, compare once more against the original to confirm that only the edits you wanted are left. If a change surprises you, ask the other person about it in writing and keep that reply with the file.</p><p>The same habit helps with your own work. Compare today’s draft with yesterday’s to see how far you have come, or to bring back a sentence that you deleted and now miss. The removed lines stay visible in red, so you can copy the old wording from your first box and put it back where it belongs.</p>
 <h2 id="s8">What This Tool Does Not Do</h2>
-<p>It compares the text that you paste. It does not read images, and it does not compare fonts, colors or page layout. It is also not a plagiarism checker: it cannot search the internet for copied writing. It only tells you how your two pieces differ from each other.</p><p>To compare words that are inside a photo or a scan, first turn the picture into text with an image to text tool, correct any reading mistakes, and then paste it here.</p>
+<p>It compares the text that you paste. It does not read images, and it does not compare fonts, colors or page layout. It is also not a plagiarism checker: it cannot search the internet for copied writing. It only tells you how your two pieces differ from each other.</p><p>To compare words that are inside a photo or a scan, first turn the picture into text with a text recognition (OCR) app, correct any reading mistakes, and then paste it here.</p>
 <h2 id="s9">Is It Safe to Compare Private Text Here?</h2>
 <p>The comparison is done by JavaScript on your own device. The tool does not upload or save your text, and closing or reloading the page removes it. On a shared computer, press Clear when you finish and remember that your clipboard may still hold the last thing you copied.</p>
 <h2 id="faq">Frequently Asked Questions</h2>
-<div class="faq-item"><h3>How do I compare two texts online?</h3><p>Paste the original into the first box, paste the changed copy into the second box and tap Compare text. Added lines are green and removed lines are red.</p></div>
-<div class="faq-item"><h3>Is my text uploaded?</h3><p>No. The comparison happens in your browser.</p></div>
-<div class="faq-item"><h3>Can it compare code?</h3><p>Yes, any plain text works, including HTML, CSS and JavaScript. It compares line by line.</p></div>
-<div class="faq-item"><h3>Can I compare Word or PDF files?</h3><p>Not directly. Copy the text out of each file and paste it into the boxes.</p></div>
-<div class="faq-item"><h3>Why is the whole line marked for one small edit?</h3><p>The tool compares complete lines, so any change makes the old line removed and the new line added.</p></div>
-<div class="faq-item"><h3>Does it work in Hindi or other languages?</h3><p>Yes. It compares characters as they are, so Hindi, Urdu, English and other scripts work.</p></div>
-<div class="faq-item"><h3>Does it work on a phone?</h3><p>Yes. Paste each version by pressing and holding inside the box.</p></div>
+<div class="fq"><h3>How do I compare two texts online?</h3><p>Paste the original into the first box, paste the changed copy into the second box and tap Compare text. Added lines are green and removed lines are red.</p></div>
+<div class="fq"><h3>Is my text uploaded?</h3><p>No. The comparison happens in your browser.</p></div>
+<div class="fq"><h3>Can it compare code?</h3><p>Yes, any plain text works, including HTML, CSS and JavaScript. It compares line by line.</p></div>
+<div class="fq"><h3>Can I compare Word or PDF files?</h3><p>Not directly. Copy the text out of each file and paste it into the boxes.</p></div>
+<div class="fq"><h3>Why is the whole line marked for one small edit?</h3><p>The tool compares complete lines, so any change makes the old line removed and the new line added.</p></div>
+<div class="fq"><h3>Does it work in Hindi or other languages?</h3><p>Yes. It compares characters as they are, so Hindi, Urdu, English and other scripts work.</p></div>
+<div class="fq"><h3>Does it work on a phone?</h3><p>Yes. Paste each version by pressing and holding inside the box.</p></div>
 <h2>More Free Tools You May Need</h2>
-<div class="related"><a href="/tools/image-to-text-ocr/"><strong>Image to Text</strong><span>Read words from a picture.</span></a><a href="/tools/fancy-text-generator/"><strong>Fancy Text Generator</strong><span>Stylish text to copy.</span></a><a href="/tools/pdf-editor/"><strong>PDF Editor</strong><span>Edit PDF pages.</span></a></div>
+<div class="related"><a href="/tools/emoji-copy-paste/"><strong>Emoji Copy Paste</strong><span>Copy emojis.</span></a><a href="/tools/fancy-text-generator/"><strong>Fancy Text Generator</strong><span>Stylish text to copy.</span></a><a href="/tools/pdf-merger-splitter/"><strong>PDF Merger</strong><span>Join or split PDFs.</span></a></div>
 </div></article>
 </main>
 <div id="site-footer"></div>
