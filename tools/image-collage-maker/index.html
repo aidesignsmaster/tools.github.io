@@ -16,12 +16,14 @@
 <style>.tool textarea{width:100%;box-sizing:border-box}.d{font-family:monospace;white-space:pre-wrap;word-break:break-word;padding:2px 8px}.d.add{background:rgba(34,197,94,.22)}.d.del{background:rgba(239,68,68,.22)}#canvas{max-width:100%;height:auto;cursor:crosshair}#swatch{height:56px;border-radius:8px;margin:12px 0}.sw{width:40px;height:40px;border:1px solid #888;border-radius:6px;margin:4px;cursor:pointer}</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Photo Collage Maker", "url": "https://wtoolsbox.com/tools/image-collage-maker/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this collage maker free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with no watermark and no sign-up."}}, {"@type": "Question", "name": "How many photos can I add?", "acceptedAnswer": {"@type": "Answer", "text": "From two to nine."}}, {"@type": "Question", "name": "Are my photos uploaded?", "acceptedAnswer": {"@type": "Answer", "text": "No. They stay in your browser."}}, {"@type": "Question", "name": "Why is part of my photo cut off?", "acceptedAnswer": {"@type": "Answer", "text": "Photos are cropped from the centre to fill each space. Try another layout or shape."}}, {"@type": "Question", "name": "Can I change the order?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Tap two photos to swap them."}}, {"@type": "Question", "name": "Which file do I get?", "acceptedAnswer": {"@type": "Answer", "text": "A JPG picture."}}, {"@type": "Question", "name": "Does it work on a phone?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Select several pictures from your gallery."}}]}</script>
+<style id="pro">.hero h1{font-size:clamp(1.6rem,6vw,2.6rem);line-height:1.2}.hero h1 span{background:linear-gradient(90deg,#1d4ed8,#7c3aed,#db2777);-webkit-background-clip:text;background-clip:text;color:transparent}#tool{border:2px solid transparent;background:linear-gradient(#f8fbff,#fff) padding-box,linear-gradient(120deg,#2563eb,#7c3aed,#db2777) border-box;color:#0f172a}.fq{margin:12px 0;padding:14px 16px;border-radius:14px;border:1px solid #c7d2fe;background:#eef2ff;color:#0f172a}.fq h3{margin:0 0 8px;font-size:1rem;color:#1e1b4b}.fq p{margin:0}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#tool">Skip to the tool</a>
 <div id="site-header"></div>
 <main class="container">
-<section class="hero compact"><h1><span class="blue-text">Photo Collage Maker: Combine Pictures Online</span></h1><p>Select your photos, pick a layout and download.</p><div class="trust"><span>Free</span><span>No sign-up</span><span>Works on mobile</span></div></section>
+<section class="hero compact"><h1><span class="blue-text">Make a Beautiful Photo Collage from Your Best Moments</span></h1><p>Select your photos, pick a layout and download.</p><div class="trust"><span>Free</span><span>No sign-up</span><span>Works on mobile</span></div></section>
 <section class="tool" id="tool"><div class="upload" id="upload"><p class="u-title">Add 2 to 9 photos</p><label class="button primary" for="file" style="cursor:pointer">Select Pictures</label><input type="file" id="file" accept="image/*" multiple style="display:block;position:absolute;width:1px;height:1px;opacity:0"><p class="u-sub">JPG, PNG or WebP. Your pictures stay on your device.</p></div><p class="help" id="msg" role="status"></p><div id="ed" hidden><div class="field"><label for="layout">Layout</label><select id="layout"><option value="grid">Grid</option><option value="big">One big + small</option><option value="row">Side by side</option><option value="col">Top to bottom</option></select></div><div class="field"><label for="shape">Shape</label><select id="shape"><option value="1">Square</option><option value="0.8">Portrait 4:5</option><option value="0.5625">Story 9:16</option><option value="1.7778">Wide 16:9</option></select></div><div class="field"><label for="gap">Border</label><input type="range" id="gap" min="0" max="60" value="16"></div><p><label>Border colour <input type="color" id="bg" value="#ffffff"></label></p><canvas id="cv" style="max-width:100%;height:auto;display:block;margin:auto"></canvas><p class="help">Tap one photo and then another to swap them.</p><button type="button" class="button primary" id="dl">Download collage</button></div></section>
 <noscript><p class="notice">This tool needs JavaScript.</p></noscript>
 <article class="content"><div class="content-card">
@@ -45,13 +47,13 @@
 <h2 id="s8">Saving, Sharing and Printing</h2>
 <p>The collage downloads as a JPG that works almost everywhere. Its longest side is 2000 pixels, which is comfortable for screens and small prints. For a large poster you would need a higher resolution, so test one print first.</p><p>Some apps compress pictures when sending. If quality matters, send the file as a document in your chat app. Keep your original photos, because a collage is a new copy and cannot be split back into full quality pictures. Share pictures of other people only with their consent, particularly photos of children.</p>
 <h2 id="faq">Frequently Asked Questions</h2>
-<div class="faq-item"><h3>Is this collage maker free?</h3><p>Yes, with no watermark and no sign-up.</p></div>
-<div class="faq-item"><h3>How many photos can I add?</h3><p>From two to nine.</p></div>
-<div class="faq-item"><h3>Are my photos uploaded?</h3><p>No. They stay in your browser.</p></div>
-<div class="faq-item"><h3>Why is part of my photo cut off?</h3><p>Photos are cropped from the centre to fill each space. Try another layout or shape.</p></div>
-<div class="faq-item"><h3>Can I change the order?</h3><p>Yes. Tap two photos to swap them.</p></div>
-<div class="faq-item"><h3>Which file do I get?</h3><p>A JPG picture.</p></div>
-<div class="faq-item"><h3>Does it work on a phone?</h3><p>Yes. Select several pictures from your gallery.</p></div>
+<div class="fq"><h3>Is this collage maker free?</h3><p>Yes, with no watermark and no sign-up.</p></div>
+<div class="fq"><h3>How many photos can I add?</h3><p>From two to nine.</p></div>
+<div class="fq"><h3>Are my photos uploaded?</h3><p>No. They stay in your browser.</p></div>
+<div class="fq"><h3>Why is part of my photo cut off?</h3><p>Photos are cropped from the centre to fill each space. Try another layout or shape.</p></div>
+<div class="fq"><h3>Can I change the order?</h3><p>Yes. Tap two photos to swap them.</p></div>
+<div class="fq"><h3>Which file do I get?</h3><p>A JPG picture.</p></div>
+<div class="fq"><h3>Does it work on a phone?</h3><p>Yes. Select several pictures from your gallery.</p></div>
 <h2>More Free Tools You May Need</h2>
 <div class="related"><a href="/tools/image-cropper/"><strong>Image Cropper</strong><span>Centre your subject first.</span></a><a href="/tools/image-compressor/"><strong>Image Compressor</strong><span>Reduce the file size.</span></a><a href="/tools/image-watermark-adder/"><strong>Watermark Adder</strong><span>Put your name on it.</span></a></div>
 </div></article>
