@@ -2,1010 +2,119 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PDF Editor | Working Tools Box</title>
-<meta name="description" content="Edit PDF files free in your browser. Add text, images and highlights, rotate and rearrange pages, add page numbers, merge files and download the new PDF.">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#7c3aed">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free PDF Editor: Add Text and Sign PDF Online, No Upload</title>
+<meta name="description" content="Free PDF editor: add text, sign, highlight, white out, insert images, rotate or delete pages and download. No watermark and no sign-up.">
 <link rel="canonical" href="https://wtoolsbox.com/tools/pdf-editor/">
-
+<meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Working Tools Box">
-<meta property="og:title" content="PDF Editor | Working Tools Box">
-<meta property="og:description" content="Edit PDF files free in your browser. Add text, images and highlights, rotate and rearrange pages, add page numbers, merge files and download the new PDF.">
+<meta property="og:title" content="Free PDF Editor: Add Text and Sign PDF Online, No Upload">
+<meta property="og:description" content="Free PDF editor: add text, sign, highlight, white out, insert images, rotate or delete pages and download. No watermark and no sign-up.">
 <meta property="og:url" content="https://wtoolsbox.com/tools/pdf-editor/">
-<meta property="og:image" content="https://wtoolsbox.com/images/tools/pdf-editor-og.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="800">
-<meta property="og:image:alt" content="PDF Editor banner with before and after documents and editing tools">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="PDF Editor | Working Tools Box">
-<meta name="twitter:description" content="Edit PDF files free in your browser. Add text, images and highlights, rotate and rearrange pages, add page numbers, merge files and download the new PDF.">
-<meta name="twitter:image" content="https://wtoolsbox.com/images/tools/pdf-editor-og.jpg">
-
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "WebApplication",
- "name": "PDF Editor",
- "url": "https://wtoolsbox.com/tools/pdf-editor/",
- "description": "Edits PDFs in the browser: rearrange, rotate and delete pages, add text, images, highlights, drawings and page numbers, merge files and download the result.",
- "applicationCategory": "MultimediaApplication",
- "operatingSystem": "Any",
- "offers": {
-  "@type": "Offer",
-  "price": "0",
-  "priceCurrency": "USD"
- },
- "image": "https://wtoolsbox.com/images/tools/pdf-editor-og.jpg",
- "isAccessibleForFree": true,
- "inLanguage": "en",
- "featureList": [
-  "Rearrange, rotate, duplicate and delete pages",
-  "Add text, images and signatures",
-  "Highlight, underline, strikethrough and draw",
-  "Erase content with white boxes",
-  "Page numbers and text watermark",
-  "Merge PDFs and images",
-  "Download all, selected pages or each page as ZIP"
- ],
- "publisher": {
-  "@type": "Organization",
-  "name": "Working Tools Box",
-  "url": "https://wtoolsbox.com/"
- }
-}
-</script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "FAQPage",
- "mainEntity": [
-  {
-   "@type": "Question",
-   "name": "Are my PDF files uploaded to a server?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "No. Your files are opened and saved inside your browser, so they never leave your device. The PDF libraries are loaded from a public script host the first time you add a file."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Can I change the existing text in a PDF?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Not directly. This editor places new content on top of the page. To fix a word, cover the old text with the Erase tool and add new text above it. For large rewrites, edit the original document and export it again."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "What can I add to a page?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "You can add text, images and signatures, highlights, underlines, strikethrough, rectangles, freehand drawing and white erase boxes. You can also add page numbers, a text watermark and document details."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Can I merge or split pages with the editor?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Yes. Add more PDFs or images to join them, drag pages into a new order, then select pages and use Download Selected Pages to extract them. Download Each Page (ZIP) saves every page as its own PDF."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Which files and sizes are supported?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "You can add PDFs up to 50 MB each and JPG, PNG or WebP images, with up to 500 pages in total. Password-protected PDFs cannot be opened, so remove the password in the program that created them first."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Does it support Hindi and other languages?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Yes. Text that standard PDF fonts cannot show, such as Hindi, Arabic or emoji, is saved as a picture of the text so it looks right. That text cannot be selected or searched later."
-   }
-  }
- ]
-}
-</script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "BreadcrumbList",
- "itemListElement": [
-  {
-   "@type": "ListItem",
-   "position": 1,
-   "name": "Working Tools Box",
-   "item": "https://wtoolsbox.com/"
-  },
-  {
-   "@type": "ListItem",
-   "position": 2,
-   "name": "PDF Editor",
-   "item": "https://wtoolsbox.com/tools/pdf-editor/"
-  }
- ]
-}
-</script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js" defer></script>
-<style>
-*,*::before,*::after{box-sizing:border-box}
-:root{--ink:#1c1b26;--muted:#625f72;--line:#e6e4ee;--bg:#fbfbfd;--card:#fff;--soft:#f8f6ff;
---purple:#7c3aed;--pink:#ec4899;--blue:#2563eb;--ok:#15803d;--err:#b3261e;--focus:#4338ca;
---radius:16px;--shadow:0 4px 24px rgba(40,20,80,.07)}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
-.wtb-page{max-width:1100px;margin:0 auto;padding:34px 18px 60px}
-.wtb-grad{background:linear-gradient(90deg,var(--purple),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
-.wtb-hero{text-align:center;margin-bottom:22px}
-.wtb-hero h1{font-size:clamp(28px,5vw,42px);line-height:1.15;margin:0 0 12px;font-weight:800;letter-spacing:-.02em;display:inline-block}
-.wtb-hero p{color:var(--muted);max-width:680px;margin:0 auto;font-size:17px}
-.wtb-notice{background:#f0fdf4;border:1px solid #bbf7d0;color:#166534;border-radius:12px;padding:11px 16px;font-size:14px;margin:0 auto 18px;max-width:820px;text-align:center}
-.wtb-card{background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:24px}
-.wtb-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-[hidden]{display:none!important}
-.wtb-page input[type=file]{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
-
-.wtb-drop{border:2px dashed #d0c8f5;border-radius:var(--radius);padding:34px 18px;text-align:center;background:var(--soft);cursor:pointer;transition:border-color .15s,background .15s}
-.wtb-drop:hover,.wtb-drop.is-over{border-color:var(--purple);background:#f3eeff}
-.wtb-drop svg{width:44px;height:44px;color:var(--purple);margin:0 auto 8px;display:block}
-.wtb-drop p{margin:6px 0}
-.wtb-drop .wtb-drop-title{font-weight:700;font-size:17px}
-.wtb-hint{font-size:13px;color:var(--muted);margin:8px 0 0}
-
-.wtb-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:2px solid transparent;border-radius:12px;padding:11px 20px;font:inherit;font-size:15px;font-weight:700;cursor:pointer;line-height:1.2;transition:opacity .15s,transform .1s,background .15s}
-.wtb-btn:disabled{opacity:.5;cursor:not-allowed}
-.wtb-btn-primary{background:linear-gradient(90deg,var(--blue),var(--purple));color:#fff}
-.wtb-btn-primary:not(:disabled):hover{opacity:.92}
-.wtb-btn-ghost{background:#fff;color:#4c1d95;border-color:#cabdf7}
-.wtb-btn-ghost:not(:disabled):hover{background:#f8f6ff}
-.wtb-btn-sm{padding:7px 12px;font-size:13px;border-radius:9px}
-.wtb-page button:focus-visible,.wtb-page select:focus-visible,.wtb-page input:focus-visible,.wtb-page [tabindex]:focus-visible,.wtb-page summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
-.wtb-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}
-
-.wtb-field{margin:14px 0 0}
-.wtb-field:first-child{margin-top:0}
-.wtb-page label,.wtb-lbl{display:block;font-size:13px;font-weight:700;margin:0 0 6px}
-.wtb-page select,.wtb-page input[type=text],.wtb-page input[type=number]{width:100%;padding:9px 10px;border:1px solid #cfd2dc;border-radius:8px;font:inherit;font-size:14px;background:#fff;color:var(--ink)}
-.wtb-page input[type=range]{width:100%;accent-color:var(--purple)}
-.wtb-page input[type=color]{width:100%;height:38px;border:1px solid #cfd2dc;border-radius:8px;padding:2px;background:#fff;cursor:pointer}
-.wtb-check{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;margin:14px 0 0;cursor:pointer}
-.wtb-check input{width:18px;height:18px;accent-color:var(--purple)}
-.wtb-page .wtb-check{margin-bottom:0}
-.wtb-row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-
-.wtb-status{margin-top:14px;text-align:center;font-size:14px;font-weight:600;color:var(--muted);min-height:22px}
-.wtb-status.is-busy{color:var(--blue)}
-.wtb-status.is-ok{color:var(--ok)}
-.wtb-status.is-err{color:var(--err)}
-.wtb-error{margin-top:14px;background:#fff2f2;border:1px solid #ffd4d4;color:var(--err);border-radius:10px;padding:11px 14px;font-size:14px}
-.wtb-error:empty{display:none}
-.wtb-bar{height:8px;background:#ece9f7;border-radius:99px;overflow:hidden;margin:10px auto 0;max-width:420px}
-.wtb-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--purple));transition:width .15s}
-
-.wtb-checker{background-color:#fafafe;background-image:linear-gradient(45deg,#e3e4ec 25%,transparent 25%),linear-gradient(-45deg,#e3e4ec 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#e3e4ec 75%),linear-gradient(-45deg,transparent 75%,#e3e4ec 75%);background-size:20px 20px;background-position:0 0,0 10px,10px -10px,-10px 0}
-
-.wtb-toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,12px);background:#111827;color:#fff;padding:10px 16px;border-radius:10px;font-size:14px;opacity:0;pointer-events:none;transition:.2s;z-index:9999;max-width:90vw}
-.wtb-toast.show{opacity:1;transform:translate(-50%,0)}
-
-.wtb-content{margin-top:44px;max-width:860px;margin-left:auto;margin-right:auto}
-.wtb-content h2{font-size:clamp(21px,3vw,27px);margin:36px 0 12px;font-weight:800;letter-spacing:-.01em;line-height:1.25;display:inline-block}
-.wtb-content h3{font-size:17px;margin:0 0 6px;line-height:1.35}
-.wtb-content p,.wtb-content li{color:#3c3a46}
-.wtb-content ol,.wtb-content ul{padding-left:22px}
-.wtb-content li{margin-bottom:6px}
-.wtb-steps{list-style:none;counter-reset:s;padding:0!important;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
-.wtb-steps li{counter-increment:s;background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin:0}
-.wtb-steps li::before{content:counter(s);display:inline-flex;width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--purple));color:#fff;font-weight:700;font-size:14px;align-items:center;justify-content:center;margin-bottom:8px}
-.wtb-faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:12px}
-.wtb-faq-item p{margin:0}
-.wtb-related{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:6px}
-.wtb-related a{display:block;border:1px solid var(--line);border-radius:12px;padding:14px 16px;text-decoration:none;background:#fff;color:var(--muted);font-size:14px}
-.wtb-related a:hover{border-color:var(--purple)}
-.wtb-related b{display:block;color:var(--purple);font-size:15px;margin-bottom:2px}
-
-@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-@media (max-width:640px){.wtb-card{padding:16px;border-radius:16px}.wtb-drop{padding:26px 12px}}
-
-.wtb-btn{min-height:44px}
-.wtb-btn-sm{min-height:40px;padding:8px 14px}
-.wtb-page select,.wtb-page input[type=text],.wtb-page input[type=number]{min-height:42px}
-.wtb-page input[type=range]{min-height:32px}
-.tool-figure{margin:22px 0}
-.tool-figure img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}
-.tool-figure figcaption{font-size:13px;color:var(--muted);margin-top:8px;text-align:center}
-.wtb-related strong{display:block;color:var(--purple);font-size:15px;margin-bottom:2px}
-.wtb-related span{display:block}
-.wtb-tray{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:16px}
-.wtb-ti{border:2px solid var(--line);border-radius:12px;background:#fff;overflow:hidden;display:flex;flex-direction:column}
-.wtb-ti.active{border-color:var(--purple);box-shadow:0 0 0 3px #ede9fe}
-.wtb-ti-main{border:0;background:none;padding:0;cursor:pointer;position:relative;display:block;width:100%;text-align:left;font:inherit}
-.wtb-ti-main img{display:block;width:100%;height:96px;object-fit:cover}
-.wtb-ti-badge{position:absolute;left:6px;top:6px;background:rgba(17,24,39,.8);color:#fff;font-size:11px;font-weight:700;padding:2px 8px;border-radius:99px}
-.wtb-ti-badge.ok{background:#15803d}.wtb-ti-badge.err{background:#b3261e}.wtb-ti-badge.busy{background:#2563eb}
-.wtb-ti-name{font-size:12px;padding:6px 8px 2px;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.wtb-ti-sub{font-size:11px;padding:0 8px 6px;color:var(--muted)}
-.wtb-ti-btns{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
-.wtb-ti-btns button{min-height:40px;border:0;background:#fff;font:inherit;font-size:12px;font-weight:700;color:var(--muted);cursor:pointer}
-.wtb-ti-btns button+button{border-left:1px solid var(--line)}
-.wtb-ti-btns button:hover:not(:disabled){background:#f8f6ff;color:var(--purple)}
-.wtb-ti-btns button:disabled{opacity:.4;cursor:not-allowed}
-
-.wtb-bar2{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 10px}
-.wtb-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:12px;margin-top:6px}
-.wtb-pc{position:relative;border:2px solid var(--line);border-radius:12px;background:#f8fafc;padding:8px;display:flex;flex-direction:column;gap:6px}
-.wtb-pc.sel{border-color:var(--purple);background:#f3eeff}.wtb-pc.drag{opacity:.4}.wtb-pc.over{outline:3px solid var(--purple)}
-.wtb-pk{display:flex;align-items:center;gap:8px;margin:0!important;font-size:12px!important;min-height:32px;cursor:pointer}
-.wtb-pk input{width:20px;height:20px;accent-color:var(--purple)}
-.wtb-th{border:0;background:#e9edf3;border-radius:8px;min-height:150px;padding:6px;cursor:pointer;display:flex;align-items:center;justify-content:center}
-.wtb-th canvas{max-width:100%;height:auto;background:#fff;box-shadow:0 1px 5px rgba(0,0,0,.25)}
-.wtb-bd{position:absolute;top:44px;right:12px;background:#7c3aed;color:#fff;border-radius:99px;font-size:11px;font-weight:700;padding:2px 8px;pointer-events:none}
-.wtb-pb{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
-.wtb-pb button{min-height:40px;border:1px solid var(--line);background:#fff;border-radius:8px;cursor:pointer;font-size:15px;color:var(--muted)}
-.wtb-pb button:hover:not(:disabled){background:#f8f6ff;color:var(--purple)}.wtb-pb button:disabled{opacity:.35;cursor:not-allowed}
-.wtb-set{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:18px}
-.wtb-fs{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:#fff;min-width:0}
-.wtb-fs h3{margin:0 0 4px;font-size:16px}
-.wtb-modal{position:fixed;inset:0;background:rgba(15,23,42,.82);z-index:10000;display:flex;align-items:stretch;justify-content:center;padding:10px}
-.wtb-md{background:#fff;border-radius:14px;max-width:1040px;width:100%;display:flex;flex-direction:column;overflow:hidden}
-.wtb-mh{padding:10px 12px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:8px}
-.wtb-mh .row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
-.wtb-tl{min-height:40px;border:1.5px solid var(--line);background:#fff;border-radius:9px;padding:6px 10px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;color:var(--muted)}
-.wtb-tl[aria-pressed=true]{border-color:var(--purple);background:#f3eeff;color:var(--purple)}
-.wtb-mh .opt{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;min-height:66px}
-.wtb-mh .opt>div{min-width:0}.wtb-mh .opt label{font-size:12px!important;margin:0 0 3px!important}
-.wtb-mh .opt input[type=text]{min-width:200px}.wtb-mh .opt input[type=number]{width:84px}.wtb-mh .opt input[type=color]{width:56px;height:40px}
-.wtb-mb{flex:1;overflow:auto;background:#cbd5e1;padding:12px;display:flex;justify-content:center;align-items:flex-start}
-.wtb-pg2{position:relative;line-height:0;max-width:100%;box-shadow:0 2px 14px rgba(0,0,0,.4);background:#fff}
-.wtb-pg2 canvas{display:block;width:100%;height:auto}
-.wtb-pg2 #ov{position:absolute;left:0;top:0}
-.wtb-mf{padding:10px 12px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
-@media (max-width:640px){.wtb-modal{padding:0}.wtb-md{border-radius:0}.wtb-mh .opt input[type=text]{min-width:140px;width:100%}.wtb-mh .row[role=group]{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.wtb-tl{flex:0 0 auto}.wtb-mh .opt{min-height:0}.wtb-mh .opt>div:first-child{flex:1 1 100%}}
-</style>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="stylesheet" href="/assets/css/style.css">
+<style>.tool textarea{width:100%;box-sizing:border-box}.d{font-family:monospace;white-space:pre-wrap;word-break:break-word;padding:2px 8px}.d.add{background:rgba(34,197,94,.22)}.d.del{background:rgba(239,68,68,.22)}#canvas{max-width:100%;height:auto;cursor:crosshair}#swatch{height:56px;border-radius:8px;margin:12px 0}.sw{width:40px;height:40px;border:1px solid #888;border-radius:6px;margin:4px;cursor:pointer}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Fill, Sign and Edit Your PDF Without Any Software", "url": "https://wtoolsbox.com/tools/pdf-editor/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this PDF editor free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with no watermark."}}, {"@type": "Question", "name": "Is my PDF uploaded?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is edited in your browser."}}, {"@type": "Question", "name": "Can I change existing text?", "acceptedAnswer": {"@type": "Answer", "text": "No. Cover it with White out and add new text."}}, {"@type": "Question", "name": "Can I sign on a phone?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Draw with your finger."}}, {"@type": "Question", "name": "Is White out secure?", "acceptedAnswer": {"@type": "Answer", "text": "No. Hidden content stays in the file."}}, {"@type": "Question", "name": "Can I delete a page?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, as long as one page remains."}}, {"@type": "Question", "name": "Can I type in Hindi?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Use your Hindi keyboard."}}]}</script>
+<style id="pro">.hero h1{font-size:clamp(1.6rem,6vw,2.6rem);line-height:1.2}.hero h1 span{background:linear-gradient(90deg,#1d4ed8,#7c3aed,#db2777);-webkit-background-clip:text;background-clip:text;color:transparent}#tool{border:2px solid transparent;background:linear-gradient(#f8fbff,#fff) padding-box,linear-gradient(120deg,#2563eb,#7c3aed,#db2777) border-box;color:#0f172a}.fq{margin:12px 0;padding:14px 16px;border-radius:14px;border:1px solid #c7d2fe;background:#eef2ff;color:#0f172a}.fq h3{margin:0 0 8px;font-size:1rem;color:#1e1b4b}.fq p{margin:0}
+</style><script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
 </head>
-
 <body>
+<a class="skip-link" href="#tool">Skip to the tool</a>
 <div id="site-header"></div>
-
-<main class="wtb-page">
-  <header class="wtb-hero">
-    <h1 class="wtb-grad">PDF Editor</h1>
-    <p>Rearrange pages, add text, images, highlights and drawings, number your pages and save a new PDF. Everything happens in your browser.</p>
-  </header>
-  <div class="wtb-notice"><b>Free and private:</b> your PDF is edited on your device and never uploaded.</div>
-
-  <section class="wtb-card" aria-labelledby="tool-h">
-    <h2 class="wtb-sr" id="tool-h">PDF editor tool</h2>
-    <div class="wtb-error" id="err" role="alert"></div>
-    <div class="wtb-status" id="status" role="status" aria-live="polite"></div>
-    <div class="wtb-bar" id="barWrap" hidden><i id="bar"></i></div>
-
-    <div id="upView">
-      <div class="wtb-drop" id="drop" role="button" tabindex="0" aria-label="Choose a PDF: click, drag a file here, or press Enter">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 3h7l5 5v13H7z M14 3v5h5 M10 14h6 M10 17h6"/></svg>
-        <p class="wtb-drop-title">Drag and drop your PDF here</p>
-        <p><button type="button" class="wtb-btn wtb-btn-primary" id="pick">Select PDF</button></p>
-        <p class="wtb-hint">PDF files up to 50 MB. You can also start with JPG, PNG or WebP images.</p>
-        <input type="file" id="file" multiple accept=".pdf,application/pdf,image/jpeg,image/png,image/webp" aria-label="Choose PDF or image files">
-      </div>
-    </div>
-
-    <div id="edView" hidden>
-      <div class="wtb-bar2">
-        <button type="button" class="wtb-btn wtb-btn-ghost wtb-btn-sm" id="addBtn">+ Add PDF / Images</button>
-        <button type="button" class="wtb-btn wtb-btn-ghost wtb-btn-sm" id="blankBtn">+ Blank Page</button>
-        <button type="button" class="wtb-btn wtb-btn-ghost wtb-btn-sm" id="selAll">Select All</button>
-        <button type="button" class="wtb-btn wtb-btn-ghost wtb-btn-sm" id="selNone">Select None</button>
-        <button type="button" class="wtb-btn wtb-btn-ghost wtb-btn-sm" id="rotSel">Rotate Selected</button>
-        <button type="button" class="wtb-btn wtb-btn-ghost wtb-btn-sm" id="dupSel">Duplicate Selected</button>
-        <button type="button" class="wtb-btn wtb-btn-ghost wtb-btn-sm" id="delSel">Delete Selected</button>
-        <button type="button" class="wtb-btn wtb-btn-ghost wtb-btn-sm" id="revBtn">Reverse Order</button>
-        <button type="button" class="wtb-btn wtb-btn-ghost wtb-btn-sm" id="undoBtn">Undo</button>
-        <input type="file" id="fileAdd" multiple accept=".pdf,application/pdf,image/jpeg,image/png,image/webp" aria-label="Add PDF or image files">
-      </div>
-      <p class="wtb-hint" id="pgInfo" style="margin:0 0 6px"></p>
-      <p class="wtb-hint" style="margin:0">Click a page to edit it. Drag pages or use the arrows to change their order.</p>
-      <div class="wtb-grid" id="grid" aria-label="PDF pages"></div>
-
-      <div class="wtb-set">
-        <div class="wtb-fs"><h3 class="wtb-grad">New Page Settings</h3>
-          <div class="wtb-field"><label for="pgSize">Page size</label>
-            <select id="pgSize"><option value="a4">A4</option><option value="letter">Letter</option><option value="legal">Legal</option><option value="a3">A3</option><option value="a5">A5</option><option value="fit">Match image (images only)</option></select></div>
-          <div class="wtb-field"><label for="pgOrient">Orientation</label>
-            <select id="pgOrient"><option value="portrait">Portrait</option><option value="landscape">Landscape</option><option value="auto">Automatic for images</option></select></div>
-          <p class="wtb-hint">Used for blank pages and for images you add as pages.</p></div>
-        <div class="wtb-fs"><h3 class="wtb-grad">Page Numbers</h3>
-          <label class="wtb-check" style="margin-top:0"><input type="checkbox" id="pnOn"> Add page numbers</label>
-          <div class="wtb-row2"><div class="wtb-field"><label for="pnPos">Position</label><select id="pnPos"><option value="bc">Bottom center</option><option value="br">Bottom right</option><option value="bl">Bottom left</option><option value="tc">Top center</option><option value="tr">Top right</option><option value="tl">Top left</option></select></div>
-          <div class="wtb-field"><label for="pnFmt">Format</label><select id="pnFmt"><option value="n">1</option><option value="p">Page 1</option><option value="nn">1 / 10</option><option value="pn">Page 1 of 10</option></select></div></div>
-          <div class="wtb-row2"><div class="wtb-field"><label for="pnStart">Start at</label><input type="number" id="pnStart" value="1" min="0" max="9999"></div>
-          <div class="wtb-field"><label for="pnSize">Font size</label><input type="number" id="pnSize" value="11" min="6" max="48"></div></div>
-          <div class="wtb-field"><label for="pnColor">Color</label><input type="color" id="pnColor" value="#333333"></div></div>
-        <div class="wtb-fs"><h3 class="wtb-grad">Text Watermark</h3>
-          <label class="wtb-check" style="margin-top:0"><input type="checkbox" id="wmOn"> Add watermark to every page</label>
-          <div class="wtb-field"><label for="wmText">Text</label><input type="text" id="wmText" value="CONFIDENTIAL" maxlength="60" autocomplete="off"></div>
-          <div class="wtb-row2"><div class="wtb-field"><label for="wmSize">Font size</label><input type="number" id="wmSize" value="60" min="8" max="200"></div>
-          <div class="wtb-field"><label for="wmRot">Angle</label><input type="number" id="wmRot" value="45" min="0" max="359"></div></div>
-          <div class="wtb-row2"><div class="wtb-field"><label for="wmOp">Opacity %</label><input type="number" id="wmOp" value="25" min="5" max="100"></div>
-          <div class="wtb-field"><label for="wmColor">Color</label><input type="color" id="wmColor" value="#888888"></div></div></div>
-        <div class="wtb-fs"><h3 class="wtb-grad">Document Info</h3>
-          <div class="wtb-field"><label for="mdTitle">Title</label><input type="text" id="mdTitle" maxlength="120" autocomplete="off"></div>
-          <div class="wtb-field"><label for="mdAuthor">Author</label><input type="text" id="mdAuthor" maxlength="120" autocomplete="off"></div>
-          <p class="wtb-hint">Output format: PDF</p></div>
-      </div>
-
-      <div class="wtb-actions">
-        <button type="button" class="wtb-btn wtb-btn-primary" id="dlBtn">Download PDF</button>
-        <button type="button" class="wtb-btn wtb-btn-primary" id="dlSel">Download Selected Pages</button>
-        <button type="button" class="wtb-btn wtb-btn-primary" id="dlZip">Download Each Page (ZIP)</button>
-        <button type="button" class="wtb-btn wtb-btn-ghost" id="clearBtn">Start Over</button>
-      </div>
-    </div>
-  </section>
-
-  <div class="wtb-modal" id="editor" role="dialog" aria-modal="true" aria-labelledby="edTitle" hidden>
-    <div class="wtb-md">
-      <div class="wtb-mh">
-        <div class="row">
-          <b id="edTitle" style="margin-right:auto"></b>
-          <button type="button" class="wtb-btn wtb-btn-ghost wtb-btn-sm" id="edPrev">Previous</button>
-          <button type="button" class="wtb-btn wtb-btn-ghost wtb-btn-sm" id="edNext">Next</button>
-        </div>
-        <div class="row" role="group" aria-label="Editing tools">
-          <button type="button" class="wtb-tl" data-tool="move" aria-pressed="false">Select</button>
-          <button type="button" class="wtb-tl" data-tool="text" aria-pressed="true">Text</button>
-          <button type="button" class="wtb-tl" data-tool="hl" aria-pressed="false">Highlight</button>
-          <button type="button" class="wtb-tl" data-tool="ul" aria-pressed="false">Underline</button>
-          <button type="button" class="wtb-tl" data-tool="st" aria-pressed="false">Strikethrough</button>
-          <button type="button" class="wtb-tl" data-tool="white" aria-pressed="false">Erase</button>
-          <button type="button" class="wtb-tl" data-tool="box" aria-pressed="false">Rectangle</button>
-          <button type="button" class="wtb-tl" data-tool="draw" aria-pressed="false">Draw</button>
-          <button type="button" class="wtb-tl" data-tool="img" aria-pressed="false">Image / Signature</button>
-        </div>
-        <div class="opt">
-          <div id="peTextWrap"><label for="peText">Text to add</label><input type="text" id="peText" maxlength="200" placeholder="Type, then click on the page" autocomplete="off"></div>
-          <div id="peImgWrap" hidden><button type="button" class="wtb-btn wtb-btn-ghost wtb-btn-sm" id="peImgBtn">Choose Image</button> <span class="wtb-hint" id="peImgName"></span><input type="file" id="peImgIn" accept="image/png,image/jpeg,image/webp" aria-label="Choose an image or signature"></div>
-          <div id="peColorWrap"><label for="peColor">Color</label><input type="color" id="peColor" value="#111111"></div>
-          <div id="peSizeWrap"><label for="peSize" id="peSizeL">Font size</label><input type="number" id="peSize" value="18" min="1" max="300" data-font="18" data-line="3"></div>
-        </div>
-      </div>
-      <div class="wtb-mb"><div class="wtb-pg2"><canvas id="bs" aria-hidden="true"></canvas><canvas id="ov" aria-label="Page being edited. Use the tools above, then click or drag on the page."></canvas></div></div>
-      <div class="wtb-mf">
-        <span class="wtb-hint" id="edCount" style="margin:0"></span>
-        <span style="display:flex;gap:8px;flex-wrap:wrap">
-          <button type="button" class="wtb-btn wtb-btn-ghost wtb-btn-sm" id="edUndo">Undo</button>
-          <button type="button" class="wtb-btn wtb-btn-ghost wtb-btn-sm" id="edDel">Delete Selected</button>
-          <button type="button" class="wtb-btn wtb-btn-ghost wtb-btn-sm" id="edClear">Clear Page Edits</button>
-          <button type="button" class="wtb-btn wtb-btn-primary wtb-btn-sm" id="edDone">Done</button>
-        </span>
-      </div>
-    </div>
-  </div>
-
-  <article class="wtb-content">
-    <h2 class="wtb-grad">Edit PDF Files Without Uploading Them</h2>
-    <p>This editor lets you reorganize a PDF and mark it up. Rearrange, rotate, duplicate and delete pages, add text, images and signatures, highlight, underline and strike through lines, draw freehand, cover content with white boxes, number the pages, add a text watermark, and join extra PDFs or images. Everything runs in your browser, so your documents stay on your device.</p>
-    <figure class="tool-figure"><img src="/images/tools/pdf-editor.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Pink banner for the PDF Editor with a before and after document, editing tools, page settings and an upload box" title="PDF Editor by Working Tools Box"><figcaption>Add text, images and highlights, then save your edited PDF.</figcaption></figure>
-    <p>Changes are placed on top of the existing page content. The editor does not rewrite the original text of a PDF, so to correct a word you erase it and add new text above. Password-protected files must be unlocked first.</p>
-
-    <h2 class="wtb-grad">How to Edit a PDF</h2>
-    <ol class="wtb-steps">
-      <li><b>Add your file.</b> Select or drop a PDF, or images to turn into pages.</li>
-      <li><b>Organize pages.</b> Drag, rotate, duplicate or delete them.</li>
-      <li><b>Edit a page.</b> Click it, choose a tool and place your content.</li>
-      <li><b>Save.</b> Download the PDF, selected pages or each page in a ZIP.</li>
-    </ol>
-
-    <h2 class="wtb-grad">Tips for Clean Results</h2>
-    <ul>
-      <li>Type your text first, click on the page to place it, then drag it into position with the Select tool.</li>
-      <li>Use Erase for sensitive details. It covers the area with a white box in the saved PDF, so check the result before sharing.</li>
-      <li>Add a signature by choosing a PNG with a transparent background in the Image tool, or sign with the Draw tool.</li>
-      <li>Use the Undo button after a mistake. It also reverses page moves, rotations and deletions.</li>
-      <li>Large files take longer to save. Remove pages you do not need before downloading.</li>
-    </ul>
-
-    <h2 class="wtb-grad">When This Tool Helps</h2>
-    <p>Fill in forms by placing text, sign a contract, mark up a draft, remove a blank page, reorder slides exported as PDF, or add page numbers to a report. To only join or cut files, try the <a href="/tools/pdf-merger-splitter/">PDF merger and splitter</a>, and to shrink the result use the <a href="/tools/pdf-compressor/">PDF compressor</a>.</p>
-
-    <h2 class="wtb-grad">Frequently Asked Questions</h2>
-<div class="wtb-faq-item"><h3>Are my PDF files uploaded to a server?</h3><p>No. Your files are opened and saved inside your browser, so they never leave your device. The PDF libraries are loaded from a public script host the first time you add a file.</p></div>
-<div class="wtb-faq-item"><h3>Can I change the existing text in a PDF?</h3><p>Not directly. This editor places new content on top of the page. To fix a word, cover the old text with the Erase tool and add new text above it. For large rewrites, edit the original document and export it again.</p></div>
-<div class="wtb-faq-item"><h3>What can I add to a page?</h3><p>You can add text, images and signatures, highlights, underlines, strikethrough, rectangles, freehand drawing and white erase boxes. You can also add page numbers, a text watermark and document details.</p></div>
-<div class="wtb-faq-item"><h3>Can I merge or split pages with the editor?</h3><p>Yes. Add more PDFs or images to join them, drag pages into a new order, then select pages and use Download Selected Pages to extract them. Download Each Page (ZIP) saves every page as its own PDF.</p></div>
-<div class="wtb-faq-item"><h3>Which files and sizes are supported?</h3><p>You can add PDFs up to 50 MB each and JPG, PNG or WebP images, with up to 500 pages in total. Password-protected PDFs cannot be opened, so remove the password in the program that created them first.</p></div>
-<div class="wtb-faq-item"><h3>Does it support Hindi and other languages?</h3><p>Yes. Text that standard PDF fonts cannot show, such as Hindi, Arabic or emoji, is saved as a picture of the text so it looks right. That text cannot be selected or searched later.</p></div>
-    <h2 class="wtb-grad">More Free Tools You May Need</h2>
-<div class="wtb-related"><a href="/tools/pdf-merger-splitter/"><strong>PDF Merger &amp; Splitter</strong><span>Combine PDFs or split them into parts</span></a><a href="/tools/pdf-compressor/"><strong>PDF Compressor</strong><span>Make PDF files smaller</span></a><a href="/tools/pdf-to-image/"><strong>PDF to Image</strong><span>Turn PDF pages into JPG, PNG, WebP or BMP</span></a><a href="/tools/image-to-pdf/"><strong>Image to PDF</strong><span>Put your images into a PDF file</span></a><a href="/tools/image-to-text-ocr/"><strong>Image to Text (OCR)</strong><span>Read text from an image</span></a><a href="/tools/image-compressor/"><strong>Image Compressor</strong><span>Reduce the file size of your images</span></a></div>
-  </article>
+<main class="container">
+<section class="hero compact"><h1><span class="blue-text">Fill, Sign and Edit Your PDF Without Any Software</span></h1><p>Open a PDF, tap the buttons and save your new copy.</p><div class="trust"><span>Free</span><span>No sign-up</span><span>Works on mobile</span></div></section>
+<section class="tool" id="tool"><div class="upload" id="upload"><p class="u-title">Add your PDF</p><label class="button primary" for="file" style="cursor:pointer">Select a PDF</label><input type="file" id="file" accept="application/pdf,.pdf" style="display:block;position:absolute;width:1px;height:1px;opacity:0"><p class="u-sub">Your file stays on your device.</p></div><p class="help" id="msg" role="status"></p><div class="field" id="pwbox" hidden><label for="pw">This PDF has a password</label><input type="password" id="pw"><button type="button" class="button secondary small" id="pwgo">Open</button></div><div id="ed" hidden><p><button type="button" class="button secondary small" id="prev">◀</button> <strong id="pno"></strong> <button type="button" class="button secondary small" id="next">▶</button> <button type="button" class="button secondary small" id="rot">⟳ Rotate</button> <button type="button" class="button secondary small" id="delpage">Delete page</button></p><p><button type="button" class="button primary small" id="addt">+ Text</button> <button type="button" class="button secondary small" id="sign">✍ Sign</button> <label class="button secondary small" for="img" style="cursor:pointer">+ Image</label><input type="file" id="img" accept="image/*" style="position:absolute;width:1px;height:1px;opacity:0"> <button type="button" class="button secondary small" id="hl">Highlight</button> <button type="button" class="button secondary small" id="white">White out</button></p><div id="pad" hidden><p>Draw your signature</p><canvas id="sg" width="600" height="220" style="width:100%;background:#fff;border:2px dashed #64748b;touch-action:none"></canvas><p><button type="button" class="button primary small" id="sgok">Use signature</button> <button type="button" class="button secondary small" id="sgclr">Clear</button></p></div><canvas id="cv" style="max-width:100%;display:block;margin:auto;border:1px solid #cbd5e1"></canvas><p class="help">Drag an item to move it. Tap it to change or delete.</p><div class="field"><label for="text">Selected text</label><input type="text" id="text" maxlength="200"></div><p><label>Text color <input type="color" id="color" value="#000000"></label> <button type="button" class="button secondary small" id="del">Delete item</button></p><div class="field"><label for="size">Item size</label><input type="range" id="size" min="20" max="400" value="100"></div><button type="button" class="button primary" id="save">Download PDF</button><div id="result"></div></div></section>
+<noscript><p class="notice">This tool needs JavaScript.</p></noscript>
+<article class="content"><div class="content-card">
+<nav class="toc" aria-label="On this page"><a href="#s1">How to use</a><a href="#s2">Guide</a><a href="#faq">FAQ</a></nav>
+<h2 id="s0">Make Small Changes to a PDF Quickly</h2>
+<p>A form arrives as a PDF and you need to fill in your name, sign at the bottom and send it back. Printing, writing and scanning takes time. This editor lets you place text and a signature directly on the page, then download a fresh copy.</p><p>You can also highlight a line, cover a mistake with a white box, add a photo or stamp, turn a sideways page and remove a page you do not need. Your document is opened inside your browser and is not uploaded to our server. The page needs the internet to load its PDF engine.</p>
+<h2 id="s1">How to Edit a PDF</h2>
+<ol class="steps"><li><strong>Open</strong><br>Select your PDF.</li><li><strong>Add</strong><br>Text, signature, image or box.</li><li><strong>Place</strong><br>Drag and resize each item.</li><li><strong>Save</strong><br>Download the edited PDF.</li></ol><p>Use the arrows above the page to move between pages. Each item stays on the page where you added it. Tap an item to select it; the text box, colour and size slider then change that item.</p>
+<h2 id="s2">What This Editor Can and Cannot Do</h2>
+<p>It adds new things on top of your pages. It does not rewrite the sentences that are already inside the PDF, and it does not change their font. To correct a word, cover it with White out and place new text over it.</p><p>White out only hides content visually. The original words remain inside the file and can sometimes be recovered or copied. Never use it to protect secret numbers or private details. For that, use proper redaction software or create the document again.</p>
+<h2 id="s3">Sign a PDF on Your Phone</h2>
+<p>Press Sign and draw with your finger in the box. Use smooth, large strokes, then press Use signature and drag it to the line. Shrink or enlarge it with the slider. You can also photograph a signature on white paper and add it as an image, though the white background will show.</p><p>A drawn signature is a picture of your name. It is not a certificate based digital signature. Some banks, courts and government forms require a specific signing method, so check their rules before sending.</p>
+<h2 id="s4">Filling Forms Neatly</h2>
+<p>Add one text item for each blank and keep the size similar across the page. Zoom the browser if a line is tiny, and check that no letter touches a printed border. Hindi and other languages can be typed with your phone keyboard and are saved as they appear.</p><p>Black or dark blue text usually prints clearly. Read the whole page once more for spelling, dates and numbers before you download.</p>
+<h2 id="s5">Common Uses</h2>
+<ul><li><strong>Students:</strong> fill admission and exam forms.</li><li><strong>Job seekers:</strong> sign declarations and offer letters.</li><li><strong>Tenants:</strong> add details to agreements before review.</li><li><strong>Shops:</strong> stamp Paid on an invoice copy.</li><li><strong>Teachers:</strong> highlight answers and add remarks.</li><li><strong>Offices:</strong> remove an extra blank page.</li><li><strong>Families:</strong> turn a sideways scan the right way.</li></ul>
+<h2 id="s6">Keep Your Document Work Organised</h2>
+<p>Editing is easier when the file is ready before you start. Save the PDF you received into a folder where you can find it, and check that it opens fully in your normal reader. If it was sent through a chat app, download it completely first, because a half downloaded file may refuse to open or may show missing pages.</p><p>Read the whole document once before typing anything. Note every blank, tick box and signature line, and collect the details you need, such as identity numbers and dates. Filling in one pass reduces the chance of missing a field. If a form asks for a photograph, prepare and crop it first so that it fits the box neatly.</p><p>Use a naming habit that you can follow every time. A name such as your initials, the form title and the month tells you what the file is without opening it. Keep the blank original, the filled copy and the reply or receipt together. When someone asks what you submitted, you can answer with confidence.</p><p>For documents that several people must sign, agree on the order first. One person fills the details, sends the saved copy to the next, and each adds only their own part. Ask everyone to check the earlier entries but not to change them without telling the others. This avoids confusing versions with slightly different information.</p>
+<h2 id="s7">A Worked Example</h2>
+<p>Suppose a school sends a two page permission form. Open it and check both pages with the arrows. On page one, press Text and type your child’s name, then drag it onto the blank line. Repeat for class, date and phone number.</p><p>Go to page two, press Sign, draw your signature and place it above the parent line. Add the date beside it. Return to page one and read every entry. If an item sits on the wrong spot, drag it; if it is wrong, select it and delete it.</p><p>Press Download PDF and open the new file. Check that both pages are present and everything is readable. Send that copy and keep the empty original, in case the school asks you to fill it again.</p>
+<h2 id="s8">Problems, Passwords and Privacy</h2>
+<p>A protected PDF asks for its password, and saving a protected file may not work in this tool. If saving fails, use a copy without a password that you are allowed to create. Very large files can be slow on older phones.</p><p>Editing on your own device keeps statements and identity papers off our server. Do not alter marks, certificates, bills or official records to mislead anyone. That can have serious legal results. Edit only documents you have the right to change.</p>
+<h2 id="s9">Tips Before You Send the Edited File</h2>
+<p>Open the downloaded copy in a normal PDF reader and look at every page. Different readers can show a document a little differently, so a quick check protects you from surprises. Confirm that your signature is on the correct line and that no box covers words which should stay visible.</p><p>Give the file a clear name, such as your name, the form and the date. Keep the original separately. If the receiver returns the form for a correction, start again from the original and do not stack new white boxes over old ones.</p><p>If the file is too large to upload, use the PDF Compressor after editing and read the result closely. Compression turns pages into pictures, so it should be the last step. When several documents must go together, join them with the PDF Merger before compressing.</p><p>Finally, remove copies from shared computers and clear the downloads list there. Your signature and personal details are valuable. Send them only to a trusted address that you have checked, and avoid posting a signed page in public groups. A careful last minute is worth it for any important paper.</p>
+<h2 id="faq">Frequently Asked Questions</h2>
+<div class="fq"><h3>Is this PDF editor free?</h3><p>Yes, with no watermark.</p></div>
+<div class="fq"><h3>Is my PDF uploaded?</h3><p>No. It is edited in your browser.</p></div>
+<div class="fq"><h3>Can I change existing text?</h3><p>No. Cover it with White out and add new text.</p></div>
+<div class="fq"><h3>Can I sign on a phone?</h3><p>Yes. Draw with your finger.</p></div>
+<div class="fq"><h3>Is White out secure?</h3><p>No. Hidden content stays in the file.</p></div>
+<div class="fq"><h3>Can I delete a page?</h3><p>Yes, as long as one page remains.</p></div>
+<div class="fq"><h3>Can I type in Hindi?</h3><p>Yes. Use your Hindi keyboard.</p></div>
+<h2>More Free Tools You May Need</h2>
+<div class="related"><a href="/tools/pdf-compressor/"><strong>PDF Compressor</strong><span>Smaller PDF.</span></a><a href="/tools/pdf-to-image/"><strong>PDF To Image</strong><span>Pages to JPG.</span></a><a href="/tools/pdf-merger-splitter/"><strong>PDF Merger Splitter</strong><span>Join or split.</span></a><a href="/tools/image-to-pdf/"><strong>Image To PDF</strong><span>Pictures to PDF.</span></a><a href="/tools/image-background-remover/"><strong>Image Background Remover</strong><span>Clean signature.</span></a><a href="/tools/image-cropper/"><strong>Image Cropper</strong><span>Crop photos.</span></a></div>
+</div></article>
 </main>
-
-<div class="wtb-toast" id="toast" role="status" aria-live="polite"></div>
 <div id="site-footer"></div>
-
 <script>
-(function(){
-'use strict';
-
-var $=function(id){return document.getElementById(id)||document.createElement('div')};
-function clamp(v,a,b){return v<a?a:v>b?b:v}
-function fmtSize(b){return b<1048576?Math.max(1,Math.round(b/1024))+' KB':(b/1048576).toFixed(1)+' MB'}
-function frame(){return new Promise(function(r){requestAnimationFrame(function(){setTimeout(r,12)})})}
-function toast(t){var e=$('toast');e.textContent=t;e.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(function(){e.classList.remove('show')},2400)}
-function setErr(t){var e=$('err');e.textContent=t||''}
-function setStatus(t,k){var e=$('status');e.textContent=t||'';e.className='wtb-status'+(k?' is-'+k:'')}
-function setBar(p){var w=$('barWrap');if(p==null){w.hidden=true;return}w.hidden=false;$('bar').style.width=clamp(p,0,100)+'%'}
-function decodeFile(f){
-  return (window.createImageBitmap?createImageBitmap(f):Promise.reject()).catch(function(){
-    return new Promise(function(res,rej){
-      var u=URL.createObjectURL(f),im=new Image();
-      im.onload=function(){URL.revokeObjectURL(u);res(im)};
-      im.onerror=function(){URL.revokeObjectURL(u);rej(new Error('decode'))};
-      im.src=u;
-    });
-  });
-}
-function scaledCanvas(src,sw,sh,maxSide){
-  var k=Math.min(1,maxSide/Math.max(sw,sh)),c=document.createElement('canvas');
-  c.width=Math.max(1,Math.round(sw*k));c.height=Math.max(1,Math.round(sh*k));
-  var x=c.getContext('2d');x.imageSmoothingQuality='high';x.drawImage(src,0,0,c.width,c.height);return c;
-}
-function fileToCanvas(f,maxSide){
-  return decodeFile(f).then(function(b){
-    var w=b.width||b.naturalWidth,h=b.height||b.naturalHeight;
-    if(!w||!h)throw new Error('decode');
-    var c=scaledCanvas(b,w,h,maxSide);c.srcW=w;c.srcH=h;
-    if(b.close)b.close();
-    return c;
-  });
-}
-function saveBlob(blob,name){
-  var u=URL.createObjectURL(blob),a=document.createElement('a');
-  a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();
-  setTimeout(function(){URL.revokeObjectURL(u)},5000);
-}
-function toBlob(canvas,type,q){return new Promise(function(res){try{canvas.toBlob(function(b){res(b)},type,q)}catch(e){res(null)}})}
-function baseName(n){return String(n||'image').replace(/\.[^.]+$/,'').replace(/[^\w\- .()]+/g,'_')||'image'}
-function uniqueName(n,used){var b=n,i=2,dot=n.lastIndexOf('.'),stem=dot>0?n.slice(0,dot):n,ext=dot>0?n.slice(dot):'';while(used[n]){n=stem+'-'+(i++)+ext}used[n]=1;return n}
-function needZip(){
-  if(window.JSZip)return true;
-  toast('The ZIP tool did not load. Check your connection or download files one by one.');return false;
-}
-function wireDrop(drop,fileIn,pickBtn,onFiles,isBusy){
-  pickBtn.addEventListener('click',function(e){e.stopPropagation();if(!isBusy())fileIn.click()});
-  drop.addEventListener('click',function(e){if(isBusy())return;if(e.target===drop||e.target.tagName==='P'||e.target.closest('svg'))fileIn.click()});
-  drop.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target===drop){e.preventDefault();if(!isBusy())fileIn.click()}});
-  fileIn.addEventListener('change',function(){if(fileIn.files&&fileIn.files.length)onFiles(Array.prototype.slice.call(fileIn.files));fileIn.value=''});
-  ['dragenter','dragover'].forEach(function(t){drop.addEventListener(t,function(e){e.preventDefault();drop.classList.add('is-over')})});
-  ['dragleave','drop'].forEach(function(t){drop.addEventListener(t,function(e){e.preventDefault();drop.classList.remove('is-over')})});
-  drop.addEventListener('drop',function(e){if(isBusy())return;var f=e.dataTransfer&&e.dataTransfer.files;if(f&&f.length)onFiles(Array.prototype.slice.call(f))});
-  document.addEventListener('paste',function(e){
-    if(isBusy())return;var f=e.clipboardData&&e.clipboardData.files;
-    if(f&&f.length){var imgs=Array.prototype.filter.call(f,function(x){return /^image\//.test(x.type)});if(imgs.length)onFiles(imgs)}
-  });
-}
-window.addEventListener('error',function(e){try{setErr('Something unexpected happened. Please reload the page and try again.');console.error(e.error||e.message)}catch(x){}});
-window.addEventListener('unhandledrejection',function(e){try{console.error(e.reason)}catch(x){}});
-
-
-var PDFJS_URL='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js',PDFJS_WORKER='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js',PDFLIB_URL='https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js';
-function loadScript(src){return new Promise(function(res,rej){var s=document.createElement('script');s.src=src;s.async=true;s.onload=res;s.onerror=function(){s.remove();rej(new Error('script'))};document.head.appendChild(s)})}
-var _pj=null,_pl=null;
-function getPdfJs(){
-  if(window.pdfjsLib&&window.pdfjsLib.GlobalWorkerOptions){window.pdfjsLib.GlobalWorkerOptions.workerSrc=PDFJS_WORKER;return Promise.resolve(window.pdfjsLib)}
-  if(!_pj)_pj=loadScript(PDFJS_URL).then(function(){if(!window.pdfjsLib)throw new Error('script');window.pdfjsLib.GlobalWorkerOptions.workerSrc=PDFJS_WORKER;return window.pdfjsLib}).catch(function(e){_pj=null;throw e});
-  return _pj;
-}
-function getPdfLib(){
-  if(window.PDFLib)return Promise.resolve(window.PDFLib);
-  if(!_pl)_pl=loadScript(PDFLIB_URL).then(function(){if(!window.PDFLib)throw new Error('script');return window.PDFLib}).catch(function(e){_pl=null;throw e});
-  return _pl;
-}
-function isPdfName(f){return f.type==='application/pdf'||/\.pdf$/i.test(f.name||'')}
-async function looksLikePdf(f){try{var t=await f.slice(0,1024).text();return t.indexOf('%PDF')>=0}catch(e){return false}}
-function isPasswordError(e){return !!e&&(e.name==='PasswordException'||/password|encrypt/i.test(String(e.message||'')))}
-function parseRanges(text,n){
-  var set={},out=[],t=String(text||'').replace(/\s+/g,'');
-  if(!t)return {error:'Enter page numbers like 1-3,5,8-10.'};
-  var parts=t.split(',');
-  for(var i=0;i<parts.length;i++){
-    var p=parts[i];if(!p)continue;
-    var m=/^(\d+)(?:-(\d*))?$/.exec(p);
-    if(!m)return {error:'"'+p+'" is not a valid page or range. Use a format like 1-3,5,8-10.'};
-    var a=+m[1],b=m[2]===undefined?a:(m[2]===''?n:+m[2]);
-    if(a<1||b<1||a>n||b>n)return {error:'Page numbers must be between 1 and '+n+'.'};
-    if(a>b)return {error:'The range '+a+'-'+b+' is backwards. Write the smaller page first.'};
-    for(var k=a;k<=b;k++){if(!set[k]){set[k]=1;out.push(k)}}
-  }
-  return {pages:out};
-}
-function rangeList(text,n){
-  var t=String(text||'').replace(/\s+/g,''),parts=t.split(','),res=[];
-  if(!t)return {error:'Enter page numbers like 1-3,5,8-10.'};
-  for(var i=0;i<parts.length;i++){
-    if(!parts[i])continue;var r=parseRanges(parts[i],n);if(r.error)return r;res.push(r.pages);
-  }
-  return {groups:res};
-}
-
-var MAX_FILES=50,MAX_BYTES=50*1048576,MAX_TOTAL=400*1048576,MAX_PAGES=500,THUMB_W=150,BASE_W=1200;
-var SIZES={a4:[595.28,841.89],letter:[612,792],legal:[612,1008],a3:[841.89,1190.55],a5:[419.53,595.28]};
-var IMG_TYPES=/^image\/(jpeg|png|webp)$/;
-var S={srcs:{},pages:[],uid:0,pid:0,iid:0,imgs:{},busy:false,hist:[],dragFrom:-1,token:0,total:0,obs:null};
-var E=null;
-var TOOL_COL={text:'#111111',hl:'#ffe600',ul:'#d00000',st:'#d00000',box:'#d00000',draw:'#1d4ed8',img:'#000000',white:'#ffffff',move:'#111111'};
-
-/* ---------- small helpers ---------- */
-function norm(a){return ((Math.round(a/90)*90)%360+360)%360}
-function hexRgb(h){h=String(h||'#000000').replace('#','');if(h.length===3)h=h.split('').map(function(c){return c+c}).join('');var n=parseInt(h,16);if(isNaN(n))n=0;return [(n>>16)&255,(n>>8)&255,n&255]}
-function c2v(r,Cw,Ch,a,b){return r===0?[a,b]:r===90?[Ch-b,a]:r===180?[Cw-a,Ch-b]:[b,Cw-a]}
-function v2c(r,Cw,Ch,u,v){return r===0?[u,v]:r===90?[v,Ch-u]:r===180?[Cw-u,Ch-v]:[Cw-v,u]}
-function clone(o){return JSON.parse(JSON.stringify(o))}
-function pageById(id){for(var i=0;i<S.pages.length;i++)if(S.pages[i].id===id)return S.pages[i];return null}
-function snapshot(){S.hist.push(S.pages.map(function(p){var q=Object.assign({},p);q.edits=clone(p.edits);delete q.thumb;return q}));if(S.hist.length>30)S.hist.shift();refreshUI()}
-function undo(){
-  if(S.busy||!S.hist.length)return;var h=S.hist.pop();
-  S.pages=h.map(function(q){var p=Object.assign({},q);p.thumb=null;p.ver=(p.ver||0)+1;return p});renderGrid();refreshUI();
-}
-function sortedSel(){return S.pages.filter(function(p){return p.sel})}
-function fmtDims(p){return p.w?Math.round(p.w)+' x '+Math.round(p.h)+' pt':''}
-function lock(on){S.busy=on;refreshUI()}
-
-/* ---------- pdf.js documents ---------- */
-function getDoc(src){
-  if(!src.pj)src.pj=getPdfJs().then(function(lib){return lib.getDocument({data:new Uint8Array(src.bytes.slice(0))}).promise});
-  return src.pj;
-}
-function dropSource(id){var s=S.srcs[id];if(!s)return;if(s.pj){s.pj.then(function(d){try{d.destroy()}catch(e){}},function(){})}S.total-=s.bytes.byteLength;delete S.srcs[id]}
-function pruneSources(){var used={};S.pages.forEach(function(p){used[p.src]=1});Object.keys(S.srcs).forEach(function(k){if(!used[k]){var has=false;S.hist.forEach(function(h){h.forEach(function(p){if(String(p.src)===k)has=true})});if(!has)dropSource(k)}})}
-
-/* ---------- adding files ---------- */
-function pageDims(){
-  var key=$('pgSize').value,o=$('pgOrient').value,s=SIZES[key]||SIZES.a4,w=s[0],h=s[1];
-  if(o==='landscape'){var t=w;w=h;h=t}return [w,h];
-}
-async function readImage(f){
-  var bytes=await f.arrayBuffer(),mime=f.type,c=await fileToCanvas(f,2400);
-  if(mime!=='image/jpeg'&&mime!=='image/png'){var b=await toBlob(c,'image/png');if(!b)throw new Error('img');bytes=await b.arrayBuffer();mime='image/png'}
-  return {bytes:bytes,mime:mime,canvas:c,w:c.srcW||c.width,h:c.srcH||c.height};
-}
-async function addFiles(list){
-  if(S.busy)return;setErr('');var problems=[],addedPages=0,addedFiles=0;lock(true);
-  try{
-    for(var i=0;i<list.length;i++){
-      var f=list[i],nm=f.name||'file';
-      if(addedFiles+Object.keys(S.srcs).length>=MAX_FILES*3){problems.push('Too many files.');break}
-      if(!f.size){problems.push(nm+' is empty.');continue}
-      var isPdf=isPdfName(f),isImg=IMG_TYPES.test(f.type);
-      if(!isPdf&&!isImg){problems.push(nm+' is not a PDF, JPG, PNG or WebP file.');continue}
-      if(f.size>MAX_BYTES){problems.push(nm+' is larger than 50 MB.');continue}
-      if(S.total+f.size>MAX_TOTAL){problems.push('The files are too large to edit together. Remove some files first.');break}
-      if(S.pages.length>=MAX_PAGES){problems.push('The page limit of '+MAX_PAGES+' was reached.');break}
-      setStatus('Reading '+nm+' ('+(i+1)+' of '+list.length+')...','busy');await frame();
-      try{
-        if(isPdf){
-          if(!(await looksLikePdf(f))){problems.push(nm+' does not look like a valid PDF.');continue}
-          var bytes=await f.arrayBuffer(),id=++S.uid,src={id:id,name:nm,type:'pdf',bytes:bytes,pj:null};S.srcs[id]=src;S.total+=bytes.byteLength;
-          var doc;try{doc=await getDoc(src)}catch(e){dropSource(id);throw e}
-          var n=doc.numPages;
-          if(S.pages.length+n>MAX_PAGES){dropSource(id);problems.push(nm+' would exceed the limit of '+MAX_PAGES+' pages.');continue}
-          if(!n){dropSource(id);problems.push(nm+' has no pages.');continue}
-          if(!addedPages&&!addedFiles)snapshot();
-          for(var k=0;k<n;k++)S.pages.push({id:++S.pid,kind:'pdf',src:id,idx:k,w:0,h:0,O:0,rot:0,sel:false,edits:[],ver:0});
-          addedPages+=n;addedFiles++;
-        }else{
-          var im=await readImage(f),sid=++S.uid;S.srcs[sid]={id:sid,name:nm,type:'img',bytes:im.bytes,mime:im.mime,canvas:im.canvas,iw:im.w,ih:im.h,pj:null};S.total+=im.bytes.byteLength;
-          if(!addedPages&&!addedFiles)snapshot();
-          S.pages.push(imagePage(sid,im));addedPages++;addedFiles++;
-        }
-      }catch(e){console.warn(e);problems.push(isPasswordError(e)?nm+' is password protected. Unlock it first, then add it again.':nm+' could not be opened. It may be damaged.')}
-    }
-  }catch(e){problems.push('The PDF engine could not be loaded. Check your internet connection and try again.')}
-  finally{setStatus('');lock(false)}
-  if(addedPages){$('upView').hidden=true;$('edView').hidden=false;renderGrid();toast(addedPages+' page'+(addedPages>1?'s':'')+' added')}
-  refreshUI();showProblems(problems);
-}
-function showProblems(p){if(p.length)setErr(p.slice(0,4).join(' ')+(p.length>4?' (and '+(p.length-4)+' more)':''))}
-function imagePage(sid,im){
-  var pd=pageDims(),key=$('pgSize').value,w,h,o=$('pgOrient').value,iw=im.w,ih=im.h;
-  if(key==='fit'){var k=Math.min(1,1200/Math.max(iw,ih))*0.75;w=iw*k;h=ih*k;return {id:++S.pid,kind:'img',src:sid,idx:0,w:w,h:h,O:0,rot:0,sel:false,edits:[],ver:0,box:{x:0,y:0,w:w,h:h}}}
-  w=pd[0];h=pd[1];
-  if(o==='auto'){var s0=SIZES[key]||SIZES.a4;if(iw>ih){w=Math.max(s0[0],s0[1]);h=Math.min(s0[0],s0[1])}else{w=Math.min(s0[0],s0[1]);h=Math.max(s0[0],s0[1])}}
-  var m=Math.min(w,h)*0.05,sc=Math.min((w-2*m)/iw,(h-2*m)/ih),bw=iw*sc,bh=ih*sc;
-  return {id:++S.pid,kind:'img',src:sid,idx:0,w:w,h:h,O:0,rot:0,sel:false,edits:[],ver:0,box:{x:(w-bw)/2,y:(h-bh)/2,w:bw,h:bh}};
-}
-function blankPage(){var d=pageDims(),o=$('pgOrient').value;if(o==='auto')o='portrait';return {id:++S.pid,kind:'blank',src:0,idx:0,w:d[0],h:d[1],O:0,rot:0,sel:false,edits:[],ver:0}}
-
-/* ---------- rendering of pages ---------- */
-function rotCanvas(c,r){
-  if(!r)return c;var o=document.createElement('canvas'),sw=(r===90||r===270);o.width=sw?c.height:c.width;o.height=sw?c.width:c.height;
-  var x=o.getContext('2d');x.translate(o.width/2,o.height/2);x.rotate(r*Math.PI/180);x.drawImage(c,-c.width/2,-c.height/2);return o;
-}
-async function renderBase(p,wpx,withEdits){
-  var out,Cw,Ch;
-  if(p.kind==='pdf'){
-    var doc=await getDoc(S.srcs[p.src]),pg=await doc.getPage(p.idx+1),O=norm(pg.rotate||0),vc=pg.getViewport({scale:1,rotation:O});
-    p.O=O;p.w=vc.width;p.h=vc.height;Cw=vc.width;Ch=vc.height;
-    var R=(O+p.rot)%360,v1=pg.getViewport({scale:1,rotation:R}),sc=wpx/v1.width,vp=pg.getViewport({scale:sc,rotation:R});
-    out=document.createElement('canvas');out.width=Math.max(1,Math.round(vp.width));out.height=Math.max(1,Math.round(vp.height));
-    await pg.render({canvasContext:out.getContext('2d'),viewport:vp,background:'#ffffff'}).promise;
-  }else{
-    Cw=p.w;Ch=p.h;var cw=(p.rot===90||p.rot===270)?Ch:Cw,sc2=wpx/cw,base=document.createElement('canvas');base.width=Math.max(1,Math.round(Cw*sc2));base.height=Math.max(1,Math.round(Ch*sc2));
-    var bx=base.getContext('2d');bx.fillStyle='#ffffff';bx.fillRect(0,0,base.width,base.height);
-    if(p.kind==='img'){var im=S.srcs[p.src].canvas;bx.imageSmoothingQuality='high';bx.drawImage(im,p.box.x*sc2,p.box.y*sc2,p.box.w*sc2,p.box.h*sc2)}
-    out=rotCanvas(base,p.rot);
-  }
-  var res={canvas:out,Cw:Cw,Ch:Ch};
-  if(withEdits&&p.edits.length){var vw=(p.rot===90||p.rot===270)?Ch:Cw;drawEdits(out.getContext('2d'),p.edits,p.rot,Cw,Ch,out.width/vw,-1)}
-  return res;
-}
-
-/* ---------- drawing edits on a canvas (view space) ---------- */
-function textW(ctx,txt,size){ctx.font=size+'px Helvetica, Arial, sans-serif';return ctx.measureText(txt).width}
-function drawEdits(ctx,edits,r,Cw,Ch,sc,sel){
-  edits.forEach(function(e,i){
-    ctx.save();
-    var col=e.c||'#000000';
-    if(e.t==='text'){
-      var v=c2v(r,Cw,Ch,e.x,e.y);ctx.translate(v[0]*sc,v[1]*sc);ctx.rotate(r*Math.PI/180);
-      ctx.font=(e.s*sc)+'px Helvetica, Arial, sans-serif';ctx.fillStyle=col;ctx.textBaseline='alphabetic';ctx.fillText(e.txt,0,e.s*.8*sc);
-    }else if(e.t==='draw'){
-      ctx.strokeStyle=col;ctx.lineWidth=e.wd*sc;ctx.lineCap='round';ctx.lineJoin='round';ctx.beginPath();
-      e.pts.forEach(function(q,j){var v=c2v(r,Cw,Ch,q[0],q[1]);j?ctx.lineTo(v[0]*sc,v[1]*sc):ctx.moveTo(v[0]*sc,v[1]*sc)});
-      if(e.pts.length===1){var v0=c2v(r,Cw,Ch,e.pts[0][0],e.pts[0][1]);ctx.lineTo(v0[0]*sc+.01,v0[1]*sc)}ctx.stroke();
-    }else{
-      var a=c2v(r,Cw,Ch,e.x,e.y),b=c2v(r,Cw,Ch,e.x+e.w,e.y+e.h),x=Math.min(a[0],b[0])*sc,y=Math.min(a[1],b[1])*sc,w=Math.abs(a[0]-b[0])*sc,h=Math.abs(a[1]-b[1])*sc;
-      if(e.t==='hl'){ctx.globalAlpha=.4;ctx.fillStyle=col;ctx.fillRect(x,y,w,h)}
-      else if(e.t==='white'){ctx.fillStyle='#ffffff';ctx.fillRect(x,y,w,h)}
-      else if(e.t==='box'){ctx.strokeStyle=col;ctx.lineWidth=(e.wd||2)*sc;ctx.strokeRect(x,y,w,h)}
-      else if(e.t==='ul'||e.t==='st'){
-        var l1=c2v(r,Cw,Ch,e.x,e.t==='ul'?e.y+e.h:e.y+e.h/2),l2=c2v(r,Cw,Ch,e.x+e.w,e.t==='ul'?e.y+e.h:e.y+e.h/2);
-        ctx.strokeStyle=col;ctx.lineWidth=(e.wd||2)*sc;ctx.beginPath();ctx.moveTo(l1[0]*sc,l1[1]*sc);ctx.lineTo(l2[0]*sc,l2[1]*sc);ctx.stroke();
-      }else if(e.t==='img'){var im=S.imgs[e.img];if(im)ctx.drawImage(im.canvas,x,y,w,h)}
-    }
-    ctx.restore();
-    if(i===sel){
-      var bb=editBox(e,ctx);if(bb){var p1=c2v(r,Cw,Ch,bb[0],bb[1]),p2=c2v(r,Cw,Ch,bb[0]+bb[2],bb[1]+bb[3]);
-        ctx.save();ctx.strokeStyle='#7c3aed';ctx.lineWidth=2;ctx.setLineDash([6,4]);ctx.strokeRect(Math.min(p1[0],p2[0])*sc-3,Math.min(p1[1],p2[1])*sc-3,Math.abs(p1[0]-p2[0])*sc+6,Math.abs(p1[1]-p2[1])*sc+6);ctx.restore()}
-    }
-  });
-}
-function editBox(e,ctx){
-  if(e.t==='text'){var c=ctx||document.createElement('canvas').getContext('2d');return [e.x,e.y,textW(c,e.txt,e.s),e.s*1.25]}
-  if(e.t==='draw'){var xs=e.pts.map(function(q){return q[0]}),ys=e.pts.map(function(q){return q[1]}),x0=Math.min.apply(null,xs),y0=Math.min.apply(null,ys);return [x0,y0,Math.max.apply(null,xs)-x0,Math.max.apply(null,ys)-y0]}
-  return [Math.min(e.x,e.x+e.w),Math.min(e.y,e.y+e.h),Math.abs(e.w),Math.abs(e.h)];
-}
-
-/* ---------- page grid ---------- */
-function refreshUI(){
-  var n=S.pages.length,sel=S.pages.filter(function(p){return p.sel}).length,idle=!S.busy;
-  $('pgInfo').textContent=n+' page'+(n===1?'':'s')+', '+sel+' selected';
-  ['rotSel','delSel','dupSel','dlSel'].forEach(function(i){$(i).disabled=!idle||!sel});
-  ['addBtn','blankBtn','selAll','selNone','revBtn','clearBtn'].forEach(function(i){$(i).disabled=!idle});
-  $('undoBtn').disabled=!idle||!S.hist.length;
-  ['dlBtn','dlZip'].forEach(function(i){$(i).disabled=!idle||!n});
-}
-function mkBtn(txt,label,fn,dis){var b=document.createElement('button');b.type='button';b.textContent=txt;b.setAttribute('aria-label',label);b.disabled=!!dis;b.addEventListener('click',function(e){e.stopPropagation();fn()});return b}
-function renderGrid(){
-  var g=$('grid');g.innerHTML='';if(S.obs){S.obs.disconnect();S.obs=null}
-  S.token++;
-  S.pages.forEach(function(p,i){
-    var c=document.createElement('div');c.className='wtb-pc'+(p.sel?' sel':'');c.draggable=true;c.dataset.id=p.id;
-    var top=document.createElement('label');top.className='wtb-pk';
-    var ck=document.createElement('input');ck.type='checkbox';ck.checked=p.sel;ck.setAttribute('aria-label','Select page '+(i+1));
-    ck.addEventListener('change',function(){p.sel=ck.checked;c.classList.toggle('sel',p.sel);refreshUI()});
-    top.appendChild(ck);var sp=document.createElement('span');sp.textContent='Page '+(i+1);top.appendChild(sp);c.appendChild(top);
-    var th=document.createElement('button');th.type='button';th.className='wtb-th';th.setAttribute('aria-label','Edit page '+(i+1));
-    var cv=document.createElement('canvas');cv.width=100;cv.height=130;th.appendChild(cv);th.addEventListener('click',function(){openEditor(p.id)});c.appendChild(th);
-    if(p.edits.length){var bd=document.createElement('span');bd.className='wtb-bd';bd.textContent=p.edits.length+' edit'+(p.edits.length>1?'s':'');c.appendChild(bd)}
-    var bt=document.createElement('div');bt.className='wtb-pb';
-    bt.appendChild(mkBtn('\u21BB','Rotate page '+(i+1),function(){rotatePages([p])}));
-    bt.appendChild(mkBtn('\u270E','Edit page '+(i+1),function(){openEditor(p.id)}));
-    bt.appendChild(mkBtn('\u29C9','Duplicate page '+(i+1),function(){dupPages([p])}));
-    bt.appendChild(mkBtn('\u25C0','Move page '+(i+1)+' earlier',function(){movePage(i,-1)},i===0));
-    bt.appendChild(mkBtn('\u25B6','Move page '+(i+1)+' later',function(){movePage(i,1)},i===S.pages.length-1));
-    bt.appendChild(mkBtn('\u2715','Delete page '+(i+1),function(){delPages([p])}));
-    c.appendChild(bt);
-    c.addEventListener('dragstart',function(e){S.dragFrom=i;c.classList.add('drag');try{e.dataTransfer.setData('text/plain','page');e.dataTransfer.effectAllowed='move'}catch(x){}});
-    c.addEventListener('dragend',function(){S.dragFrom=-1;c.classList.remove('drag')});
-    c.addEventListener('dragover',function(e){if(S.dragFrom>=0){e.preventDefault();c.classList.add('over')}});
-    c.addEventListener('dragleave',function(){c.classList.remove('over')});
-    c.addEventListener('drop',function(e){if(S.dragFrom>=0){e.preventDefault();e.stopPropagation();c.classList.remove('over');var f=S.dragFrom;S.dragFrom=-1;reorder(f,i)}});
-    g.appendChild(c);
-    p._cv=cv;
-    if(p.thumb&&p.thumbKey===thumbKey(p))paintThumb(p);
-  });
-  var cells=Array.prototype.slice.call(g.children),tk=S.token;
-  var enq=function(cell){var p=pageById(+cell.dataset.id);if(p&&!(p.thumb&&p.thumbKey===thumbKey(p)))thumbQ.push({p:p,tk:tk});runThumbs()};
-  if('IntersectionObserver' in window){S.obs=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){S.obs.unobserve(e.target);enq(e.target)}})},{rootMargin:'300px'});cells.forEach(function(c){S.obs.observe(c)})}
-  else cells.forEach(enq);
-  refreshUI();
-}
-function thumbKey(p){return p.rot+'|'+p.ver+'|'+p.edits.length}
-function paintThumb(p){var c=p._cv;if(!c||!p.thumb)return;c.width=p.thumb.width;c.height=p.thumb.height;c.getContext('2d').drawImage(p.thumb,0,0)}
-var thumbQ=[],thumbRun=false;
-async function runThumbs(){
-  if(thumbRun)return;thumbRun=true;
-  while(thumbQ.length){
-    var t=thumbQ.shift();if(t.tk!==S.token)continue;var p=t.p;
-    try{var r=await renderBase(p,THUMB_W,true);p.thumb=r.canvas;p.thumbKey=thumbKey(p);if(t.tk===S.token)paintThumb(p)}catch(e){console.error(e)}
-  }
-  thumbRun=false;
-}
-
-/* ---------- page operations ---------- */
-function reorder(a,b){if(a===b||a<0||S.busy)return;snapshot();var t=S.pages.splice(a,1)[0];S.pages.splice(b,0,t);renderGrid()}
-function movePage(i,d){var j=i+d;if(j<0||j>=S.pages.length)return;snapshot();var t=S.pages[i];S.pages[i]=S.pages[j];S.pages[j]=t;renderGrid()}
-function rotatePages(list){if(!list.length)return;snapshot();list.forEach(function(p){p.rot=(p.rot+90)%360;p.thumb=null});renderGrid()}
-function delPages(list){
-  if(!list.length)return;if(list.length>=S.pages.length&&!window.confirm('This removes all pages. Continue?'))return;
-  snapshot();var ids={};list.forEach(function(p){ids[p.id]=1});S.pages=S.pages.filter(function(p){return !ids[p.id]});
-  if(!S.pages.length){backToUpload();return}renderGrid();pruneSources();
-}
-function dupPages(list){
-  if(!list.length)return;if(S.pages.length+list.length>MAX_PAGES){setErr('The page limit of '+MAX_PAGES+' was reached.');return}
-  snapshot();var out=[];S.pages.forEach(function(p){out.push(p);if(list.indexOf(p)>=0){var q=Object.assign({},p);q.id=++S.pid;q.sel=false;q.edits=clone(p.edits);q.thumb=null;out.push(q)}});S.pages=out;renderGrid();
-}
-function backToUpload(){
-  S.pages=[];S.hist=[];Object.keys(S.srcs).forEach(dropSource);S.imgs={};S.total=0;$('edView').hidden=true;$('upView').hidden=false;$('grid').innerHTML='';setErr('');setStatus('');refreshUI();
-}
-$('selAll').addEventListener('click',function(){S.pages.forEach(function(p){p.sel=true});renderGrid()});
-$('selNone').addEventListener('click',function(){S.pages.forEach(function(p){p.sel=false});renderGrid()});
-$('rotSel').addEventListener('click',function(){rotatePages(sortedSel())});
-$('delSel').addEventListener('click',function(){delPages(sortedSel())});
-$('dupSel').addEventListener('click',function(){dupPages(sortedSel())});
-$('revBtn').addEventListener('click',function(){snapshot();S.pages.reverse();renderGrid()});
-$('undoBtn').addEventListener('click',undo);
-$('blankBtn').addEventListener('click',function(){
-  if(S.busy)return;if(S.pages.length>=MAX_PAGES){setErr('The page limit of '+MAX_PAGES+' was reached.');return}
-  snapshot();var b=blankPage(),at=-1;S.pages.forEach(function(p,i){if(p.sel)at=i});
-  if(at>=0)S.pages.splice(at+1,0,b);else S.pages.push(b);renderGrid();
-});
-$('clearBtn').addEventListener('click',function(){if(S.busy)return;if(S.pages.length&&!window.confirm('Remove all pages and start over?'))return;backToUpload()});
-var fileIn=$('file');
-wireDrop($('drop'),fileIn,$('pick'),addFiles,function(){return S.busy||(E&&!$('editor').hidden)});
-$('addBtn').addEventListener('click',function(){if(!S.busy)$('fileAdd').click()});
-$('fileAdd').addEventListener('change',function(){var f=Array.prototype.slice.call(this.files||[]);this.value='';if(f.length)addFiles(f)});
-$('edView').addEventListener('dragover',function(e){if(e.dataTransfer&&Array.prototype.indexOf.call(e.dataTransfer.types||[],'Files')>=0)e.preventDefault()});
-$('edView').addEventListener('drop',function(e){if(e.dataTransfer&&e.dataTransfer.files&&e.dataTransfer.files.length&&!S.busy){e.preventDefault();addFiles(Array.prototype.slice.call(e.dataTransfer.files))}});
-
-/* ---------- page editor (modal) ---------- */
-var ov=$('ov'),bs=$('bs'),octx=ov.getContext('2d');
-function curPage(){return E?pageById(E.pid):null}
-async function openEditor(pid){
-  if(S.busy)return;var p=pageById(pid);if(!p)return;
-  if(!E){snapshot();E={tool:'text',sel:-1,stack:[],live:null,drag:null,imgId:0}}
-  E.pid=pid;E.sel=-1;E.stack=[];$('editor').hidden=false;document.body.style.overflow='hidden';setEdTitle();
-  try{
-    var r=await renderBase(p,BASE_W,false);E.Cw=r.Cw;E.Ch=r.Ch;
-    bs.width=r.canvas.width;bs.height=r.canvas.height;bs.getContext('2d').drawImage(r.canvas,0,0);ov.width=bs.width;ov.height=bs.height;
-    E.Vw=(p.rot===90||p.rot===270)?E.Ch:E.Cw;E.sc=bs.width/E.Vw;paintOv();syncTool();$('edDone').focus();
-  }catch(e){console.error(e);closeEditor();setErr('This page could not be opened for editing.')}
-}
-function setEdTitle(){var i=S.pages.findIndex(function(p){return p.id===E.pid});$('edTitle').textContent='Edit page '+(i+1)+' of '+S.pages.length;$('edPrev').disabled=i<=0;$('edNext').disabled=i>=S.pages.length-1}
-function closeEditor(){
-  if(!E)return;var p=curPage();if(p){p.ver++;p.thumb=null}
-  $('editor').hidden=true;document.body.style.overflow='';E=null;renderGrid();
-}
-function paintOv(){
-  var p=curPage();if(!p||!E)return;octx.clearRect(0,0,ov.width,ov.height);
-  drawEdits(octx,p.edits,p.rot,E.Cw,E.Ch,E.sc,E.sel);
-  if(E.live)drawEdits(octx,[E.live],p.rot,E.Cw,E.Ch,E.sc,-1);
-  $('edCount').textContent=p.edits.length+' edit'+(p.edits.length===1?'':'s')+' on this page';
-  $('edUndo').disabled=!E.stack.length;$('edDel').disabled=E.sel<0;$('edClear').disabled=!p.edits.length;
-}
-function pushStack(){var p=curPage();E.stack.push(clone(p.edits));if(E.stack.length>40)E.stack.shift()}
-function toolBtns(){return Array.prototype.slice.call(document.querySelectorAll('.wtb-tl'))}
-function syncTool(){
-  toolBtns().forEach(function(b){b.setAttribute('aria-pressed',b.dataset.tool===E.tool)});
-  var t=E.tool,txt=t==='text',se0=selEdit();
-  $('peTextWrap').hidden=!(txt||(t==='move'&&se0&&se0.t==='text'));$('peImgWrap').hidden=t!=='img';
-  $('peSizeL').textContent=(txt||(t==='move'&&se0&&se0.t==='text'))?'Font size':'Line width';$('peColorWrap').hidden=(t==='white'||t==='img'||t==='move'&&!selEdit());
-  if(t!=='move'&&t!=='img'&&t!=='white'){$('peColor').value=TOOL_COL[t]||'#000000';$('peSize').value=txt?($('peSize').dataset.font||18):($('peSize').dataset.line||3)}
-  var drag=t!=='text'&&t!=='move';ov.style.touchAction=drag?'none':'pan-y pinch-zoom';ov.style.cursor=t==='move'?'default':'crosshair';
-  var se=selEdit();if(t==='move'&&se){$('peColor').value=se.c||'#000000'}
-  $('peSizeWrap').hidden=t==='white'||t==='img'||t==='hl'||(t==='move'&&!(se&&(se.t==='text'||se.wd)));
-  paintOv();
-}
-function selEdit(){var p=curPage();return p&&E&&E.sel>=0?p.edits[E.sel]:null}
-toolBtns().forEach(function(b){b.addEventListener('click',function(){
-  if(!E)return;if(b.dataset.tool==='img'&&!E.imgId){$('peImgIn').click()}
-  E.tool=b.dataset.tool;if(E.tool!=='move')E.sel=-1;syncTool();
-})});
-$('peColor').addEventListener('input',function(){
-  var t=E.tool;if(t!=='move')TOOL_COL[t]=this.value;var se=selEdit();if(se&&se.c!==undefined){pushStack();se.c=this.value;paintOv()}
-});
-$('peSize').addEventListener('input',function(){
-  var v=+this.value||1,se=selEdit();if(E.tool==='text')this.dataset.font=v;else this.dataset.line=v;
-  if(se){if(se.t==='text')se.s=clamp(v,4,300);else if(se.wd)se.wd=clamp(v,1,40);paintOv()}
-});
-$('peText').addEventListener('input',function(){var se=selEdit();if(se&&se.t==='text'){se.txt=this.value||' ';paintOv()}});
-$('peImgBtn').addEventListener('click',function(){$('peImgIn').click()});
-$('peImgIn').addEventListener('change',async function(){
-  var f=this.files&&this.files[0];this.value='';if(!f)return;
-  if(!IMG_TYPES.test(f.type)||f.size>MAX_BYTES){setErr('Please choose a JPG, PNG or WebP image up to 50 MB.');return}
-  try{var im=await readImage(f),id=++S.iid;S.imgs[id]={id:id,canvas:im.canvas,bytes:im.bytes,mime:im.mime,ar:im.w/im.h};E.imgId=id;E.tool='img';$('peImgName').textContent=f.name;syncTool()}
-  catch(e){setErr('That image could not be read.')}
-});
-function ptr(e){
-  var r=ov.getBoundingClientRect(),p=curPage(),px=(e.clientX-r.left)*ov.width/r.width/E.sc,py=(e.clientY-r.top)*ov.height/r.height/E.sc;
-  var c=v2c(p.rot,E.Cw,E.Ch,px,py);return {a:c[0],b:c[1]};
-}
-function hitEdit(a,b){
-  var p=curPage();
-  for(var i=p.edits.length-1;i>=0;i--){var bb=editBox(p.edits[i],octx),pad=6;if(a>=bb[0]-pad&&a<=bb[0]+bb[2]+pad&&b>=bb[1]-pad&&b<=bb[1]+bb[3]+pad)return i}
-  return -1;
-}
-function moveEdit(e,da,db){
-  if(e.t==='draw')e.pts=e.pts.map(function(q){return [q[0]+da,q[1]+db]});else{e.x+=da;e.y+=db}
-}
-ov.addEventListener('pointerdown',function(ev){
-  if(!E)return;var p=curPage(),q=ptr(ev),t=E.tool;
-  if(t==='move'){
-    var i=hitEdit(q.a,q.b);E.sel=i;
-    if(i>=0){ev.preventDefault();pushStack();E.drag={mode:'move',last:q};try{ov.setPointerCapture(ev.pointerId)}catch(x){}var se=p.edits[i];if(se.t==='text')$('peText').value=se.txt;if(se.t==='text')$('peSize').value=se.s;else if(se.wd)$('peSize').value=se.wd}
-    syncTool();return;
-  }
-  if(t==='text'){
-    var txt=$('peText').value;if(!txt.trim()){toast('Type your text in the box first');$('peText').focus();return}
-    pushStack();var s=clamp(+$('peSize').value||18,4,300);p.edits.push({t:'text',x:q.a,y:q.b-s*.5,s:s,c:$('peColor').value,txt:txt});E.sel=p.edits.length-1;E.tool='move';syncTool();return;
-  }
-  ev.preventDefault();try{ov.setPointerCapture(ev.pointerId)}catch(x){}
-  if(t==='draw'){E.drag={mode:'draw',pts:[[q.a,q.b]]};E.live={t:'draw',pts:E.drag.pts,c:$('peColor').value,wd:clamp(+$('peSize').value||3,1,40)}}
-  else{E.drag={mode:'rect',a0:q.a,b0:q.b};E.live={t:t,x:q.a,y:q.b,w:0,h:0,c:t==='white'?'#ffffff':$('peColor').value,wd:clamp(+$('peSize').value||2,1,40),img:E.imgId}}
-  paintOv();
-});
-ov.addEventListener('pointermove',function(ev){
-  if(!E||!E.drag)return;var q=ptr(ev),d=E.drag,p=curPage();
-  if(d.mode==='move'){var se=p.edits[E.sel];if(se){moveEdit(se,q.a-d.last.a,q.b-d.last.b);d.last=q;paintOv()}}
-  else if(d.mode==='draw'){d.pts.push([q.a,q.b]);paintOv()}
-  else if(d.mode==='rect'){
-    var w=q.a-d.a0,h=q.b-d.b0;
-    if(E.tool==='img'&&S.imgs[E.imgId]){h=Math.abs(w)/S.imgs[E.imgId].ar*(h<0?-1:1)}
-    E.live.x=d.a0;E.live.y=d.b0;E.live.w=w;E.live.h=h;paintOv();
-  }
-});
-function endDrag(){
-  if(!E||!E.drag)return;var d=E.drag,p=curPage();E.drag=null;
-  if(d.mode==='draw'&&E.live&&d.pts.length>=1){pushStack();p.edits.push({t:'draw',pts:d.pts,c:E.live.c,wd:E.live.wd});E.sel=-1}
-  else if(d.mode==='rect'&&E.live){
-    var l=E.live,tool=E.tool;
-    if(tool==='img'){
-      var im=S.imgs[E.imgId];
-      if(im){if(Math.abs(l.w)<8){l.w=Math.min(160,E.Cw*.4);l.h=l.w/im.ar}
-        pushStack();p.edits.push({t:'img',img:im.id,x:Math.min(l.x,l.x+l.w),y:Math.min(l.y,l.y+l.h),w:Math.abs(l.w),h:Math.abs(l.h)})}
-    }else if(Math.abs(l.w)>=3&&Math.abs(l.h)>=3){
-      pushStack();var ne={t:l.t,x:Math.min(l.x,l.x+l.w),y:Math.min(l.y,l.y+l.h),w:Math.abs(l.w),h:Math.abs(l.h),c:l.c};if(l.t==='ul'||l.t==='st'||l.t==='box')ne.wd=l.wd;p.edits.push(ne);
-    }
-  }
-  E.live=null;paintOv();
-}
-ov.addEventListener('pointerup',endDrag);ov.addEventListener('pointercancel',endDrag);
-$('edUndo').addEventListener('click',function(){if(!E||!E.stack.length)return;curPage().edits=E.stack.pop();E.sel=-1;syncTool()});
-$('edDel').addEventListener('click',function(){var p=curPage();if(!p||E.sel<0)return;pushStack();p.edits.splice(E.sel,1);E.sel=-1;syncTool()});
-$('edClear').addEventListener('click',function(){var p=curPage();if(!p||!p.edits.length)return;pushStack();p.edits=[];E.sel=-1;syncTool()});
-$('edDone').addEventListener('click',closeEditor);
-function navEd(d){
-  if(!E)return;var i=S.pages.findIndex(function(p){return p.id===E.pid}),n=S.pages[i+d];if(!n)return;
-  var cp=curPage();if(cp){cp.ver++;cp.thumb=null}
-  openEditor(n.id);
-}
-$('edPrev').addEventListener('click',function(){navEd(-1)});$('edNext').addEventListener('click',function(){navEd(1)});
-$('editor').addEventListener('keydown',function(e){
-  if(e.key==='Escape'){e.preventDefault();closeEditor();return}
-  var tag=(e.target&&e.target.tagName)||'';if(tag==='INPUT'||tag==='SELECT')return;
-  if((e.key==='Delete'||e.key==='Backspace')&&E&&E.sel>=0){e.preventDefault();$('edDel').click()}
-  else if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='z'){e.preventDefault();$('edUndo').click()}
-});
-
-/* ---------- export with pdf-lib ---------- */
-async function textImage(txt,size,color){
-  var c=document.createElement('canvas'),x=c.getContext('2d'),k=3;x.font=(size*k)+'px Helvetica, Arial, "Noto Sans", sans-serif';
-  var w=Math.ceil(x.measureText(txt).width)+4*k,h=Math.ceil(size*1.4*k);c.width=w;c.height=h;x=c.getContext('2d');
-  x.font=(size*k)+'px Helvetica, Arial, "Noto Sans", sans-serif';x.fillStyle=color;x.textBaseline='alphabetic';x.fillText(txt,2*k,size*k);
-  var b=await toBlob(c,'image/png');if(!b)throw new Error('text');return {bytes:await b.arrayBuffer(),w:w/k,h:h/k,base:size};
-}
-function canEncode(font,txt){try{font.encodeText(txt);return true}catch(e){return false}}
-async function placeText(L,out,page,font,txt,size,hex,opacity,px,py,ang){
-  var col=hexRgb(hex),rad=ang*Math.PI/180;
-  if(canEncode(font,txt)){
-    page.drawText(txt,{x:px,y:py,size:size,font:font,color:L.rgb(col[0]/255,col[1]/255,col[2]/255),opacity:opacity,rotate:L.degrees(ang)});return;
-  }
-  var ti=await textImage(txt,size,hex),img=await out.embedPng(ti.bytes),down=[Math.sin(rad),-Math.cos(rad)],drop=ti.h-ti.base;
-  page.drawImage(img,{x:px+down[0]*drop,y:py+down[1]*drop,width:ti.w,height:ti.h,rotate:L.degrees(ang),opacity:opacity});
-}
-function textWidth(font,txt,size){
-  if(canEncode(font,txt))return font.widthOfTextAtSize(txt,size);
-  var c=document.createElement('canvas').getContext('2d');c.font=size+'px Helvetica, Arial, sans-serif';return c.measureText(txt).width;
-}
-function numText(fmt,n,total){return fmt==='n'?String(n):fmt==='p'?'Page '+n:fmt==='nn'?n+' / '+total:'Page '+n+' of '+total}
-async function buildPdf(list,numbers,onProg){
-  var L=await getPdfLib(),PD=L.PDFDocument,out=await PD.create(),font=await out.embedFont(L.StandardFonts.Helvetica),cache={},imgCache={};
-  var pnOn=$('pnOn').checked,wmOn=$('wmOn').checked&&$('wmText').value.trim();
-  for(var i=0;i<list.length;i++){
-    var p=list[i],page,O=0,W,H,ox=0,oy=0;
-    if(onProg)onProg(i,list.length);
-    if(p.kind==='pdf'){
-      var sd=cache[p.src];if(!sd)sd=cache[p.src]=await PD.load(S.srcs[p.src].bytes);
-      var cp=(await out.copyPages(sd,[p.idx]))[0];page=out.addPage(cp);O=norm(page.getRotation().angle);
-      var bx=page.getCropBox();W=bx.width;H=bx.height;ox=bx.x;oy=bx.y;
-    }else{
-      W=p.w;H=p.h;page=out.addPage([W,H]);
-      if(p.kind==='img'){
-        var s=S.srcs[p.src],ie=imgCache['s'+p.src];if(!ie)ie=imgCache['s'+p.src]=s.mime==='image/jpeg'?await out.embedJpg(s.bytes):await out.embedPng(s.bytes);
-        page.drawImage(ie,{x:p.box.x,y:H-p.box.y-p.box.h,width:p.box.w,height:p.box.h});
-      }
-    }
-    var Cw=(O===90||O===270)?H:W,Ch=(O===90||O===270)?W:H;
-    var toPage=function(a,b){return O===0?[ox+a,oy+H-b]:O===90?[ox+b,oy+a]:O===180?[ox+W-a,oy+b]:[ox+W-b,oy+H-a]};
-    page.setRotation(L.degrees((O+p.rot)%360));
-    for(var k=0;k<p.edits.length;k++){
-      var e=p.edits[k],col=hexRgb(e.c||'#000000'),rgb=L.rgb(col[0]/255,col[1]/255,col[2]/255);
-      if(e.t==='text'){var bp=toPage(e.x,e.y+e.s*.8);await placeText(L,out,page,font,e.txt,e.s,e.c||'#000000',1,bp[0],bp[1],O)}
-      else if(e.t==='draw'){
-        var pts=e.pts.map(function(q){return toPage(q[0],q[1])});
-        if(pts.length===1)pts.push([pts[0][0]+.01,pts[0][1]]);
-        for(var j=1;j<pts.length;j++)page.drawLine({start:{x:pts[j-1][0],y:pts[j-1][1]},end:{x:pts[j][0],y:pts[j][1]},thickness:e.wd,color:rgb,lineCap:L.LineCapStyle?L.LineCapStyle.Round:undefined});
-      }else{
-        var a=toPage(e.x,e.y),b=toPage(e.x+e.w,e.y+e.h),rx=Math.min(a[0],b[0]),ry=Math.min(a[1],b[1]),rw=Math.abs(a[0]-b[0]),rh=Math.abs(a[1]-b[1]);
-        if(e.t==='hl')page.drawRectangle({x:rx,y:ry,width:rw,height:rh,color:rgb,opacity:.4});
-        else if(e.t==='white')page.drawRectangle({x:rx,y:ry,width:rw,height:rh,color:L.rgb(1,1,1)});
-        else if(e.t==='box')page.drawRectangle({x:rx,y:ry,width:rw,height:rh,borderColor:rgb,borderWidth:e.wd||2,opacity:0,borderOpacity:1});
-        else if(e.t==='ul'||e.t==='st'){var l1=toPage(e.x,e.t==='ul'?e.y+e.h:e.y+e.h/2),l2=toPage(e.x+e.w,e.t==='ul'?e.y+e.h:e.y+e.h/2);page.drawLine({start:{x:l1[0],y:l1[1]},end:{x:l2[0],y:l2[1]},thickness:e.wd||2,color:rgb})}
-        else if(e.t==='img'){
-          var im=S.imgs[e.img];if(!im)continue;var ie2=imgCache['i'+im.id];if(!ie2)ie2=imgCache['i'+im.id]=im.mime==='image/jpeg'?await out.embedJpg(im.bytes):await out.embedPng(im.bytes);
-          var bl=toPage(e.x,e.y+e.h);page.drawImage(ie2,{x:bl[0],y:bl[1],width:e.w,height:e.h,rotate:L.degrees(O)});
-        }
-      }
-    }
-    var r=p.rot,Vw=(r===90||r===270)?Ch:Cw,Vh=(r===90||r===270)?Cw:Ch;
-    var v2p=function(u,v){var c=v2c(r,Cw,Ch,u,v);return toPage(c[0],c[1])};
-    if(pnOn&&numbers){
-      var nt=numText($('pnFmt').value,numbers[i][0],numbers[i][1]),sz=clamp(+$('pnSize').value||11,6,48),w=textWidth(font,nt,sz),pos=$('pnPos').value,mg=24,u,v;
-      u=pos[1]==='c'?(Vw-w)/2:pos[1]==='l'?mg:Vw-mg-w;v=pos[0]==='b'?Vh-mg:mg+sz*.8;
-      var pp=v2p(u,v);await placeText(L,out,page,font,nt,sz,$('pnColor').value,1,pp[0],pp[1],(O+r)%360);
-    }
-    if(wmOn){
-      var wt=$('wmText').value.trim(),ws=clamp(+$('wmSize').value||60,8,200),th=clamp(+$('wmRot').value||0,0,359),ww=textWidth(font,wt,ws),rad=th*Math.PI/180,d=[Math.cos(rad),-Math.sin(rad)],up=[d[1],-d[0]];
-      var cu=Vw/2,cv2=Vh/2,bu=cu-(ww/2)*d[0]-(ws*.3)*up[0],bv=cv2-(ww/2)*d[1]-(ws*.3)*up[1],wp=v2p(bu,bv);
-      await placeText(L,out,page,font,wt,ws,$('wmColor').value,clamp((+$('wmOp').value||25)/100,.05,1),wp[0],wp[1],(O+r+th)%360);
-    }
-  }
-  var t=$('mdTitle').value.trim(),au=$('mdAuthor').value.trim();if(t)out.setTitle(t);if(au)out.setAuthor(au);out.setProducer('Working Tools Box');
-  return out.save();
-}
-function outBase(){var s=S.pages.find(function(p){return p.kind!=='blank'});var src=s&&S.srcs[s.src];return baseName(src?src.name:'document')}
-function allNumbers(list){var total=list.length+(+$('pnStart').value||1)-1,st=(+$('pnStart').value||1);return list.map(function(p,i){return [st+i,total]})}
-async function runExport(list,numbers,name){
-  if(S.busy||!list.length)return;setErr('');lock(true);
-  try{
-    var bytes=await buildPdf(list,numbers,function(i,n){setStatus('Building page '+(i+1)+' of '+n+'...','busy');setBar(i/n*100)});
-    saveBlob(new Blob([bytes],{type:'application/pdf'}),name);setStatus('Downloaded '+name+' ('+fmtSize(bytes.length)+').','ok');
-  }catch(e){console.error(e);setStatus('');setErr('The PDF could not be saved. A page may be damaged or too large. Try removing the last change.')}
-  finally{setBar(null);lock(false)}
-}
-$('dlBtn').addEventListener('click',function(){runExport(S.pages.slice(),allNumbers(S.pages),outBase()+'-edited.pdf')});
-$('dlSel').addEventListener('click',function(){var l=sortedSel();if(!l.length){toast('Select pages first');return}runExport(l,allNumbers(l),outBase()+'-selected-pages.pdf')});
-$('dlZip').addEventListener('click',async function(){
-  if(S.busy||!S.pages.length||!needZip())return;setErr('');lock(true);
-  try{
-    var zip=new window.JSZip(),used={},nums=allNumbers(S.pages),w=String(S.pages.length).length;
-    for(var i=0;i<S.pages.length;i++){
-      setStatus('Creating page '+(i+1)+' of '+S.pages.length+'...','busy');setBar(i/S.pages.length*100);await frame();
-      var b=await buildPdf([S.pages[i]],[nums[i]]);zip.file(uniqueName(outBase()+'-page-'+String(i+1).padStart(w,'0')+'.pdf',used),b);
-    }
-    setStatus('Creating the ZIP file...','busy');
-    var z=await zip.generateAsync({type:'blob'},function(m){setBar(m.percent)});saveBlob(z,outBase()+'-pages.zip');setStatus('ZIP downloaded ('+fmtSize(z.size)+').','ok');
-  }catch(e){console.error(e);setStatus('');setErr('The ZIP file could not be created. Try fewer pages.')}
-  finally{setBar(null);lock(false)}
-});
-$('pgSize').addEventListener('change',function(){});
-refreshUI();
-
+(()=>{
+const $=(i)=>document.getElementById(i);let pdf=null,file=null,busy=false,lib=null;
+const say=(t)=>$("msg").textContent=t;
+async function open(){try{if(!lib){lib=await import("https://cdn.jsdelivr.net/npm/pdfjs-dist@6.2.108/legacy/build/pdf.min.mjs");const w=await (await fetch("https://cdn.jsdelivr.net/npm/pdfjs-dist@6.2.108/legacy/build/pdf.worker.min.mjs")).blob();lib.GlobalWorkerOptions.workerSrc=URL.createObjectURL(new Blob([w],{type:"text/javascript"}));}
+pdf=await lib.getDocument({data:new Uint8Array(await file.arrayBuffer()),password:$("pw").value}).promise;$("pwbox").hidden=true;$("ed").hidden=false;say(pdf.numPages+" page(s), "+size(file.size));ready();}
+catch(e){$("ed").hidden=true;if(e&&e.name==="PasswordException"){$("pwbox").hidden=false;say("Enter the password and press Open.");}else say("Could not open this PDF. Check your internet and the file.");}}
+const size=(n)=>n<1048576?Math.round(n/1024)+" KB":(n/1048576).toFixed(2)+" MB";
+$("file").addEventListener("change",(e)=>{const f=e.target.files[0];e.target.value="";if(!f||busy)return;file=f;pdf=null;$("pw").value="";$("result").textContent="";say("Opening...");open();});
+$("pwgo").addEventListener("click",open);
+async function render(n,scale,gray){const p=await pdf.getPage(n),base=p.getViewport({scale:1}),k=Math.min(scale,4000/Math.max(base.width,base.height)),vp=p.getViewport({scale:k}),cv=document.createElement("canvas");cv.width=Math.ceil(vp.width);cv.height=Math.ceil(vp.height);const c=cv.getContext("2d");c.fillStyle="#fff";c.fillRect(0,0,cv.width,cv.height);await p.render({canvas:cv,canvasContext:c,viewport:vp}).promise;
+if(gray){const d=c.getImageData(0,0,cv.width,cv.height),a=d.data;for(let i=0;i<a.length;i+=4)a[i]=a[i+1]=a[i+2]=a[i]*.3+a[i+1]*.59+a[i+2]*.11;c.putImageData(d,0,0);}return{cv,w:base.width,h:base.height};}
+const blobOf=(cv,type,q)=>new Promise((r)=>cv.toBlob(r,type,q));
+function link(blob,name,label,cls){const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;a.className="button "+(cls||"primary");a.textContent=label;a.style.margin="4px";return a;}
+const base=()=>file.name.replace(/\.pdf$/i,"");
+let pageNo=1,view=null,bg=null,items=[],sel=null,drag=null,rots={},gone=new Set(),vp=null;
+const cv=$("cv"),c=cv.getContext("2d"),live=()=>[...Array(pdf.numPages)].map((_,i)=>i+1).filter((n)=>!gone.has(n));
+async function ready(){pageNo=1;items=[];sel=null;rots={};gone=new Set();await show();}
+let token=0;
+async function show(){const t=++token,p=await pdf.getPage(pageNo),rot=(p.rotate+(rots[pageNo]||0))%360,base=p.getViewport({scale:1,rotation:rot}),k=Math.min(2,1100/base.width),v=p.getViewport({scale:k,rotation:rot}),off=document.createElement("canvas");off.width=Math.ceil(v.width);off.height=Math.ceil(v.height);const o=off.getContext("2d");o.fillStyle="#fff";o.fillRect(0,0,off.width,off.height);await p.render({canvas:off,canvasContext:o,viewport:v}).promise;if(t!==token)return;vp=v;bg=off;cv.width=off.width;cv.height=off.height;const l=live();$("pno").textContent="Page "+(l.indexOf(pageNo)+1)+" of "+l.length;draw();}
+const box=(i)=>{const[x,y]=vp.convertToViewportPoint(i.x,i.y);return{x,y,w:i.w*vp.scale,h:i.h*vp.scale,a:(vp.rotation-i.r)*Math.PI/180};};
+function draw(){if(!bg)return;c.drawImage(bg,0,0);for(const i of items){if(i.p!==pageNo)continue;const b=box(i);c.save();c.translate(b.x,b.y);c.rotate(b.a);c.drawImage(i.img,-b.w/2,-b.h/2,b.w,b.h);if(i===sel){c.setLineDash([7,5]);c.lineWidth=2;c.strokeStyle="#2563eb";c.strokeRect(-b.w/2-4,-b.h/2-4,b.w+8,b.h+8);}c.restore();}}
+function textImg(t,col){const k=document.createElement("canvas"),x=k.getContext("2d"),f="48px Arial,sans-serif";x.font=f;k.width=Math.ceil(x.measureText(t||" ").width)+8;k.height=62;x.font=f;x.fillStyle=col;x.textBaseline="middle";x.fillText(t,4,32);return k;}
+function add(img,w,extra){if(!vp||busy)return;const[x,y]=vp.convertToPdfPoint(cv.width/2,cv.height*.4),it={p:pageNo,x,y,r:vp.rotation,img,w,h:w*img.height/img.width,base:w,...extra};items.push(it);pick(it);}
+function pick(i){sel=i;if(i){$("size").value=Math.round(i.w/i.base*100);if(i.t!==undefined){$("text").value=i.t;$("color").value=i.col;}else $("text").value="";}draw();}
+const solid=(col,a)=>{const k=document.createElement("canvas");k.width=400;k.height=50;const x=k.getContext("2d");x.globalAlpha=a;x.fillStyle=col;x.fillRect(0,0,400,50);return k;};
+$("addt").addEventListener("click",()=>{const img=textImg("Type here",$("color").value);add(img,img.width*.28,{t:"Type here",col:$("color").value});$("text").select();});
+$("hl").addEventListener("click",()=>add(solid("#ffe600",.4),180));$("white").addEventListener("click",()=>add(solid("#ffffff",1),150));
+$("img").addEventListener("change",(e)=>{const f=e.target.files[0];e.target.value="";if(!f)return;const m=new Image(),u=URL.createObjectURL(f);m.onload=()=>{const k=document.createElement("canvas"),s=Math.min(1,1200/Math.max(m.width,m.height));k.width=m.width*s;k.height=m.height*s;k.getContext("2d").drawImage(m,0,0,k.width,k.height);URL.revokeObjectURL(u);add(k,150);};m.src=u;});
+function redo(){if(!sel||sel.t===undefined)return;const s=sel.w/sel.img.width;sel.t=$("text").value;sel.col=$("color").value;sel.img=textImg(sel.t,sel.col);const nw=sel.img.width*s;sel.base*=nw/sel.w;sel.w=nw;sel.h=sel.img.height*s;draw();}
+$("text").addEventListener("input",redo);$("color").addEventListener("input",redo);
+$("size").addEventListener("input",()=>{if(!sel)return;const k=sel.base*$("size").value/100/sel.w;sel.w*=k;sel.h*=k;draw();});
+$("del").addEventListener("click",()=>{items=items.filter((i)=>i!==sel);pick(null);});
+const at=(e)=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left)*cv.width/r.width,(e.clientY-r.top)*cv.height/r.height];};
+const hit=([x,y])=>[...items].reverse().find((i)=>{if(i.p!==pageNo)return false;const b=box(i),dx=x-b.x,dy=y-b.y;return Math.abs(dx*Math.cos(b.a)+dy*Math.sin(b.a))<=b.w/2+12&&Math.abs(-dx*Math.sin(b.a)+dy*Math.cos(b.a))<=b.h/2+12;});
+cv.addEventListener("touchstart",(e)=>{if(hit(at(e.touches[0])))e.preventDefault();},{passive:false});
+cv.addEventListener("pointerdown",(e)=>{const p=at(e),i=hit(p)||null;pick(i);if(i){const b=box(i);drag=[p[0]-b.x,p[1]-b.y];cv.setPointerCapture(e.pointerId);}});
+cv.addEventListener("pointermove",(e)=>{if(!drag||!sel)return;const p=at(e);[sel.x,sel.y]=vp.convertToPdfPoint(Math.max(0,Math.min(cv.width,p[0]-drag[0])),Math.max(0,Math.min(cv.height,p[1]-drag[1])));draw();});
+["pointerup","pointercancel"].forEach((n)=>cv.addEventListener(n,()=>drag=null));
+const step=(d)=>{const l=live(),n=l[l.indexOf(pageNo)+d];if(n){pageNo=n;sel=null;show();}};
+$("prev").addEventListener("click",()=>step(-1));$("next").addEventListener("click",()=>step(1));
+$("rot").addEventListener("click",()=>{rots[pageNo]=((rots[pageNo]||0)+90)%360;show();});
+$("delpage").addEventListener("click",()=>{const l=live();if(l.length<2){say("The last page cannot be deleted.");return;}const i=l.indexOf(pageNo);gone.add(pageNo);items=items.filter((x)=>x.p!==pageNo);sel=null;pageNo=l[i+1]||l[i-1];say("Page deleted. Select the PDF again to undo.");show();});
+const sg=$("sg"),s=sg.getContext("2d");let pen=false,inked=false;const sp=(e)=>{const r=sg.getBoundingClientRect();return[(e.clientX-r.left)*600/r.width,(e.clientY-r.top)*220/r.height];};
+sg.addEventListener("pointerdown",(e)=>{pen=inked=true;sg.setPointerCapture(e.pointerId);s.lineWidth=5;s.lineCap=s.lineJoin="round";s.strokeStyle="#0b2a6f";s.beginPath();s.moveTo(...sp(e));});sg.addEventListener("pointermove",(e)=>{if(pen){s.lineTo(...sp(e));s.stroke();}});["pointerup","pointercancel"].forEach((n)=>sg.addEventListener(n,()=>pen=false));
+$("sign").addEventListener("click",()=>$("pad").hidden=!$("pad").hidden);const clr=()=>{s.clearRect(0,0,600,220);inked=false;};$("sgclr").addEventListener("click",clr);
+$("sgok").addEventListener("click",()=>{if(!inked)return;const k=document.createElement("canvas");k.width=600;k.height=220;k.getContext("2d").drawImage(sg,0,0);add(k,160);clr();$("pad").hidden=true;});
+$("save").addEventListener("click",async()=>{if(busy||!pdf)return;if(!window.PDFLib){say("Could not load the PDF engine. Reload the page.");return;}busy=true;say("Saving...");$("result").textContent="";
+try{const{PDFDocument,degrees}=PDFLib,doc=await PDFDocument.load(await file.arrayBuffer()),pages=doc.getPages();
+for(const i of items){const blob=await blobOf(i.img,"image/png"),m=await doc.embedPng(await blob.arrayBuffer()),a=i.r*Math.PI/180;pages[i.p-1].drawImage(m,{x:i.x-(Math.cos(a)*i.w/2-Math.sin(a)*i.h/2),y:i.y-(Math.sin(a)*i.w/2+Math.cos(a)*i.h/2),width:i.w,height:i.h,rotate:degrees(i.r)});}
+for(const[n,d]of Object.entries(rots)){const p=pages[n-1];p.setRotation(degrees((p.getRotation().angle+d)%360));}
+[...gone].sort((a,b)=>b-a).forEach((n)=>doc.removePage(n-1));
+$("result").append(link(new Blob([await doc.save()],{type:"application/pdf"}),base()+"-edited.pdf","Download edited PDF"));say("Your PDF is ready. Tap Download.");}
+catch(e){say("Could not save. Password protected files may not be supported.");}busy=false;});
 })();
 </script>
 <script src="/shared/shared.js" defer></script>
