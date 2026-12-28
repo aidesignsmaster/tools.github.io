@@ -2,747 +2,87 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PDF to Image Converter | Working Tools Box</title>
-<meta name="description" content="Convert PDF pages to JPG, PNG, WebP or BMP images in your browser. Pick pages, set size and quality, and download each image or all of them as a ZIP.">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#7c3aed">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDF to JPG Converter: Free PDF to Image, No Upload</title>
+<meta name="description" content="Free PDF to JPG and PNG converter: turn PDF pages into clear images, choose quality and pages, download one or ZIP. Your file is not uploaded.">
 <link rel="canonical" href="https://wtoolsbox.com/tools/pdf-to-image/">
-
+<meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Working Tools Box">
-<meta property="og:title" content="PDF to Image Converter | Working Tools Box">
-<meta property="og:description" content="Convert PDF pages to JPG, PNG, WebP or BMP images in your browser. Pick pages, set size and quality, and download each image or all of them as a ZIP.">
+<meta property="og:title" content="PDF to JPG Converter: Free PDF to Image, No Upload">
+<meta property="og:description" content="Free PDF to JPG and PNG converter: turn PDF pages into clear images, choose quality and pages, download one or ZIP. Your file is not uploaded.">
 <meta property="og:url" content="https://wtoolsbox.com/tools/pdf-to-image/">
-<meta property="og:image" content="https://wtoolsbox.com/images/tools/pdf-to-image-og.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="800">
-<meta property="og:image:alt" content="PDF to Image banner showing a PDF page converted into an image">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="PDF to Image Converter | Working Tools Box">
-<meta name="twitter:description" content="Convert PDF pages to JPG, PNG, WebP or BMP images in your browser. Pick pages, set size and quality, and download each image or all of them as a ZIP.">
-<meta name="twitter:image" content="https://wtoolsbox.com/images/tools/pdf-to-image-og.jpg">
-
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "WebApplication",
- "name": "PDF to Image",
- "url": "https://wtoolsbox.com/tools/pdf-to-image/",
- "description": "Converts PDF pages to JPG, PNG, WebP or BMP images in the browser, with page selection, scale and width options, batch files and a ZIP download.",
- "applicationCategory": "MultimediaApplication",
- "operatingSystem": "Any",
- "offers": {
-  "@type": "Offer",
-  "price": "0",
-  "priceCurrency": "USD"
- },
- "image": "https://wtoolsbox.com/images/tools/pdf-to-image-og.jpg",
- "isAccessibleForFree": true,
- "inLanguage": "en",
- "featureList": [
-  "JPG, PNG, WebP and BMP output",
-  "Select pages by thumbnail or range",
-  "Scale and output width options",
-  "Rotate and grayscale options",
-  "Combine pages into one long image",
-  "Up to 50 PDFs at once",
-  "Download all images as ZIP"
- ],
- "publisher": {
-  "@type": "Organization",
-  "name": "Working Tools Box",
-  "url": "https://wtoolsbox.com/"
- }
-}
-</script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "FAQPage",
- "mainEntity": [
-  {
-   "@type": "Question",
-   "name": "Are my PDF files uploaded to a server?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "No. The pages are drawn and saved as images inside your browser, so your PDF never leaves your device. The PDF engine itself is loaded from a public script host the first time you add a file."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Which formats, sizes and limits apply?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "You can save pages as JPG, PNG, WebP or BMP. Each PDF can be up to 50 MB, you can add up to 50 PDFs at once, and one conversion run handles up to 300 pages."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Which image format should I choose?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Pick JPG for photos and small files, PNG for sharp text, diagrams and transparency, and WebP for small files with good detail. BMP is uncompressed, so the files are large, but some older programs need it."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "How do I convert only some pages?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Click page thumbnails to select them, use Select All, Odd or Even, or type a range such as 1-3, 5, 8-10 and press Apply Range. Only the selected pages are converted."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "How do I get sharper or larger images?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Raise the scale to 3x or 4x, or set an output width such as 2560 px. Very large pages are limited to about 36 megapixels so your browser does not run out of memory."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Can I convert a password-protected PDF?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "No. Protected files cannot be opened here, and the tool tells you when it meets one. Remove the password in the program that created the PDF, then add the file again."
-   }
-  }
- ]
-}
-</script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "BreadcrumbList",
- "itemListElement": [
-  {
-   "@type": "ListItem",
-   "position": 1,
-   "name": "Working Tools Box",
-   "item": "https://wtoolsbox.com/"
-  },
-  {
-   "@type": "ListItem",
-   "position": 2,
-   "name": "PDF to Image",
-   "item": "https://wtoolsbox.com/tools/pdf-to-image/"
-  }
- ]
-}
-</script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js" defer></script>
-<style>
-*,*::before,*::after{box-sizing:border-box}
-:root{--ink:#1c1b26;--muted:#625f72;--line:#e6e4ee;--bg:#fbfbfd;--card:#fff;--soft:#f8f6ff;
---purple:#7c3aed;--pink:#ec4899;--blue:#2563eb;--ok:#15803d;--err:#b3261e;--focus:#4338ca;
---radius:16px;--shadow:0 4px 24px rgba(40,20,80,.07)}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
-.wtb-page{max-width:1100px;margin:0 auto;padding:34px 18px 60px}
-.wtb-grad{background:linear-gradient(90deg,var(--purple),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
-.wtb-hero{text-align:center;margin-bottom:22px}
-.wtb-hero h1{font-size:clamp(28px,5vw,42px);line-height:1.15;margin:0 0 12px;font-weight:800;letter-spacing:-.02em;display:inline-block}
-.wtb-hero p{color:var(--muted);max-width:680px;margin:0 auto;font-size:17px}
-.wtb-notice{background:#f0fdf4;border:1px solid #bbf7d0;color:#166534;border-radius:12px;padding:11px 16px;font-size:14px;margin:0 auto 18px;max-width:820px;text-align:center}
-.wtb-card{background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:24px}
-.wtb-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-[hidden]{display:none!important}
-.wtb-page input[type=file]{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
-
-.wtb-drop{border:2px dashed #d0c8f5;border-radius:var(--radius);padding:34px 18px;text-align:center;background:var(--soft);cursor:pointer;transition:border-color .15s,background .15s}
-.wtb-drop:hover,.wtb-drop.is-over{border-color:var(--purple);background:#f3eeff}
-.wtb-drop svg{width:44px;height:44px;color:var(--purple);margin:0 auto 8px;display:block}
-.wtb-drop p{margin:6px 0}
-.wtb-drop .wtb-drop-title{font-weight:700;font-size:17px}
-.wtb-hint{font-size:13px;color:var(--muted);margin:8px 0 0}
-
-.wtb-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:2px solid transparent;border-radius:12px;padding:11px 20px;font:inherit;font-size:15px;font-weight:700;cursor:pointer;line-height:1.2;transition:opacity .15s,transform .1s,background .15s}
-.wtb-btn:disabled{opacity:.5;cursor:not-allowed}
-.wtb-btn-primary{background:linear-gradient(90deg,var(--blue),var(--purple));color:#fff}
-.wtb-btn-primary:not(:disabled):hover{opacity:.92}
-.wtb-btn-ghost{background:#fff;color:#4c1d95;border-color:#cabdf7}
-.wtb-btn-ghost:not(:disabled):hover{background:#f8f6ff}
-.wtb-btn-sm{padding:7px 12px;font-size:13px;border-radius:9px}
-.wtb-page button:focus-visible,.wtb-page select:focus-visible,.wtb-page input:focus-visible,.wtb-page [tabindex]:focus-visible,.wtb-page summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
-.wtb-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}
-
-.wtb-field{margin:14px 0 0}
-.wtb-field:first-child{margin-top:0}
-.wtb-page label,.wtb-lbl{display:block;font-size:13px;font-weight:700;margin:0 0 6px}
-.wtb-page select,.wtb-page input[type=text],.wtb-page input[type=number]{width:100%;padding:9px 10px;border:1px solid #cfd2dc;border-radius:8px;font:inherit;font-size:14px;background:#fff;color:var(--ink)}
-.wtb-page input[type=range]{width:100%;accent-color:var(--purple)}
-.wtb-page input[type=color]{width:100%;height:38px;border:1px solid #cfd2dc;border-radius:8px;padding:2px;background:#fff;cursor:pointer}
-.wtb-check{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;margin:14px 0 0;cursor:pointer}
-.wtb-check input{width:18px;height:18px;accent-color:var(--purple)}
-.wtb-page .wtb-check{margin-bottom:0}
-.wtb-row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-
-.wtb-status{margin-top:14px;text-align:center;font-size:14px;font-weight:600;color:var(--muted);min-height:22px}
-.wtb-status.is-busy{color:var(--blue)}
-.wtb-status.is-ok{color:var(--ok)}
-.wtb-status.is-err{color:var(--err)}
-.wtb-error{margin-top:14px;background:#fff2f2;border:1px solid #ffd4d4;color:var(--err);border-radius:10px;padding:11px 14px;font-size:14px}
-.wtb-error:empty{display:none}
-.wtb-bar{height:8px;background:#ece9f7;border-radius:99px;overflow:hidden;margin:10px auto 0;max-width:420px}
-.wtb-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--purple));transition:width .15s}
-
-.wtb-checker{background-color:#fafafe;background-image:linear-gradient(45deg,#e3e4ec 25%,transparent 25%),linear-gradient(-45deg,#e3e4ec 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#e3e4ec 75%),linear-gradient(-45deg,transparent 75%,#e3e4ec 75%);background-size:20px 20px;background-position:0 0,0 10px,10px -10px,-10px 0}
-
-.wtb-toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,12px);background:#111827;color:#fff;padding:10px 16px;border-radius:10px;font-size:14px;opacity:0;pointer-events:none;transition:.2s;z-index:9999;max-width:90vw}
-.wtb-toast.show{opacity:1;transform:translate(-50%,0)}
-
-.wtb-content{margin-top:44px;max-width:860px;margin-left:auto;margin-right:auto}
-.wtb-content h2{font-size:clamp(21px,3vw,27px);margin:36px 0 12px;font-weight:800;letter-spacing:-.01em;line-height:1.25;display:inline-block}
-.wtb-content h3{font-size:17px;margin:0 0 6px;line-height:1.35}
-.wtb-content p,.wtb-content li{color:#3c3a46}
-.wtb-content ol,.wtb-content ul{padding-left:22px}
-.wtb-content li{margin-bottom:6px}
-.wtb-steps{list-style:none;counter-reset:s;padding:0!important;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
-.wtb-steps li{counter-increment:s;background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin:0}
-.wtb-steps li::before{content:counter(s);display:inline-flex;width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--purple));color:#fff;font-weight:700;font-size:14px;align-items:center;justify-content:center;margin-bottom:8px}
-.wtb-faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:12px}
-.wtb-faq-item p{margin:0}
-.wtb-related{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:6px}
-.wtb-related a{display:block;border:1px solid var(--line);border-radius:12px;padding:14px 16px;text-decoration:none;background:#fff;color:var(--muted);font-size:14px}
-.wtb-related a:hover{border-color:var(--purple)}
-.wtb-related b{display:block;color:var(--purple);font-size:15px;margin-bottom:2px}
-
-@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-@media (max-width:640px){.wtb-card{padding:16px;border-radius:16px}.wtb-drop{padding:26px 12px}}
-
-.wtb-btn{min-height:44px}
-.wtb-btn-sm{min-height:40px;padding:8px 14px}
-.wtb-page select,.wtb-page input[type=text],.wtb-page input[type=number]{min-height:42px}
-.wtb-page input[type=range]{min-height:32px}
-.tool-figure{margin:22px 0}
-.tool-figure img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}
-.tool-figure figcaption{font-size:13px;color:var(--muted);margin-top:8px;text-align:center}
-.wtb-related strong{display:block;color:var(--purple);font-size:15px;margin-bottom:2px}
-.wtb-related span{display:block}
-.wtb-tray{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:16px}
-.wtb-ti{border:2px solid var(--line);border-radius:12px;background:#fff;overflow:hidden;display:flex;flex-direction:column}
-.wtb-ti.active{border-color:var(--purple);box-shadow:0 0 0 3px #ede9fe}
-.wtb-ti-main{border:0;background:none;padding:0;cursor:pointer;position:relative;display:block;width:100%;text-align:left;font:inherit}
-.wtb-ti-main img{display:block;width:100%;height:96px;object-fit:cover}
-.wtb-ti-badge{position:absolute;left:6px;top:6px;background:rgba(17,24,39,.8);color:#fff;font-size:11px;font-weight:700;padding:2px 8px;border-radius:99px}
-.wtb-ti-badge.ok{background:#15803d}.wtb-ti-badge.err{background:#b3261e}.wtb-ti-badge.busy{background:#2563eb}
-.wtb-ti-name{font-size:12px;padding:6px 8px 2px;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.wtb-ti-sub{font-size:11px;padding:0 8px 6px;color:var(--muted)}
-.wtb-ti-btns{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
-.wtb-ti-btns button{min-height:40px;border:0;background:#fff;font:inherit;font-size:12px;font-weight:700;color:var(--muted);cursor:pointer}
-.wtb-ti-btns button+button{border-left:1px solid var(--line)}
-.wtb-ti-btns button:hover:not(:disabled){background:#f8f6ff;color:var(--purple)}
-.wtb-ti-btns button:disabled{opacity:.4;cursor:not-allowed}
-
-.wtb-box{border:1px solid var(--line);border-radius:14px;background:#fff;padding:14px;margin-top:16px}
-.wtb-box h3{margin:0 0 4px;font-size:17px}
-.wtb-toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
-.wtb-toolbar .wtb-rng{display:flex;gap:8px;flex:1 1 240px;min-width:0}
-.wtb-toolbar .wtb-rng input{flex:1;min-width:0}
-.wtb-pg{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:10px;max-height:480px;overflow:auto;padding:4px}
-.wtb-pc{position:relative;border:2px solid var(--line);border-radius:10px;background:#f8fafc;padding:6px;cursor:pointer;font:inherit;display:flex;flex-direction:column;align-items:center;gap:4px;min-height:120px}
-.wtb-pc canvas{max-width:100%;height:auto;background:#fff;border-radius:4px;box-shadow:0 1px 4px rgba(0,0,0,.15)}
-.wtb-pc span{font-size:12px;font-weight:700;color:var(--muted)}
-.wtb-pc[aria-pressed=true]{border-color:var(--purple);background:#f3eeff}
-.wtb-pc[aria-pressed=true]::after{content:"\2713";position:absolute;top:6px;right:6px;width:22px;height:22px;border-radius:50%;background:var(--purple);color:#fff;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center}
-.wtb-ctrl{border:1px solid var(--line);border-radius:14px;padding:16px;background:#fff;display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px 22px;margin-top:16px}
-.wtb-res{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;margin-top:12px}
-.wtb-rc{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
-.wtb-rc .wtb-th{background:#f1f5f9;display:flex;align-items:center;justify-content:center;height:170px;padding:6px}
-.wtb-rc img{max-width:100%;max-height:100%;display:block;box-shadow:0 1px 4px rgba(0,0,0,.2)}
-.wtb-rc .wtb-ri{padding:8px 10px;font-size:12px;color:var(--muted);word-break:break-word}
-.wtb-rc .wtb-ri b{display:block;color:var(--ink);font-size:13px}
-@media (max-width:860px){.wtb-ctrl{grid-template-columns:1fr 1fr}}
-@media (max-width:560px){.wtb-ctrl{grid-template-columns:1fr}.wtb-pg{grid-template-columns:repeat(auto-fill,minmax(96px,1fr))}}
-</style>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="stylesheet" href="/assets/css/style.css">
+<style>.tool textarea{width:100%;box-sizing:border-box}.d{font-family:monospace;white-space:pre-wrap;word-break:break-word;padding:2px 8px}.d.add{background:rgba(34,197,94,.22)}.d.del{background:rgba(239,68,68,.22)}#canvas{max-width:100%;height:auto;cursor:crosshair}#swatch{height:56px;border-radius:8px;margin:12px 0}.sw{width:40px;height:40px;border:1px solid #888;border-radius:6px;margin:4px;cursor:pointer}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Turn PDF Pages into Sharp JPG or PNG Images in Seconds", "url": "https://wtoolsbox.com/tools/pdf-to-image/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this PDF to JPG converter free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with no watermark."}}, {"@type": "Question", "name": "Is my PDF uploaded?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is processed in your browser."}}, {"@type": "Question", "name": "Can I convert only one page?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Type its number."}}, {"@type": "Question", "name": "Can I get PNG?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, choose PNG as the format."}}, {"@type": "Question", "name": "Does it open protected PDFs?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if you know the password."}}, {"@type": "Question", "name": "Why is the image blurry?", "acceptedAnswer": {"@type": "Answer", "text": "Choose Very high, or check the quality of the original scan."}}, {"@type": "Question", "name": "How do I save all pages?", "acceptedAnswer": {"@type": "Answer", "text": "Use the Download ZIP button."}}]}</script>
+<style id="pro">.hero h1{font-size:clamp(1.6rem,6vw,2.6rem);line-height:1.2}.hero h1 span{background:linear-gradient(90deg,#1d4ed8,#7c3aed,#db2777);-webkit-background-clip:text;background-clip:text;color:transparent}#tool{border:2px solid transparent;background:linear-gradient(#f8fbff,#fff) padding-box,linear-gradient(120deg,#2563eb,#7c3aed,#db2777) border-box;color:#0f172a}.fq{margin:12px 0;padding:14px 16px;border-radius:14px;border:1px solid #c7d2fe;background:#eef2ff;color:#0f172a}.fq h3{margin:0 0 8px;font-size:1rem;color:#1e1b4b}.fq p{margin:0}
+</style><script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
 </head>
-
 <body>
+<a class="skip-link" href="#tool">Skip to the tool</a>
 <div id="site-header"></div>
-
-<main class="wtb-page">
-  <header class="wtb-hero">
-    <h1 class="wtb-grad">PDF to Image</h1>
-    <p>Turn PDF pages into JPG, PNG, WebP or BMP images. Choose the pages and size, convert up to 50 PDFs, and download everything as a ZIP.</p>
-  </header>
-  <div class="wtb-notice"><b>Free and private:</b> your PDF is converted on your device and never uploaded.</div>
-
-  <section class="wtb-card" aria-labelledby="tool-h">
-    <h2 class="wtb-sr" id="tool-h">PDF to image converter</h2>
-
-    <div class="wtb-drop" id="drop" role="button" tabindex="0" aria-label="Choose PDF files: click, drag files here, or press Enter">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 3h7l5 5v13H7z M14 3v5h5 M10 14h6 M10 17h6"/></svg>
-      <p class="wtb-drop-title">Drag and drop PDF files here</p>
-      <p><button type="button" class="wtb-btn wtb-btn-primary" id="pick">Select PDF</button></p>
-      <p class="wtb-hint">PDF files up to 50 MB each, up to 50 files at a time.</p>
-      <input type="file" id="file" multiple accept=".pdf,application/pdf" aria-label="Choose PDF files">
-    </div>
-    <div class="wtb-error" id="err" role="alert"></div>
-    <div class="wtb-status" id="status" role="status" aria-live="polite"></div>
-    <div class="wtb-bar" id="barWrap" hidden><i id="bar"></i></div>
-
-    <div class="wtb-tray" id="tray" hidden></div>
-
-    <div class="wtb-box" id="pagesBox" hidden>
-      <h3 class="wtb-grad" id="pagesH">PDF Pages</h3>
-      <p class="wtb-hint" style="margin:0" id="selInfo"></p>
-      <div class="wtb-toolbar">
-        <button type="button" class="wtb-btn wtb-btn-ghost wtb-btn-sm" id="selAll">Select All</button>
-        <button type="button" class="wtb-btn wtb-btn-ghost wtb-btn-sm" id="selNone">Clear Selection</button>
-        <button type="button" class="wtb-btn wtb-btn-ghost wtb-btn-sm" id="selOdd">Odd Pages</button>
-        <button type="button" class="wtb-btn wtb-btn-ghost wtb-btn-sm" id="selEven">Even Pages</button>
-        <div class="wtb-rng"><input type="text" id="range" placeholder="Example: 1-3, 5, 8-10" aria-label="Page range" autocomplete="off"><button type="button" class="wtb-btn wtb-btn-ghost wtb-btn-sm" id="applyRange">Apply Range</button></div>
-      </div>
-      <div class="wtb-pg" id="pages" role="group" aria-label="PDF pages"></div>
-    </div>
-
-    <div class="wtb-ctrl" id="ctrl" hidden>
-      <div>
-        <div class="wtb-field"><label for="fmt">Output format</label>
-          <select id="fmt"><option value="jpg">JPG</option><option value="png">PNG</option><option value="webp">WebP</option><option value="bmp">BMP</option></select></div>
-        <div class="wtb-field" id="qWrap"><label for="quality">Image quality: <span id="qV">90</span>%</label><input type="range" id="quality" min="10" max="100" value="90"></div>
-      </div>
-      <div>
-        <div class="wtb-field"><label for="scale">Scale</label>
-          <select id="scale"><option value="1">1x (screen size)</option><option value="2" selected>2x (sharper)</option><option value="3">3x (high detail)</option><option value="4">4x (very large)</option></select></div>
-        <div class="wtb-field"><label for="width">Output width</label>
-          <select id="width"><option value="0">Automatic (use scale)</option><option value="800">800 px</option><option value="1080">1080 px</option><option value="1280">1280 px</option><option value="1920">1920 px</option><option value="2560">2560 px</option><option value="3840">3840 px</option></select></div>
-      </div>
-      <div>
-        <div class="wtb-field"><label for="rot">Rotate pages</label>
-          <select id="rot"><option value="0">No rotation</option><option value="90">90&deg; clockwise</option><option value="180">180&deg;</option><option value="270">90&deg; counter-clockwise</option></select></div>
-        <div class="wtb-field"><label for="bgm">Background</label>
-          <select id="bgm"><option value="white">White</option><option value="transparent">Transparent (PNG and WebP)</option></select></div>
-        <label class="wtb-check"><input type="checkbox" id="gray"> Grayscale</label>
-        <label class="wtb-check"><input type="checkbox" id="combine"> Combine pages into one long image</label>
-      </div>
-    </div>
-
-    <div class="wtb-actions" id="actions" hidden>
-      <button type="button" class="wtb-btn wtb-btn-primary" id="convBtn" disabled>Convert to Images</button>
-      <button type="button" class="wtb-btn wtb-btn-primary" id="convAllBtn" hidden>Convert All PDFs</button>
-      <button type="button" class="wtb-btn wtb-btn-ghost" id="stopBtn" hidden>Stop</button>
-      <button type="button" class="wtb-btn wtb-btn-ghost" id="clearBtn">Start Over</button>
-    </div>
-
-    <div class="wtb-box" id="resBox" hidden>
-      <h3 class="wtb-grad">Converted Images</h3>
-      <p class="wtb-hint" style="margin:0" id="resInfo"></p>
-      <div class="wtb-actions" style="justify-content:flex-start;margin-top:10px">
-        <button type="button" class="wtb-btn wtb-btn-primary" id="zipBtn">Download All (ZIP)</button>
-        <button type="button" class="wtb-btn wtb-btn-ghost" id="clearRes">Clear Results</button>
-      </div>
-      <div class="wtb-res" id="res"></div>
-    </div>
-  </section>
-
-  <article class="wtb-content">
-    <h2 class="wtb-grad">Save PDF Pages as Images on Your Own Device</h2>
-    <p>This converter draws each page of your PDF and saves it as a JPG, PNG, WebP or BMP image. You choose which pages to convert, how large the images should be and how they are compressed. The work happens in your browser, so your documents stay on your device.</p>
-    <figure class="tool-figure"><img src="/images/tools/pdf-to-image.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Pink banner for the PDF to Image tool showing a PDF page turning into an image, with conversion settings and an upload box" title="PDF to Image by Working Tools Box"><figcaption>Choose pages, set the format and size, then save your images.</figcaption></figure>
-    <p>You can add several PDFs, convert only the pages you need, combine pages into one long picture and download everything as a ZIP. Password-protected files must be unlocked first.</p>
-
-    <h2 class="wtb-grad">How to Convert a PDF to Images</h2>
-    <ol class="wtb-steps">
-      <li><b>Add your PDF.</b> Select, drop or choose several files.</li>
-      <li><b>Pick pages.</b> Click thumbnails or type a range.</li>
-      <li><b>Choose settings.</b> Set the format, scale and quality.</li>
-      <li><b>Convert and save.</b> Download single images or a ZIP.</li>
-    </ol>
-
-    <h2 class="wtb-grad">Choosing Format, Size and Quality</h2>
-    <ul>
-      <li>JPG gives the smallest files for photos and scans. Lower the quality slider to shrink them further.</li>
-      <li>PNG keeps text and line art crisp and supports a transparent background, but the files are larger.</li>
-      <li>WebP is usually smaller than JPG or PNG at similar detail, and modern browsers and apps open it.</li>
-      <li>Use 2x for everyday sharing, and 3x or 4x when you need to zoom in or print. Higher scales make larger files.</li>
-      <li>A fixed output width, such as 1080 px, is handy when every image must have the same size.</li>
-    </ul>
-
-    <h2 class="wtb-grad">When This Tool Helps</h2>
-    <p>Turning pages into images is useful for sharing a single page in chat, adding a slide or invoice to a presentation, posting a document preview, or using a page as a thumbnail. To rebuild a PDF from pictures, use <a href="/tools/image-to-pdf/">Image to PDF</a>.</p>
-
-    <h2 class="wtb-grad">Frequently Asked Questions</h2>
-<div class="wtb-faq-item"><h3>Are my PDF files uploaded to a server?</h3><p>No. The pages are drawn and saved as images inside your browser, so your PDF never leaves your device. The PDF engine itself is loaded from a public script host the first time you add a file.</p></div>
-<div class="wtb-faq-item"><h3>Which formats, sizes and limits apply?</h3><p>You can save pages as JPG, PNG, WebP or BMP. Each PDF can be up to 50 MB, you can add up to 50 PDFs at once, and one conversion run handles up to 300 pages.</p></div>
-<div class="wtb-faq-item"><h3>Which image format should I choose?</h3><p>Pick JPG for photos and small files, PNG for sharp text, diagrams and transparency, and WebP for small files with good detail. BMP is uncompressed, so the files are large, but some older programs need it.</p></div>
-<div class="wtb-faq-item"><h3>How do I convert only some pages?</h3><p>Click page thumbnails to select them, use Select All, Odd or Even, or type a range such as 1-3, 5, 8-10 and press Apply Range. Only the selected pages are converted.</p></div>
-<div class="wtb-faq-item"><h3>How do I get sharper or larger images?</h3><p>Raise the scale to 3x or 4x, or set an output width such as 2560 px. Very large pages are limited to about 36 megapixels so your browser does not run out of memory.</p></div>
-<div class="wtb-faq-item"><h3>Can I convert a password-protected PDF?</h3><p>No. Protected files cannot be opened here, and the tool tells you when it meets one. Remove the password in the program that created the PDF, then add the file again.</p></div>
-    <h2 class="wtb-grad">More Free Tools You May Need</h2>
-<div class="wtb-related"><a href="/tools/image-compressor/"><strong>Image Compressor</strong><span>Reduce the file size of your images</span></a><a href="/tools/image-resizer/"><strong>Image Resizer</strong><span>Change the width and height of images</span></a><a href="/tools/image-converter/"><strong>Image Converter</strong><span>Convert images from one format to another</span></a><a href="/tools/image-to-pdf/"><strong>Image to PDF</strong><span>Put your images into a PDF file</span></a><a href="/tools/pdf-compressor/"><strong>PDF Compressor</strong><span>Make PDF files smaller</span></a><a href="/tools/image-cropper/"><strong>Image Cropper</strong><span>Crop an image to the area you need</span></a></div>
-  </article>
+<main class="container">
+<section class="hero compact"><h1><span class="blue-text">Turn PDF Pages into Sharp JPG or PNG Images in Seconds</span></h1><p>Pick a PDF, choose quality and download the pictures.</p><div class="trust"><span>Free</span><span>No sign-up</span><span>Works on mobile</span></div></section>
+<section class="tool" id="tool"><div class="upload" id="upload"><p class="u-title">Add your PDF</p><label class="button primary" for="file" style="cursor:pointer">Select a PDF</label><input type="file" id="file" accept="application/pdf,.pdf" style="display:block;position:absolute;width:1px;height:1px;opacity:0"><p class="u-sub">Your file stays on your device.</p></div><p class="help" id="msg" role="status"></p><div class="field" id="pwbox" hidden><label for="pw">This PDF has a password</label><input type="password" id="pw"><button type="button" class="button secondary small" id="pwgo">Open</button></div><div id="ed" hidden><div class="field"><label for="fmt">Image format</label><select id="fmt"><option value="jpeg">JPG (smaller)</option><option value="png">PNG (sharper text)</option></select></div><div class="field"><label for="q">Quality</label><select id="q"><option value="2">High (recommended)</option><option value="1.25">Small file</option><option value="3.5">Very high (print)</option></select></div><div class="field"><label for="pages">Pages (example: 1-3, 5). Empty means all</label><input type="text" id="pages"></div><button type="button" class="button primary" id="go">Convert to images</button><div id="result"></div></div></section>
+<noscript><p class="notice">This tool needs JavaScript.</p></noscript>
+<article class="content"><div class="content-card">
+<nav class="toc" aria-label="On this page"><a href="#s1">How to use</a><a href="#s2">Guide</a><a href="#faq">FAQ</a></nav>
+<h2 id="s0">Share a Page as a Picture</h2>
+<p>A PDF is good for documents, but sometimes you need a picture: to post a notice in a chat, place a certificate in a presentation or upload a single page to a form that accepts only images. This converter draws each page and saves it as a JPG or PNG.</p><p>The PDF is read by your browser and is not uploaded to our server. The page needs the internet once to load its PDF engine. No account is needed and no watermark is added.</p>
+<h2 id="s1">How to Convert PDF to JPG</h2>
+<ol class="steps"><li><strong>Select</strong><br>Choose your PDF file.</li><li><strong>Choose</strong><br>JPG or PNG and a quality.</li><li><strong>Pages</strong><br>Type numbers or leave empty.</li><li><strong>Save</strong><br>Download images or one ZIP.</li></ol><p>Each finished page appears with its own download button. When there is more than one page, a ZIP button collects them all into a single file, which is easier on a phone than saving many pictures.</p>
+<h2 id="s2">JPG or PNG: Which One?</h2>
+<p>JPG makes smaller files and suits photos, scanned pages and sharing in chats. PNG keeps the edges of letters and lines very clean, so it suits charts, diagrams and pages with small text, though the file is usually larger.</p><p>If an upload form names one format, follow the form. If you are unsure, try JPG at high quality first and zoom in to check the smallest words.</p>
+<h2 id="s3">Choosing the Quality</h2>
+<p>High gives a clear picture for screens and ordinary use. Small file reduces the size for quick sending. Very high creates a large image that is better for printing or cutting out a detail.</p><p>Higher quality uses more memory. For a very long document on an older phone, convert a few pages at a time using the pages box, such as 1-10 and then 11-20. Very large pages are limited to 4000 pixels on the longest side.</p>
+<h2 id="s4">Converting Only Some Pages</h2>
+<p>Type single numbers, ranges or both, separated by commas. For example, 2 converts only page two, 4-7 converts four pages and 1, 3, 8-9 picks a mix. Numbers outside the document are ignored.</p><p>This helps when you need just a mark sheet page, an invoice total or a ticket from a long file. It also keeps private pages out of the images you share.</p>
+<h2 id="s5">Common Uses</h2>
+<ul><li><strong>Forms:</strong> upload a certificate as an image.</li><li><strong>Chats:</strong> send a notice people can read without another app.</li><li><strong>Slides:</strong> drop a report page into a presentation.</li><li><strong>Shops:</strong> turn a price list into pictures.</li><li><strong>Study:</strong> save important pages to the gallery.</li><li><strong>Websites:</strong> show a preview of a brochure.</li><li><strong>Design:</strong> reuse a page in a collage.</li></ul>
+<h2 id="s6">A Worked Example</h2>
+<p>Suppose your school sent a ten page circular, but your class needs only the timetable on page four. Open the PDF, type 4 in the pages box, keep JPG and High, then press Convert. One image appears with a download button.</p><p>Open it in your gallery and zoom in on the dates. If any number looks soft, convert again with Very high. Send the picture to your group and keep the original PDF for reference.</p><p>For a multi page brochure, leave the box empty. After conversion press Download ZIP, unzip it in your file manager and the pages will be numbered in order, ready to attach wherever you need them.</p>
+<h2 id="s7">Organising Pages After Conversion</h2>
+<p>A folder of images can become confusing quickly. The downloaded names include the original file name and a three digit page number, so they sort in the right order in most file managers. Keep them together in one folder and avoid renaming only some of them.</p><p>If you want just a few of the images in a new document, you can turn them back into a PDF with the Image to PDF tool. This is a handy way to make a short file from selected pages, such as the timetable and the fee notice, without sending a whole booklet. Remember that the new PDF contains pictures, so its text cannot be searched.</p><p>To present several pages at once, the Collage Maker can place them side by side. This works well for a before and after comparison or a two page menu. Zoom in on the result, because small writing shrinks when many pages share one picture.</p><p>Before sharing widely, open every image once. Look for a page that is upside down, a private number that should be covered or a blank sheet that was scanned by mistake. It is much easier to remove one picture now than to ask a whole group to delete it later. If you do this often, make one folder for outgoing pictures and empty it after sending, so old documents do not remain in your gallery for months. Keep only the source PDF in a safe place with your other records, where you can find it again.</p>
+<h2 id="s8">Privacy, Passwords and Problems</h2>
+<p>Because conversion happens on your device, private statements and ID papers are not sent to our server. Once you share the images, the app you use handles them under its own rules. Cover or crop personal numbers that the receiver does not need.</p><p>A protected PDF asks for its password. The tool cannot discover or remove an unknown password. If a file will not open, check that it downloaded completely and that you are online for the first use.</p><p>A page that uses unusual fonts may look a little different from your reader app. Compare important documents with the original before submitting them. Images cannot be searched or selected like PDF text.</p>
+<h2 id="s9">Getting Readable Images from Scans</h2>
+<p>A scanned PDF is already a set of pictures, so converting it cannot make it sharper than the scan. If the words are blurred in the PDF reader, scan the paper again in good light and hold the phone flat above it, without shadows.</p><p>After converting, use the Image Cropper to remove wide margins and the Photo Editor to raise brightness or contrast on a grey page. These two small steps often turn a dull scan into a clean picture that is comfortable to read on a phone.</p><p>Name your images with the subject and page number before sending them. The person receiving several pictures can then put them in the right order without opening each one twice. Delete copies of private documents from shared phones when you have finished.</p><p>When an office asks for a file under a fixed size, check the size of the image after saving. If it is too large, convert again with Small file or use the Image Compressor. Read the form’s instructions for the format, size and colour it expects, because every office sets its own rules and may change them.</p><p>Finally, keep the original PDF even after you have the images. It remains the best copy for printing, searching text and making a new conversion later.</p>
+<h2 id="faq">Frequently Asked Questions</h2>
+<div class="fq"><h3>Is this PDF to JPG converter free?</h3><p>Yes, with no watermark.</p></div>
+<div class="fq"><h3>Is my PDF uploaded?</h3><p>No. It is processed in your browser.</p></div>
+<div class="fq"><h3>Can I convert only one page?</h3><p>Yes. Type its number.</p></div>
+<div class="fq"><h3>Can I get PNG?</h3><p>Yes, choose PNG as the format.</p></div>
+<div class="fq"><h3>Does it open protected PDFs?</h3><p>Yes, if you know the password.</p></div>
+<div class="fq"><h3>Why is the image blurry?</h3><p>Choose Very high, or check the quality of the original scan.</p></div>
+<div class="fq"><h3>How do I save all pages?</h3><p>Use the Download ZIP button.</p></div>
+<h2>More Free Tools You May Need</h2>
+<div class="related"><a href="/tools/pdf-compressor/"><strong>PDF Compressor</strong><span>Smaller PDF.</span></a><a href="/tools/image-to-pdf/"><strong>Image To PDF</strong><span>Pictures to PDF.</span></a><a href="/tools/pdf-merger-splitter/"><strong>PDF Merger Splitter</strong><span>Join or split.</span></a><a href="/tools/image-compressor/"><strong>Image Compressor</strong><span>Smaller images.</span></a><a href="/tools/image-cropper/"><strong>Image Cropper</strong><span>Trim margins.</span></a><a href="/tools/photo-editor/"><strong>Photo Editor</strong><span>Brighten scans.</span></a></div>
+</div></article>
 </main>
-
-<div class="wtb-toast" id="toast" role="status" aria-live="polite"></div>
 <div id="site-footer"></div>
-
 <script>
-(function(){
-'use strict';
-
-var $=function(id){return document.getElementById(id)||document.createElement('div')};
-function clamp(v,a,b){return v<a?a:v>b?b:v}
-function fmtSize(b){return b<1048576?Math.max(1,Math.round(b/1024))+' KB':(b/1048576).toFixed(1)+' MB'}
-function frame(){return new Promise(function(r){requestAnimationFrame(function(){setTimeout(r,12)})})}
-function toast(t){var e=$('toast');e.textContent=t;e.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(function(){e.classList.remove('show')},2400)}
-function setErr(t){var e=$('err');e.textContent=t||''}
-function setStatus(t,k){var e=$('status');e.textContent=t||'';e.className='wtb-status'+(k?' is-'+k:'')}
-function setBar(p){var w=$('barWrap');if(p==null){w.hidden=true;return}w.hidden=false;$('bar').style.width=clamp(p,0,100)+'%'}
-function decodeFile(f){
-  return (window.createImageBitmap?createImageBitmap(f):Promise.reject()).catch(function(){
-    return new Promise(function(res,rej){
-      var u=URL.createObjectURL(f),im=new Image();
-      im.onload=function(){URL.revokeObjectURL(u);res(im)};
-      im.onerror=function(){URL.revokeObjectURL(u);rej(new Error('decode'))};
-      im.src=u;
-    });
-  });
-}
-function scaledCanvas(src,sw,sh,maxSide){
-  var k=Math.min(1,maxSide/Math.max(sw,sh)),c=document.createElement('canvas');
-  c.width=Math.max(1,Math.round(sw*k));c.height=Math.max(1,Math.round(sh*k));
-  var x=c.getContext('2d');x.imageSmoothingQuality='high';x.drawImage(src,0,0,c.width,c.height);return c;
-}
-function fileToCanvas(f,maxSide){
-  return decodeFile(f).then(function(b){
-    var w=b.width||b.naturalWidth,h=b.height||b.naturalHeight;
-    if(!w||!h)throw new Error('decode');
-    var c=scaledCanvas(b,w,h,maxSide);c.srcW=w;c.srcH=h;
-    if(b.close)b.close();
-    return c;
-  });
-}
-function saveBlob(blob,name){
-  var u=URL.createObjectURL(blob),a=document.createElement('a');
-  a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();
-  setTimeout(function(){URL.revokeObjectURL(u)},5000);
-}
-function toBlob(canvas,type,q){return new Promise(function(res){try{canvas.toBlob(function(b){res(b)},type,q)}catch(e){res(null)}})}
-function baseName(n){return String(n||'image').replace(/\.[^.]+$/,'').replace(/[^\w\- .()]+/g,'_')||'image'}
-function uniqueName(n,used){var b=n,i=2,dot=n.lastIndexOf('.'),stem=dot>0?n.slice(0,dot):n,ext=dot>0?n.slice(dot):'';while(used[n]){n=stem+'-'+(i++)+ext}used[n]=1;return n}
-function needZip(){
-  if(window.JSZip)return true;
-  toast('The ZIP tool did not load. Check your connection or download files one by one.');return false;
-}
-function wireDrop(drop,fileIn,pickBtn,onFiles,isBusy){
-  pickBtn.addEventListener('click',function(e){e.stopPropagation();if(!isBusy())fileIn.click()});
-  drop.addEventListener('click',function(e){if(isBusy())return;if(e.target===drop||e.target.tagName==='P'||e.target.closest('svg'))fileIn.click()});
-  drop.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target===drop){e.preventDefault();if(!isBusy())fileIn.click()}});
-  fileIn.addEventListener('change',function(){if(fileIn.files&&fileIn.files.length)onFiles(Array.prototype.slice.call(fileIn.files));fileIn.value=''});
-  ['dragenter','dragover'].forEach(function(t){drop.addEventListener(t,function(e){e.preventDefault();drop.classList.add('is-over')})});
-  ['dragleave','drop'].forEach(function(t){drop.addEventListener(t,function(e){e.preventDefault();drop.classList.remove('is-over')})});
-  drop.addEventListener('drop',function(e){if(isBusy())return;var f=e.dataTransfer&&e.dataTransfer.files;if(f&&f.length)onFiles(Array.prototype.slice.call(f))});
-  document.addEventListener('paste',function(e){
-    if(isBusy())return;var f=e.clipboardData&&e.clipboardData.files;
-    if(f&&f.length){var imgs=Array.prototype.filter.call(f,function(x){return /^image\//.test(x.type)});if(imgs.length)onFiles(imgs)}
-  });
-}
-window.addEventListener('error',function(e){try{setErr('Something unexpected happened. Please reload the page and try again.');console.error(e.error||e.message)}catch(x){}});
-window.addEventListener('unhandledrejection',function(e){try{console.error(e.reason)}catch(x){}});
-
-
-var PDFJS_URL='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js',PDFJS_WORKER='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js',PDFLIB_URL='https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js';
-function loadScript(src){return new Promise(function(res,rej){var s=document.createElement('script');s.src=src;s.async=true;s.onload=res;s.onerror=function(){s.remove();rej(new Error('script'))};document.head.appendChild(s)})}
-var _pj=null,_pl=null;
-function getPdfJs(){
-  if(window.pdfjsLib&&window.pdfjsLib.GlobalWorkerOptions){window.pdfjsLib.GlobalWorkerOptions.workerSrc=PDFJS_WORKER;return Promise.resolve(window.pdfjsLib)}
-  if(!_pj)_pj=loadScript(PDFJS_URL).then(function(){if(!window.pdfjsLib)throw new Error('script');window.pdfjsLib.GlobalWorkerOptions.workerSrc=PDFJS_WORKER;return window.pdfjsLib}).catch(function(e){_pj=null;throw e});
-  return _pj;
-}
-function getPdfLib(){
-  if(window.PDFLib)return Promise.resolve(window.PDFLib);
-  if(!_pl)_pl=loadScript(PDFLIB_URL).then(function(){if(!window.PDFLib)throw new Error('script');return window.PDFLib}).catch(function(e){_pl=null;throw e});
-  return _pl;
-}
-function isPdfName(f){return f.type==='application/pdf'||/\.pdf$/i.test(f.name||'')}
-async function looksLikePdf(f){try{var t=await f.slice(0,1024).text();return t.indexOf('%PDF')>=0}catch(e){return false}}
-function isPasswordError(e){return !!e&&(e.name==='PasswordException'||/password|encrypt/i.test(String(e.message||'')))}
-function parseRanges(text,n){
-  var set={},out=[],t=String(text||'').replace(/\s+/g,'');
-  if(!t)return {error:'Enter page numbers like 1-3,5,8-10.'};
-  var parts=t.split(',');
-  for(var i=0;i<parts.length;i++){
-    var p=parts[i];if(!p)continue;
-    var m=/^(\d+)(?:-(\d*))?$/.exec(p);
-    if(!m)return {error:'"'+p+'" is not a valid page or range. Use a format like 1-3,5,8-10.'};
-    var a=+m[1],b=m[2]===undefined?a:(m[2]===''?n:+m[2]);
-    if(a<1||b<1||a>n||b>n)return {error:'Page numbers must be between 1 and '+n+'.'};
-    if(a>b)return {error:'The range '+a+'-'+b+' is backwards. Write the smaller page first.'};
-    for(var k=a;k<=b;k++){if(!set[k]){set[k]=1;out.push(k)}}
-  }
-  return {pages:out};
-}
-function rangeList(text,n){
-  var t=String(text||'').replace(/\s+/g,''),parts=t.split(','),res=[];
-  if(!t)return {error:'Enter page numbers like 1-3,5,8-10.'};
-  for(var i=0;i<parts.length;i++){
-    if(!parts[i])continue;var r=parseRanges(parts[i],n);if(r.error)return r;res.push(r.pages);
-  }
-  return {groups:res};
-}
-
-
-var MAX_FILES=50,MAX_BYTES=50*1048576,MAX_PIXELS=36000000,MAX_RESULTS=300,MAX_LONG=16000,THUMB_W=140;
-var S={jobs:[],active:null,doc:null,results:[],busy:false,stop:false,uid:0,rid:0,token:0,observer:null};
-var el={};['fmt','quality','scale','width','rot','bgm','gray','combine','range'].forEach(function(i){el[i]=$(i)});
-
-/* ---------- helpers ---------- */
-async function openDoc(job){
-  var lib=await getPdfJs(),buf=await job.file.arrayBuffer();
-  return lib.getDocument({data:new Uint8Array(buf)}).promise;
-}
-function pad(n,w){var s=String(n);while(s.length<w)s='0'+s;return s}
-function fmtKind(){return el.fmt.value}
-function bgMode(){return (el.bgm.value==='transparent'&&(fmtKind()==='png'||fmtKind()==='webp'))?'transparent':'white'}
-function pagesSel(j){return Array.from(j.sel).sort(function(a,b){return a-b})}
-function bmpBlob(canvas){
-  var w=canvas.width,h=canvas.height,d=canvas.getContext('2d').getImageData(0,0,w,h).data,row=(w*3+3)&~3,size=54+row*h,buf=new ArrayBuffer(size),v=new DataView(buf);
-  v.setUint8(0,66);v.setUint8(1,77);v.setUint32(2,size,true);v.setUint32(10,54,true);v.setUint32(14,40,true);v.setInt32(18,w,true);v.setInt32(22,h,true);v.setUint16(26,1,true);v.setUint16(28,24,true);v.setUint32(34,row*h,true);v.setInt32(38,2835,true);v.setInt32(42,2835,true);
-  var u=new Uint8Array(buf),p=54;
-  for(var y=h-1;y>=0;y--){var o=y*w*4,q=p;for(var x=0;x<w;x++){var a=d[o+3]/255,i=o+x*4;u[q++]=Math.round(d[i+2]*a+255*(1-a));u[q++]=Math.round(d[i+1]*a+255*(1-a));u[q++]=Math.round(d[i]*a+255*(1-a))}p+=row}
-  return new Blob([buf],{type:'image/bmp'});
-}
-async function encode(canvas){
-  var f=fmtKind(),q=(+el.quality.value)/100;
-  if(f==='bmp')return {blob:bmpBlob(canvas),ext:'bmp'};
-  var type=f==='jpg'?'image/jpeg':f==='webp'?'image/webp':'image/png';
-  var b=await toBlob(canvas,type,f==='png'?undefined:q);
-  if(!b)throw new Error('encode');
-  if(b.type&&b.type!==type)return {blob:b,ext:b.type==='image/png'?'png':f,fallback:true};
-  return {blob:b,ext:f==='jpg'?'jpg':f};
-}
-function grayscale(c){
-  var x=c.getContext('2d'),im=x.getImageData(0,0,c.width,c.height),d=im.data;
-  for(var i=0;i<d.length;i+=4){var g=Math.round(d[i]*.299+d[i+1]*.587+d[i+2]*.114);d[i]=d[i+1]=d[i+2]=g}
-  x.putImageData(im,0,0);
-}
-function scaleFor(page,limitNote){
-  var rot=+el.rot.value,vp1=page.getViewport({scale:1,rotation:(page.rotate+rot)%360}),w=+el.width.value,s=w>0?w/vp1.width:+el.scale.value;
-  var px=vp1.width*vp1.height*s*s;
-  if(px>MAX_PIXELS){s=Math.sqrt(MAX_PIXELS/(vp1.width*vp1.height));limitNote.hit=true}
-  return {scale:s,vp:page.getViewport({scale:s,rotation:(page.rotate+rot)%360})};
-}
-async function renderCanvas(page,limitNote){
-  var sc=scaleFor(page,limitNote),vp=sc.vp,c=document.createElement('canvas');
-  c.width=Math.max(1,Math.round(vp.width));c.height=Math.max(1,Math.round(vp.height));
-  var x=c.getContext('2d');
-  await page.render({canvasContext:x,viewport:vp,background:bgMode()==='transparent'?'rgba(0,0,0,0)':'#ffffff'}).promise;
-  if(el.gray.checked)grayscale(c);
-  return c;
-}
-function thumbOf(c){var k=Math.min(1,220/Math.max(c.width,c.height)),t=document.createElement('canvas');t.width=Math.max(1,Math.round(c.width*k));t.height=Math.max(1,Math.round(c.height*k));var x=t.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,t.width,t.height);x.drawImage(c,0,0,t.width,t.height);return t.toDataURL('image/jpeg',.7)}
-
-/* ---------- jobs / tray ---------- */
-function refresh(){
-  var has=S.jobs.length>0,a=S.active;
-  $('tray').hidden=!has;$('actions').hidden=!has;$('ctrl').hidden=!has;$('pagesBox').hidden=!has;
-  $('convBtn').disabled=S.busy||!a||!a.sel.size;
-  $('convBtn').textContent=S.jobs.length>1?'Convert Selected PDF':'Convert to Images';
-  $('convAllBtn').hidden=S.jobs.length<2;$('convAllBtn').disabled=S.busy;
-  $('stopBtn').hidden=!S.busy;$('clearBtn').disabled=S.busy;
-  $('qWrap').hidden=fmtKind()==='png'||fmtKind()==='bmp';
-  $('bgm').querySelector('option[value=transparent]').disabled=!(fmtKind()==='png'||fmtKind()==='webp');
-  if(!(fmtKind()==='png'||fmtKind()==='webp'))el.bgm.value='white';
-  if(a)$('selInfo').textContent=a.sel.size+' of '+a.pages+' pages selected';
-  $('resBox').hidden=!S.results.length;
-  var tot=S.results.reduce(function(s,r){return s+r.blob.size},0);
-  $('resInfo').textContent=S.results.length+' image'+(S.results.length===1?'':'s')+', '+fmtSize(tot)+' in total';
-  $('zipBtn').disabled=S.busy;
-}
-function renderTray(){
-  var t=$('tray');t.innerHTML='';
-  S.jobs.forEach(function(j){
-    var c=document.createElement('div');c.className='wtb-ti'+(j===S.active?' active':'');
-    var m=document.createElement('button');m.type='button';m.className='wtb-ti-main';m.setAttribute('aria-label','Open '+j.name);
-    var im=document.createElement('img');im.alt='';im.src=j.thumb||'';m.appendChild(im);
-    var b=document.createElement('span');b.className='wtb-ti-badge';b.textContent=j.pages+' pg';m.appendChild(b);
-    m.addEventListener('click',function(){activate(j)});c.appendChild(m);
-    var n=document.createElement('div');n.className='wtb-ti-name';n.textContent=j.name;n.title=j.name;c.appendChild(n);
-    var s=document.createElement('div');s.className='wtb-ti-sub';s.textContent=fmtSize(j.size);c.appendChild(s);
-    var bt=document.createElement('div');bt.className='wtb-ti-btns';
-    var o=document.createElement('button');o.type='button';o.textContent='Open';o.disabled=S.busy;o.addEventListener('click',function(){activate(j)});
-    var r=document.createElement('button');r.type='button';r.textContent='Remove';r.disabled=S.busy;r.setAttribute('aria-label','Remove '+j.name);r.addEventListener('click',function(){removeJob(j)});
-    bt.appendChild(o);bt.appendChild(r);c.appendChild(bt);t.appendChild(c);
-  });
-}
-async function addFiles(list){
-  setErr('');var problems=[],added=0;S.busy=true;refresh();
-  try{
-    for(var i=0;i<list.length;i++){
-      var f=list[i],nm=f.name||'file';
-      if(S.jobs.length>=MAX_FILES){problems.push('Only '+MAX_FILES+' PDFs can be added at once.');break}
-      if(!f.size){problems.push(nm+' is empty.');continue}
-      if(!isPdfName(f)){problems.push(nm+' is not a PDF file.');continue}
-      if(f.size>MAX_BYTES){problems.push(nm+' is larger than 50 MB.');continue}
-      if(!(await looksLikePdf(f))){problems.push(nm+' does not look like a valid PDF.');continue}
-      setStatus('Reading '+nm+' ('+(i+1)+' of '+list.length+')...','busy');
-      try{
-        var doc=await openDoc({file:f}),n=doc.numPages,th='';
-        try{var pg=await doc.getPage(1),sc=scaleFor0(pg),cv=document.createElement('canvas');cv.width=Math.round(pg.getViewport({scale:sc}).width);cv.height=Math.round(pg.getViewport({scale:sc}).height);await pg.render({canvasContext:cv.getContext('2d'),viewport:pg.getViewport({scale:sc}),background:'#ffffff'}).promise;th=cv.toDataURL('image/jpeg',.7)}catch(e){}
-        doc.destroy();
-        var sel=new Set();for(var k=1;k<=n;k++)sel.add(k);
-        S.jobs.push({id:++S.uid,file:f,name:nm,size:f.size,pages:n,sel:sel,thumb:th});added++;
-      }catch(e){problems.push(isPasswordError(e)?nm+' is password protected. Unlock it first, then add it again.':nm+' could not be opened. It may be damaged.')}
-    }
-  }catch(e){problems.push('The PDF engine could not be loaded. Check your internet connection and try again.')}
-  finally{S.busy=false;setStatus('')}
-  renderTray();refresh();
-  if(added&&!S.active)await activate(S.jobs[S.jobs.length-added]);
-  else if(added)toast(added+' PDF'+(added>1?'s':'')+' added');
-  if(problems.length)setErr(problems.slice(0,4).join(' ')+(problems.length>4?' (and '+(problems.length-4)+' more)':''));
-}
-function scaleFor0(pg){return Math.min(1,150/pg.getViewport({scale:1}).width)||1}
-wireDrop($('drop'),$('file'),$('pick'),addFiles,function(){return S.busy});
-
-async function activate(j){
-  S.token++;var tk=S.token;S.active=j;
-  if(S.doc){try{S.doc.destroy()}catch(e){}S.doc=null}
-  renderTray();$('pagesH').textContent='PDF Pages - '+j.name;buildGrid(j);refresh();
-  try{S.doc=await openDoc(j);if(tk!==S.token){S.doc.destroy();S.doc=null;return}startThumbs(j,tk)}
-  catch(e){setErr('This PDF could not be opened.')}
-}
-function buildGrid(j){
-  var g=$('pages');g.innerHTML='';if(S.observer){S.observer.disconnect();S.observer=null}
-  for(var p=1;p<=j.pages;p++){
-    (function(p){
-      var b=document.createElement('button');b.type='button';b.className='wtb-pc';b.dataset.page=p;b.setAttribute('aria-pressed',j.sel.has(p));b.setAttribute('aria-label','Page '+p);
-      var c=document.createElement('canvas');c.width=100;c.height=130;b.appendChild(c);
-      var s=document.createElement('span');s.textContent='Page '+p;b.appendChild(s);
-      b.addEventListener('click',function(){if(j.sel.has(p))j.sel.delete(p);else j.sel.add(p);b.setAttribute('aria-pressed',j.sel.has(p));refresh()});
-      g.appendChild(b);
-    })(p);
-  }
-}
-var thumbQueue=[],thumbRunning=false;
-function startThumbs(j,tk){
-  thumbQueue=[];var cells=$('pages').children;
-  var enqueue=function(cell){if(cell.dataset.done)return;cell.dataset.done='1';thumbQueue.push({cell:cell,page:+cell.dataset.page,tk:tk,job:j});runThumbs()};
-  if('IntersectionObserver' in window){
-    S.observer=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){S.observer.unobserve(e.target);enqueue(e.target)}})},{root:$('pages'),rootMargin:'200px'});
-    Array.prototype.forEach.call(cells,function(c){S.observer.observe(c)});
-  }else Array.prototype.forEach.call(cells,enqueue);
-}
-async function runThumbs(){
-  if(thumbRunning)return;thumbRunning=true;
-  while(thumbQueue.length){
-    var t=thumbQueue.shift();if(t.tk!==S.token||!S.doc)continue;
-    try{
-      var pg=await S.doc.getPage(t.page),v1=pg.getViewport({scale:1}),sc=THUMB_W/v1.width,vp=pg.getViewport({scale:sc}),c=t.cell.querySelector('canvas');
-      c.width=Math.round(vp.width);c.height=Math.round(vp.height);
-      await pg.render({canvasContext:c.getContext('2d'),viewport:vp,background:'#ffffff'}).promise;
-    }catch(e){}
-  }
-  thumbRunning=false;
-}
-function removeJob(j){
-  if(S.busy)return;var i=S.jobs.indexOf(j);if(i<0)return;S.jobs.splice(i,1);
-  if(S.active===j){
-    S.active=null;S.token++;if(S.doc){try{S.doc.destroy()}catch(e){}S.doc=null}$('pages').innerHTML='';
-    if(S.jobs.length)activate(S.jobs[Math.min(i,S.jobs.length-1)]);
-  }
-  renderTray();refresh();
-}
-function setSel(fn){var j=S.active;if(!j)return;j.sel=new Set();for(var p=1;p<=j.pages;p++)if(fn(p))j.sel.add(p);Array.prototype.forEach.call($('pages').children,function(b){b.setAttribute('aria-pressed',j.sel.has(+b.dataset.page))});refresh()}
-$('selAll').addEventListener('click',function(){setSel(function(){return true})});
-$('selNone').addEventListener('click',function(){setSel(function(){return false})});
-$('selOdd').addEventListener('click',function(){setSel(function(p){return p%2===1})});
-$('selEven').addEventListener('click',function(){setSel(function(p){return p%2===0})});
-function applyRange(){
-  var j=S.active;if(!j)return;var r=parseRanges(el.range.value,j.pages);
-  if(r.error){setErr(r.error);return}setErr('');var s={};r.pages.forEach(function(p){s[p]=1});setSel(function(p){return !!s[p]});
-}
-$('applyRange').addEventListener('click',applyRange);
-el.range.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();applyRange()}});
-
-/* ---------- conversion ---------- */
-async function convertJobs(list){
-  if(S.busy)return;
-  var total=list.reduce(function(s,j){return s+j.sel.size},0);
-  if(!total){setErr('Select at least one page first.');return}
-  if(total>MAX_RESULTS){setErr('One run can convert up to '+MAX_RESULTS+' pages. You selected '+total+'. Select fewer pages or convert in parts.');return}
-  setErr('');S.busy=true;S.stop=false;refresh();renderTray();
-  var done=0,note={hit:false},fb=false,fails=0,combine=el.combine.checked;
-  try{
-    for(var ji=0;ji<list.length&&!S.stop;ji++){
-      var j=list[ji],doc=(j===S.active&&S.doc)?S.doc:await openDoc(j),own=!(j===S.active&&S.doc),pages=pagesSel(j),w=String(j.pages).length;
-      var base=baseName(j.name);
-      if(combine){
-        setStatus('Combining pages of '+j.name+'...','busy');await frame();
-        var items=[];
-        for(var i=0;i<pages.length;i++){var pg=await doc.getPage(pages[i]);var sc=scaleFor(pg,note);items.push({pg:pg,w:Math.round(sc.vp.width),h:Math.round(sc.vp.height)})}
-        var W=Math.max.apply(null,items.map(function(x){return x.w})),H=items.reduce(function(s,x){return s+x.h},0),k=1;
-        if(H>MAX_LONG||W*H>MAX_PIXELS){k=Math.min(MAX_LONG/H,Math.sqrt(MAX_PIXELS/(W*H)));note.hit=true}
-        var big=document.createElement('canvas');big.width=Math.max(1,Math.round(W*k));big.height=Math.max(1,Math.round(H*k));
-        var bx=big.getContext('2d');if(bgMode()!=='transparent'){bx.fillStyle='#ffffff';bx.fillRect(0,0,big.width,big.height)}
-        var y=0;
-        for(var q=0;q<items.length&&!S.stop;q++){
-          setStatus('Drawing page '+(q+1)+' of '+items.length+'...','busy');setBar(q/items.length*100);await frame();
-          var c=await renderCanvas(items[q].pg,{hit:false});var dw=c.width*k,dh=c.height*k;bx.drawImage(c,(big.width-dw)/2,y,dw,dh);y+=dh;
-        }
-        if(!S.stop){var enc=await encode(big);if(enc.fallback)fb=true;addResult(j,'all',base+'-all-pages.'+enc.ext,enc,big);done++}
-      }else{
-        for(var i2=0;i2<pages.length&&!S.stop;i2++){
-          setStatus('Converting '+j.name+': page '+pages[i2]+' ('+(done+1)+' of '+total+')...','busy');setBar(done/total*100);await frame();
-          try{
-            var pg2=await doc.getPage(pages[i2]),cv=await renderCanvas(pg2,note),en=await encode(cv);if(en.fallback)fb=true;
-            addResult(j,pages[i2],base+'-page-'+pad(pages[i2],w)+'.'+en.ext,en,cv);
-          }catch(e){console.error(e);fails++}
-          done++;
-        }
-      }
-      if(own){try{doc.destroy()}catch(e){}}
-    }
-  }catch(e){console.error(e);setErr('The conversion stopped unexpectedly. Try a lower scale or fewer pages.')}
-  finally{setBar(null);S.busy=false;renderTray();refresh();renderResults()}
-  var msg=S.stop?'Stopped. '+S.results.length+' image'+(S.results.length===1?'':'s')+' ready.':'Done. '+S.results.length+' image'+(S.results.length===1?'':'s')+' ready to download.';
-  if(note.hit)msg+=' Some pages were scaled down to fit browser limits.';
-  if(fb)msg+=' Your browser could not create that format, so PNG was used instead.';
-  if(fails)msg+=' '+fails+' page'+(fails===1?'':'s')+' failed.';
-  setStatus(msg,fails?'err':'ok');
-  var rb=$('resBox');if(rb&&!rb.hidden&&rb.scrollIntoView)rb.scrollIntoView({behavior:'smooth',block:'nearest'});
-}
-function addResult(j,pageNo,name,enc,canvas){
-  S.results.push({id:++S.rid,jobId:j.id,page:pageNo,name:name,blob:enc.blob,w:canvas.width,h:canvas.height,thumb:thumbOf(canvas)});
-}
-function renderResults(){
-  var box=$('res');box.innerHTML='';
-  S.results.forEach(function(r){
-    var c=document.createElement('div');c.className='wtb-rc';
-    var th=document.createElement('div');th.className='wtb-th';var im=document.createElement('img');im.src=r.thumb;im.alt='Converted image: '+r.name;th.appendChild(im);c.appendChild(th);
-    var inf=document.createElement('div');inf.className='wtb-ri';var b=document.createElement('b');b.textContent=r.name;inf.appendChild(b);inf.appendChild(document.createTextNode(r.w+' x '+r.h+' px, '+fmtSize(r.blob.size)));c.appendChild(inf);
-    var bt=document.createElement('div');bt.className='wtb-ti-btns';
-    var d=document.createElement('button');d.type='button';d.textContent='Download';d.setAttribute('aria-label','Download '+r.name);d.addEventListener('click',function(){saveBlob(r.blob,r.name)});
-    var x=document.createElement('button');x.type='button';x.textContent='Remove';x.setAttribute('aria-label','Remove '+r.name);x.addEventListener('click',function(){var i=S.results.indexOf(r);if(i>=0)S.results.splice(i,1);renderResults();refresh()});
-    bt.appendChild(d);bt.appendChild(x);c.appendChild(bt);box.appendChild(c);
-  });
-  refresh();
-}
-$('convBtn').addEventListener('click',function(){if(S.active)convertJobs([S.active])});
-$('convAllBtn').addEventListener('click',function(){convertJobs(S.jobs.slice())});
-$('stopBtn').addEventListener('click',function(){S.stop=true;setStatus('Stopping after the current page...','busy')});
-$('zipBtn').addEventListener('click',async function(){
-  if(S.busy||!S.results.length||!needZip())return;
-  var zip=new window.JSZip(),used={};S.busy=true;refresh();
-  try{
-    S.results.forEach(function(r){zip.file(uniqueName(r.name,used),r.blob)});
-    setStatus('Creating the ZIP file...','busy');
-    var z=await zip.generateAsync({type:'blob'},function(m){setBar(m.percent)});
-    var nm=S.jobs.length===1?baseName(S.jobs[0].name)+'-images.zip':'pdf-images.zip';
-    saveBlob(z,nm);setStatus('ZIP downloaded ('+fmtSize(z.size)+').','ok');
-  }catch(e){setErr('The ZIP file could not be created. Try fewer images or download them one by one.');setStatus('')}
-  finally{setBar(null);S.busy=false;refresh()}
-});
-$('clearRes').addEventListener('click',function(){S.results=[];renderResults();setStatus('')});
-$('clearBtn').addEventListener('click',function(){
-  if(S.busy)return;S.token++;S.jobs=[];S.active=null;S.results=[];if(S.doc){try{S.doc.destroy()}catch(e){}S.doc=null}
-  $('pages').innerHTML='';$('tray').innerHTML='';$('res').innerHTML='';el.range.value='';setErr('');setStatus('');setBar(null);renderTray();refresh();
-});
-el.fmt.addEventListener('change',refresh);
-el.quality.addEventListener('input',function(){$('qV').textContent=el.quality.value});
-refresh();
-
+(()=>{
+const $=(i)=>document.getElementById(i);let pdf=null,file=null,busy=false,lib=null;
+const say=(t)=>$("msg").textContent=t;
+async function open(){try{if(!lib){lib=await import("https://cdn.jsdelivr.net/npm/pdfjs-dist@6.2.108/legacy/build/pdf.min.mjs");const w=await (await fetch("https://cdn.jsdelivr.net/npm/pdfjs-dist@6.2.108/legacy/build/pdf.worker.min.mjs")).blob();lib.GlobalWorkerOptions.workerSrc=URL.createObjectURL(new Blob([w],{type:"text/javascript"}));}
+pdf=await lib.getDocument({data:new Uint8Array(await file.arrayBuffer()),password:$("pw").value}).promise;$("pwbox").hidden=true;$("ed").hidden=false;say(pdf.numPages+" page(s), "+size(file.size));ready();}
+catch(e){$("ed").hidden=true;if(e&&e.name==="PasswordException"){$("pwbox").hidden=false;say("Enter the password and press Open.");}else say("Could not open this PDF. Check your internet and the file.");}}
+const size=(n)=>n<1048576?Math.round(n/1024)+" KB":(n/1048576).toFixed(2)+" MB";
+$("file").addEventListener("change",(e)=>{const f=e.target.files[0];e.target.value="";if(!f||busy)return;file=f;pdf=null;$("pw").value="";$("result").textContent="";say("Opening...");open();});
+$("pwgo").addEventListener("click",open);
+async function render(n,scale,gray){const p=await pdf.getPage(n),base=p.getViewport({scale:1}),k=Math.min(scale,4000/Math.max(base.width,base.height)),vp=p.getViewport({scale:k}),cv=document.createElement("canvas");cv.width=Math.ceil(vp.width);cv.height=Math.ceil(vp.height);const c=cv.getContext("2d");c.fillStyle="#fff";c.fillRect(0,0,cv.width,cv.height);await p.render({canvas:cv,canvasContext:c,viewport:vp}).promise;
+if(gray){const d=c.getImageData(0,0,cv.width,cv.height),a=d.data;for(let i=0;i<a.length;i+=4)a[i]=a[i+1]=a[i+2]=a[i]*.3+a[i+1]*.59+a[i+2]*.11;c.putImageData(d,0,0);}return{cv,w:base.width,h:base.height};}
+const blobOf=(cv,type,q)=>new Promise((r)=>cv.toBlob(r,type,q));
+function link(blob,name,label,cls){const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;a.className="button "+(cls||"primary");a.textContent=label;a.style.margin="4px";return a;}
+const base=()=>file.name.replace(/\.pdf$/i,"");
+function ready(){$("result").textContent="";}
+function list(t,n){if(!t.trim())return[...Array(n)].map((_,i)=>i+1);const s=new Set();for(const part of t.split(",")){const m=part.trim().match(/^(\d+)(?:\s*-\s*(\d+))?$/);if(!m)continue;const a=+m[1],b=+(m[2]||m[1]);for(let i=Math.max(1,Math.min(a,b));i<=Math.min(n,Math.max(a,b));i++)s.add(i);}return[...s].sort((a,b)=>a-b);}
+$("go").addEventListener("click",async()=>{if(busy||!pdf)return;const pages=list($("pages").value,pdf.numPages);if(!pages.length){say("No such page. Try 1-"+pdf.numPages+".");return;}busy=true;$("go").disabled=true;const out=$("result");out.textContent="";const zip=window.JSZip?new JSZip():null,type="image/"+$("fmt").value,ext=type.endsWith("png")?"png":"jpg";
+try{for(let i=0;i<pages.length;i++){say("Converting "+(i+1)+" of "+pages.length+"...");const{cv}=await render(pages[i],+$("q").value),blob=await blobOf(cv,type,.92),name=base()+"-page-"+String(pages[i]).padStart(3,"0")+"."+ext;if(zip)zip.file(name,blob);
+const box=document.createElement("p"),img=document.createElement("img"),a=link(blob,name,"Download page "+pages[i]+" ("+size(blob.size)+")","secondary small");img.src=a.href;img.alt="Page "+pages[i];img.style.cssText="max-width:140px;display:block;border:1px solid #cbd5e1";box.append(img,a);out.append(box);cv.width=1;}
+if(zip&&pages.length>1)out.prepend(link(await zip.generateAsync({type:"blob"}),base()+"-images.zip","Download all as ZIP"));say("Done. "+pages.length+" image(s) ready.");}
+catch(e){say("Conversion stopped. Try fewer pages or Small file.");}busy=false;$("go").disabled=false;});
 })();
 </script>
 <script src="/shared/shared.js" defer></script>
