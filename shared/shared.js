@@ -7,17 +7,18 @@
   "use strict";
   if (window.__wtbShared) return;
   window.__wtbShared = true;
-  var V = "v5", KEY = "wtb-" + V + ":";
+  var V = "v6", KEY = "wtb-" + V + ":";
   function read(k) { try { return sessionStorage.getItem(KEY + k); } catch (e) { return null; } }
   function write(k, v) { try { sessionStorage.setItem(KEY + k, v); } catch (e) {} }
   var FALLBACK = {
-    "site-header": '<header class="site-header"><div class="site-header-inner"><a class="brand" href="/"><span class="brand-orb"></span><span>WTools<b>Box</b></span></a><nav class="main-nav"><a href="/">Home</a><a href="/tools/">Tools</a><a href="/articles/">Blog</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>',
+    "site-header": '<header class="site-header"><div class="site-header-inner"><a class="brand" href="/"><span class="brand-orb"></span><span>WTools<b>Box</b></span></a><nav class="main-nav"><a href="/">Home</a><a href="/#all-tools">Tools</a><a href="/games/">Games</a><a href="/articles/">Blog</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>',
     "site-footer": '<footer class="site-footer"><nav class="footer-links"><a href="/about/">About Us</a><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms/">Terms</a><a href="/disclaimer/">Disclaimer</a><a href="/cookie-policy/">Cookie Policy</a></nav></footer>'
   };
   function section() {
     var p = location.pathname;
     if (p === "/" || p === "/index.html") return "home";
     if (p.indexOf("/tools") === 0) return "tools";
+    if (p.indexOf("/games") === 0) return "games";
     if (p.indexOf("/articles") === 0) return "articles";
     if (p.indexOf("/about") === 0) return "about";
     if (p.indexOf("/contact") === 0) return "contact";
