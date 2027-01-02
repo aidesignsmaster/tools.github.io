@@ -32,12 +32,12 @@
 <div id="site-header"></div>
 <main class="container">
 <section class="hero compact"><h1><span class="blue-text">Erase Photo Backgrounds and Create Clean Transparent PNGs</span></h1><p>Add a photo, tap the background and it disappears.</p><div class="trust"><span>Free</span><span>No sign-up</span><span>Works on mobile</span></div></section>
-<section class="tool" id="tool"><div class="upload" id="upload"><p class="u-title">Add your photo</p><label class="button primary" for="file" style="cursor:pointer">Select a Picture</label><input type="file" id="file" accept="image/*" style="display:block;position:absolute;width:1px;height:1px;opacity:0"><p class="u-sub">Best with a plain background. Stays on your device.</p></div><p class="help" id="msg" role="status" style="font-weight:700"></p><div id="ed" hidden><p><button type="button" class="button primary" id="aibtn">✨ Pro AI remove</button> <button type="button" class="button secondary" id="fastbtn">⚡ Fast AI (people)</button> <button type="button" class="button secondary" id="animebtn">🎨 Anime / Art AI</button> <button type="button" class="button secondary" id="drawbtn">✏️ Draw myself</button></p><div class="chips" id="mode"><button type="button" class="chip" data-v="keep" aria-pressed="true">✏️ Draw to keep</button><button type="button" class="chip" data-v="wand" aria-pressed="false">🪄 Tap to remove</button><button type="button" class="chip" data-v="cut" aria-pressed="false">Draw to remove</button><button type="button" class="chip" data-v="move" aria-pressed="false">✋ Move</button><button type="button" class="chip" data-v="erase" aria-pressed="false">Erase brush</button><button type="button" class="chip" data-v="restore" aria-pressed="false">Restore brush</button></div><div style="overflow:auto;max-height:70vh"><canvas id="cv" style="width:100%;display:block;margin:auto;background:repeating-conic-gradient(#ddd 0 25%,#fff 0 50%) 0 0/20px 20px"></canvas></div><div class="field"><label for="zoom">Zoom</label><input type="range" id="zoom" min="100" max="300" value="100"></div><div class="field"><label for="br">Brush size</label><input type="range" id="br" min="1" max="15" value="5"></div><div class="field"><label for="tol">Tap strength</label><input type="range" id="tol" min="5" max="100" value="32"></div><div class="field"><label for="soft">Smooth edge</label><input type="range" id="soft" min="0" max="4" value="1"></div><p> <button type="button" class="button secondary small" id="undo">Undo</button> <button type="button" class="button secondary small" id="reset">Reset</button></p><p><label>New color <input type="color" id="bgc" value="#ffffff"></label> <button type="button" class="button secondary small" id="usec">Use color</button> <label class="button secondary small" for="bgimg" style="cursor:pointer">New photo</label><input type="file" id="bgimg" accept="image/*" style="position:absolute;width:1px;height:1px;opacity:0"> <button type="button" class="button secondary small" id="none">Transparent</button></p><button type="button" class="button primary" id="dl">Download image</button></div></section>
+<section class="tool" id="tool"><div class="upload" id="upload"><p class="u-title">Add your photo</p><label class="button primary" for="file" style="cursor:pointer">Select a Picture</label><input type="file" id="file" accept="image/*" style="display:block;position:absolute;width:1px;height:1px;opacity:0"><p class="u-sub">Best with a plain background. Stays on your device.</p></div><p class="help" id="msg" role="status" style="font-weight:700"></p><div id="ed" hidden><p><strong>1. AI remove (automatic)</strong></p><div class="chips" id="kind"><button type="button" class="chip" data-k="photo" aria-pressed="true">📷 Person / Product / Animal</button><button type="button" class="chip" data-k="anime" aria-pressed="false">🎨 Anime / Cartoon</button></div><p><label><input type="checkbox" id="hd"> HD quality for photos (about 100 MB first time)</label></p><p><button type="button" class="button primary" id="aibtn">✨ AI Remove Background</button> <button type="button" class="button secondary" id="fastbtn">⚡ Fast AI (people)</button></p><p><strong>2. Do it yourself / fix edges</strong> <button type="button" class="button secondary small" id="drawbtn">✏️ Start fresh</button></p><div class="chips" id="mode"><button type="button" class="chip" data-v="keep" aria-pressed="true">✏️ Draw to keep</button><button type="button" class="chip" data-v="wand" aria-pressed="false">🪄 Tap to remove</button><button type="button" class="chip" data-v="cut" aria-pressed="false">Draw to remove</button><button type="button" class="chip" data-v="move" aria-pressed="false">✋ Move</button><button type="button" class="chip" data-v="erase" aria-pressed="false">Erase brush</button><button type="button" class="chip" data-v="restore" aria-pressed="false">Restore brush</button></div><div style="overflow:auto;max-height:70vh"><canvas id="cv" style="width:100%;display:block;margin:auto;background:repeating-conic-gradient(#ddd 0 25%,#fff 0 50%) 0 0/20px 20px"></canvas></div><div class="field"><label for="zoom">Zoom</label><input type="range" id="zoom" min="100" max="300" value="100"></div><div class="field"><label for="br">Brush size</label><input type="range" id="br" min="1" max="15" value="5"></div><div class="field"><label for="tol">Tap strength</label><input type="range" id="tol" min="5" max="100" value="32"></div><div class="field"><label for="soft">Smooth edge</label><input type="range" id="soft" min="0" max="4" value="1"></div><p> <button type="button" class="button secondary small" id="undo">Undo</button> <button type="button" class="button secondary small" id="reset">Reset</button></p><p><label>New color <input type="color" id="bgc" value="#ffffff"></label> <button type="button" class="button secondary small" id="usec">Use color</button> <label class="button secondary small" for="bgimg" style="cursor:pointer">New photo</label><input type="file" id="bgimg" accept="image/*" style="position:absolute;width:1px;height:1px;opacity:0"> <button type="button" class="button secondary small" id="none">Transparent</button></p><button type="button" class="button primary" id="dl">Download image</button></div></section>
 <noscript><p class="notice">This tool needs JavaScript.</p></noscript>
 <article class="content"><div class="content-card">
 <nav class="toc" aria-label="On this page"><a href="#s1">How to use</a><a href="#s2">Guide</a><a href="#faq">FAQ</a></nav>
 <h2 id="s0">Cut Out the Subject and Drop the Rest</h2>
-<p>A product on a bedsheet, a signature on paper or a portrait against a plain wall often looks better without what is behind it. Draw around the subject to cut it out at once, or use AI. For a busy picture, draw first and then press Pro AI.</p><p>It runs inside your browser, so the photo is not uploaded to a server. There is no account and no watermark. Drawing works on any picture, including cartoons and busy scenes. Pro AI is a larger model that is slower and downloads about 45 MB of model files the first time, plus a small AI engine. Tap to remove needs no download and suits plain backgrounds. Fast AI is small and made for real people. For anime and cartoon characters use Anime / Art AI, which downloads about 180 MB the first time and needs a good phone or a computer.</p>
+<p>A product on a bedsheet, a signature on paper or a portrait against a plain wall often looks better without what is behind it. Draw around the subject to cut it out at once, or use AI. For a busy picture, draw first and then press AI Remove Background.</p><p>It runs inside your browser, so the photo is not uploaded to a server. There is no account and no watermark. Drawing works on any picture, including cartoons and busy scenes. Pro AI is a larger model that is slower and downloads about 45 MB of model files the first time (about 100 MB with HD quality), plus a small AI engine. Tap to remove needs no download and suits plain backgrounds. Fast AI is small and made for real people. For anime and cartoon characters choose Anime / Cartoon, which downloads about 180 MB the first time and needs a good phone or a computer.</p>
 <h2 id="s1">How to Remove a Background</h2>
 <ol class="steps"><li><strong>Add</strong><br>Select your picture.</li><li><strong>Choose</strong><br>AI remove for people, or draw around anything.</li><li><strong>Fix</strong><br>Brush small parts.</li><li><strong>Save</strong><br>Download PNG or add a background.</li></ol><p>The chequered pattern means transparency. Trace slowly just outside the subject and finish near where you started. Draw again to add a missed part, choose Draw to remove for gaps and press Undo after a mistake.</p>
 <h2 id="s2">Getting Clean Edges</h2>
@@ -72,26 +72,33 @@
 <script>
 (()=>{
 const $=(i)=>document.getElementById(i),cv=$("cv"),c=cv.getContext("2d"),say=(t)=>$("msg").textContent=t;
-const make=()=>document.createElement("canvas"),cut=make(),mk=make(),sm=make();
+const make=()=>document.createElement("canvas"),cut=make(),mk=make(),sm=make(),fg=make();let fgd=null,fgDirty=false,kind="photo";
 let W,H,src,pix,mask,md,sel=null,drawn=false,hist=[],mode="keep",back=null,path=null,last=null,pid=null,worker=null,busy=false,job=0,queued=false,picked=0;
 const canFilter=typeof c.filter==="string";
 const load=(f)=>new Promise((r)=>{const i=new Image(),u=URL.createObjectURL(f);i.onload=()=>{URL.revokeObjectURL(u);r(i);};i.onerror=()=>{URL.revokeObjectURL(u);r(null);};i.src=u;});
 function paintNow(){queued=false;if(!src)return;for(let p=0,n=W*H;p<n;p++)md.data[p*4+3]=mask[p];mk.getContext("2d").putImageData(md,0,0);
 const soft=+$("soft").value;let m=mk;
 if(soft){const s=sm.getContext("2d");s.clearRect(0,0,W,H);if(canFilter){s.filter="blur("+soft+"px)";s.drawImage(mk,0,0);s.filter="none";}else{s.save();s.shadowColor="#000";s.shadowBlur=soft*2;s.shadowOffsetX=W;s.drawImage(mk,-W,0);s.restore();}m=sm;}
-const y=cut.getContext("2d");y.globalCompositeOperation="copy";y.drawImage(src,0,0);y.globalCompositeOperation="destination-in";y.drawImage(m,0,0);y.globalCompositeOperation="source-over";
+const y=cut.getContext("2d");if(fgDirty){fg.getContext("2d").putImageData(fgd,0,0);fgDirty=false;}y.globalCompositeOperation="copy";y.drawImage(fgd?fg:src,0,0);y.globalCompositeOperation="destination-in";y.drawImage(m,0,0);y.globalCompositeOperation="source-over";
 c.clearRect(0,0,W,H);if(typeof back==="string"){c.fillStyle=back;c.fillRect(0,0,W,H);}else if(back){const k=Math.max(W/back.width,H/back.height);c.drawImage(back,(W-back.width*k)/2,(H-back.height*k)/2,back.width*k,back.height*k);}c.drawImage(cut,0,0);
 if(path&&path.length>1){c.beginPath();path.forEach(([a,b],i)=>i?c.lineTo(a,b):c.moveTo(a,b));c.lineWidth=Math.max(3,W/200);c.strokeStyle="#ff0066";c.stroke();}}
 const render=()=>{if(!queued){queued=true;requestAnimationFrame(paintNow);}};
-const push=()=>{hist.push({m:mask.slice(),d:drawn,s:sel&&sel.slice()});if(hist.length>10)hist.shift();};
+const push=()=>{hist.push({m:mask.slice(),d:drawn,s:sel&&sel.slice(),f:fgd&&new ImageData(fgd.data.slice(),W,H)});if(hist.length>10)hist.shift();};
 function setMode(v){mode=v;document.querySelectorAll("#mode .chip").forEach((x)=>x.setAttribute("aria-pressed",String(x.dataset.v===v)));cv.style.touchAction=v==="move"?"auto":"none";if(v==="wand")say("Tap the background colour you want to remove. Lower Tap strength if it takes too much.");}
 
 /* AI runs in a separate worker thread, so the page never freezes */
-const CODE=`import {pipeline,AutoModel,AutoProcessor,RawImage,env} from "https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.7.5";
+const CODE=`import {pipeline,AutoModel,AutoProcessor,RawImage,Tensor,env} from "https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.7.5";
 env.allowLocalModels=false;
+const HD=["Wattsey/birefnet-lite-512-webgpu","main","fp16"];
 const MODELS={pro:[["xrds/isnet-general-onnx-int8","71eff2372ec9c8edbc6ca637ded591423d23b65a","q8"],["onnx-community/ISNet-ONNX","main","q8"],["Xenova/modnet","main","q8"]],fast:[["Xenova/modnet","main","q8"]],anime:[["BritishWerewolf/IS-Net-Anime","main","fp32"]]};
+MODELS.hd=[HD,...MODELS.pro];
 let cur=null,curName="";const good={};
 async function build(name,[model,revision,dtype],id){const files={};const opt={revision,dtype,device:"wasm",progress_callback:(q)=>{if(q.status==="progress"&&q.file.endsWith(".onnx"))postMessage({id,pct:Math.round(q.progress)});}};
+if(model===HD[0]){const net=await AutoModel.from_pretrained(model,{...opt,device:"webgpu"});
+return{dispose:()=>net.dispose(),run:async(url)=>{const S=512,img=await (await RawImage.read(url)).rgb().resize(S,S),px=img.data,f=new Float32Array(3*S*S),mean=[.485,.456,.406],sd=[.229,.224,.225];
+for(let i=0;i<S*S;i++)for(let c=0;c<3;c++)f[c*S*S+i]=(px[i*3+c]/255-mean[c])/sd[c];
+const res=await net({[net.sessions.model.inputNames[0]]:new Tensor("float32",f,[1,3,S,S])}),t=Object.values(res)[0],d=t.data,a=new Uint8Array(S*S);let lo=0,hi=1;for(let i=0;i<a.length;i++){if(d[i]<lo)lo=d[i];if(d[i]>hi)hi=d[i];}const logits=lo<0||hi>1;
+for(let i=0;i<a.length;i++)a[i]=Math.round(255*(logits?1/(1+Math.exp(-d[i])):d[i]));return{a,w:S,h:S};}};}
 if(name!=="anime"){const p=await pipeline("background-removal",model,opt);return{dispose:()=>p.dispose(),run:async(url)=>{let o=await p(url);if(Array.isArray(o))o=o[0];const n=o.width*o.height,ch=o.channels,off=ch===4?3:0,a=new Uint8Array(n);for(let i=0;i<n;i++)a[i]=o.data[i*ch+off];return{a,w:o.width,h:o.height};}};}
 const proc=await AutoProcessor.from_pretrained(model,{revision}),net=await AutoModel.from_pretrained(model,opt);
 return{dispose:()=>net.dispose(),run:async(url)=>{const img=await RawImage.read(url),{pixel_values}=await proc(img.rgb()),res=await net({[net.sessions.model.inputNames[0]]:pixel_values}),t=res.mask||Object.values(res)[0],d=t.data,h=t.dims[t.dims.length-2],w=t.dims[t.dims.length-1],a=new Uint8Array(w*h);let max=0;for(let i=0;i<a.length;i++)if(d[i]>max)max=d[i];const k=max<=1?255:1;for(let i=0;i<a.length;i++)a[i]=Math.max(0,Math.min(255,d[i]*k));return{a,w,h};}};}
@@ -105,12 +112,12 @@ good[name]=entry;postMessage({id,alpha:a,w,h,model},[a.buffer]);return;
 }catch(x){err=String(x&&x.message||x);cur=null;curName="";if(entry!==list[list.length-1])postMessage({id,note:"Trying another AI model..."});}}
 postMessage({id,error:err});};`;
 
-function done(){busy=false;$("aibtn").textContent="✨ Pro AI remove";$("fastbtn").disabled=false;$("animebtn").disabled=false;}
+function done(){busy=false;$("aibtn").textContent="✨ AI Remove Background";$("fastbtn").disabled=false;}
 function kill(){if(worker)worker.terminate();worker=null;}
 function stop(msg){kill();job++;done();if(msg)say(msg);}
 async function ai(name){if(!src)return;if(busy){stop("AI stopped. You can tap or draw instead.");return;}
-busy=true;$("aibtn").textContent="✖ Stop AI";$("fastbtn").disabled=true;$("animebtn").disabled=true;const id=++job;
-say(name==="pro"?"Starting Pro AI. The first time downloads about 45 MB, please wait...":name==="anime"?"Starting Anime AI. The first time downloads about 180 MB, Wi-Fi is best...":"Starting Fast AI...");
+busy=true;$("aibtn").textContent="✖ Stop AI";$("fastbtn").disabled=true;const id=++job;
+say(name==="pro"?"Starting AI. The first time downloads about 45 MB, please wait...":name==="hd"?"Starting HD AI. The first time downloads about 100 MB, Wi-Fi is best...":name==="anime"?"Starting Anime AI. The first time downloads about 180 MB, Wi-Fi is best...":"Starting Fast AI...");
 let X=0,Y=0,w=W,h=H;const region=sel&&sel.slice();
 if(region){let x0=W,y0=H,x1=-1,y1=-1;for(let p=0;p<W*H;p++)if(region[p]>127){const x=p%W,y=p/W|0;if(x<x0)x0=x;if(x>x1)x1=x;if(y<y0)y0=y;if(y>y1)y1=y;}
 if(x1>x0&&y1>y0){const d=Math.round(Math.max(x1-x0,y1-y0)*0.08);X=Math.max(0,x0-d);Y=Math.max(0,y0-d);w=Math.min(W,x1+d+1)-X;h=Math.min(H,y1+d+1)-Y;}}
@@ -124,8 +131,19 @@ if(d.pct!==undefined)say("Downloading AI (first time only): "+d.pct+"%");else if
 const a=make();a.width=d.w;a.height=d.h;const ax=a.getContext("2d"),im=ax.createImageData(d.w,d.h);for(let i=0;i<d.alpha.length;i++)im.data[i*4+3]=d.alpha[i];ax.putImageData(im,0,0);
 const b=make();b.width=w;b.height=h;const bx=b.getContext("2d");const fx=d.w/t.width,fy=d.h/t.height;bx.drawImage(a,ox*fx,oy*fy,nw*fx,nh*fy,0,0,w,h);const out=bx.getImageData(0,0,w,h).data;
 push();mask.fill(0);for(let y=0;y<h;y++)for(let x=0;x<w;x++){const p=(y+Y)*W+x+X,v=out[(y*w+x)*4+3];mask[p]=region?Math.min(region[p],v):v;}
-drawn=true;render();done();say(name==="pro"&&d.model==="Xenova/modnet"?"Done with the small people model only, because Pro AI could not load. Try again on Wi-Fi.":"Done. Zoom in and fix small spots with the brushes. Undo brings back the earlier picture.");}};
+drawn=true;say("Polishing edges...");setTimeout(()=>{if(d.id!==job)return;try{refine();dehalo();}catch(x){console.warn(x);}render();done();say(d.model==="Xenova/modnet"&&name!=="fast"?"Done with the small people model only, because the big model could not load. Try again on Wi-Fi.":name==="hd"&&!d.model.startsWith("Wattsey")?"Done. HD is not supported here, so standard quality was used.":"Done. Zoom in and fix small spots with the brushes. Undo brings back the earlier picture.");},30);}};
 worker.postMessage({url,id,name});}
+
+/* Edge refinement: snap the AI mask to real picture edges and clean colour halos */
+function box(a,r){const t=new Float32Array(W*H),o=new Float32Array(W*H);for(let y=0;y<H;y++){const q=y*W;let s=0,n=0;for(let x=0;x<=r&&x<W;x++){s+=a[q+x];n++;}for(let x=0;x<W;x++){t[q+x]=s/n;if(x+r+1<W){s+=a[q+x+r+1];n++;}if(x-r>=0){s-=a[q+x-r];n--;}}}
+for(let x=0;x<W;x++){let s=0,n=0;for(let y=0;y<=r&&y<H;y++){s+=t[y*W+x];n++;}for(let y=0;y<H;y++){o[y*W+x]=s/n;if(y+r+1<H){s+=t[(y+r+1)*W+x];n++;}if(y-r>=0){s-=t[(y-r)*W+x];n--;}}}return o;}
+function refine(){const N=W*H,r=Math.max(2,Math.round(Math.max(W,H)/300)),I=new Float32Array(N),P=new Float32Array(N);for(let i=0;i<N;i++){I[i]=(pix[i*4]*.299+pix[i*4+1]*.587+pix[i*4+2]*.114)/255;P[i]=mask[i]/255;}
+const mI=box(I,r),mP=box(P,r);let T=new Float32Array(N);for(let i=0;i<N;i++)T[i]=I[i]*P[i];const cIP=box(T,r);for(let i=0;i<N;i++)T[i]=I[i]*I[i];const cII=box(T,r);
+const A=new Float32Array(N),B=new Float32Array(N);for(let i=0;i<N;i++){A[i]=(cIP[i]-mI[i]*mP[i])/(cII[i]-mI[i]*mI[i]+.001);B[i]=mP[i]-A[i]*mI[i];}
+const mA=box(A,r),mB=box(B,r);for(let i=0;i<N;i++)if(mP[i]>.02&&mP[i]<.98){const q=(mA[i]*I[i]+mB[i]-.05)/.9;mask[i]=q<=0?0:q>=1?255:Math.round(q*255);}}
+function dehalo(){const N=W*H,r=Math.max(3,Math.round(Math.max(W,H)/250)),S=new Float32Array(N);for(let i=0;i<N;i++)S[i]=mask[i]>245?1:0;const n=box(S,r),d=new Uint8ClampedArray(pix),T=new Float32Array(N);
+for(let c=0;c<3;c++){for(let i=0;i<N;i++)T[i]=S[i]*pix[i*4+c];const m=box(T,r);for(let i=0;i<N;i++)if(mask[i]>0&&mask[i]<=245&&n[i]>.02)d[i*4+c]=m[i]/n[i];}
+fgd=new ImageData(d,W,H);fg.getContext("2d").putImageData(fgd,0,0);}
 
 /* Tap to remove: instant, no AI and no download */
 function wand([fx,fy]){const x0=Math.min(W-1,Math.max(0,fx|0)),y0=Math.min(H-1,Math.max(0,fy|0)),s=y0*W+x0;if(!mask[s])return;
@@ -134,12 +152,12 @@ const add=(p)=>{if(seen[p])return;seen[p]=1;const i=p*4,a=pix[i]-r,d=pix[i+1]-g,
 push();add(s);while(n){const p=st[--n],x=p%W;mask[p]=0;if(x>0)add(p-1);if(x<W-1)add(p+1);if(p>=W)add(p-W);if(p<W*(H-1))add(p+W);}
 drawn=true;render();say("Removed. Tap another area, or press Undo.");}
 
-function dot(x,y,R,v){for(let j=Math.max(0,Math.floor(y-R));j<Math.min(H,y+R);j++)for(let i=Math.max(0,Math.floor(x-R));i<Math.min(W,x+R);i++)if((i-x)**2+(j-y)**2<=R*R)mask[j*W+i]=v;}
+function dot(x,y,R,v){for(let j=Math.max(0,Math.floor(y-R));j<Math.min(H,y+R);j++)for(let i=Math.max(0,Math.floor(x-R));i<Math.min(W,x+R);i++)if((i-x)**2+(j-y)**2<=R*R){const p=j*W+i;mask[p]=v;if(v&&fgd){for(let k=0;k<3;k++)fgd.data[p*4+k]=pix[p*4+k];fgDirty=true;}}}
 function brush(q){const R=Math.max(2,W*$("br").value/200),v=mode==="erase"?0:255,a=last||q,n=Math.max(1,Math.ceil(Math.hypot(q[0]-a[0],q[1]-a[1])/(R/2)));for(let i=1;i<=n;i++)dot(a[0]+(q[0]-a[0])*i/n,a[1]+(q[1]-a[1])*i/n,R,v);last=q;render();}
 function lasso(pts,keep){const t=make();t.width=W;t.height=H;const x=t.getContext("2d");x.beginPath();pts.forEach(([a,b],i)=>i?x.lineTo(a,b):x.moveTo(a,b));x.fill();const d=x.getImageData(0,0,W,H).data;push();
 if(keep){if(!drawn){mask.fill(0);drawn=true;sel=new Uint8Array(W*H);}}
 for(let p=0;p<W*H;p++)if(d[p*4+3]>127){mask[p]=keep?255:0;if(sel)sel[p]=keep?255:0;}
-render();say(keep?"Cut out ready. Draw again to add a missed part, or press Pro AI for finer edges.":"Area removed.");}
+render();say(keep?"Cut out ready. Draw again to add a missed part, or press AI Remove for finer edges.":"Area removed.");}
 
 const at=(e)=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left)*W/r.width,(e.clientY-r.top)*H/r.height];};
 cv.addEventListener("pointerdown",(e)=>{if(mode==="move"||!e.isPrimary||e.button>0||!src)return;if(busy){say("Please wait for AI to finish, or press Stop AI.");return;}
@@ -149,16 +167,18 @@ const end=(e)=>{if(e.pointerId!==pid)return;pid=null;last=null;if(path){const p=
 cv.addEventListener("pointerup",end);cv.addEventListener("pointercancel",end);
 
 $("file").addEventListener("change",async(e)=>{const f=e.target.files[0];e.target.value="";if(!f)return;const n=++picked;say("Opening picture...");const i=await load(f);if(n!==picked)return;if(!i){say("This picture could not be opened. Try a JPG or PNG.");return;}
-if(busy)stop();const k=Math.min(1,1600/Math.max(i.width,i.height));W=cv.width=cut.width=mk.width=sm.width=Math.max(1,Math.round(i.width*k));H=cv.height=cut.height=mk.height=sm.height=Math.max(1,Math.round(i.height*k));
+if(busy)stop();const k=Math.min(1,1600/Math.max(i.width,i.height));W=cv.width=cut.width=mk.width=sm.width=fg.width=Math.max(1,Math.round(i.width*k));H=cv.height=cut.height=mk.height=sm.height=fg.height=Math.max(1,Math.round(i.height*k));
 src=make();src.width=W;src.height=H;const sx=src.getContext("2d",{willReadFrequently:true});sx.drawImage(i,0,0,W,H);pix=sx.getImageData(0,0,W,H).data;
-md=mk.getContext("2d").createImageData(W,H);mask=new Uint8Array(W*H).fill(255);hist=[];back=null;sel=null;drawn=false;path=null;pid=null;$("ed").hidden=false;setMode("keep");$("zoom").value=100;cv.style.width="100%";render();say("Photo: press Pro AI remove. Anime or cartoon: press Anime / Art AI. Plain background: try Tap to remove.");});
-$("aibtn").addEventListener("click",()=>ai("pro"));$("fastbtn").addEventListener("click",()=>ai("fast"));$("animebtn").addEventListener("click",()=>ai("anime"));
+md=mk.getContext("2d").createImageData(W,H);mask=new Uint8Array(W*H).fill(255);hist=[];back=null;sel=null;drawn=false;fgd=null;path=null;pid=null;$("ed").hidden=false;setMode("keep");$("zoom").value=100;cv.style.width="100%";render();say("Choose the picture type, then press AI Remove Background. Or remove it yourself below.");});
+$("aibtn").addEventListener("click",()=>ai(kind==="anime"?"anime":$("hd").checked?"hd":"pro"));
+$("kind").addEventListener("click",(e)=>{const b=e.target.closest(".chip");if(!b)return;kind=b.dataset.k;document.querySelectorAll("#kind .chip").forEach((x)=>x.setAttribute("aria-pressed",String(x===b)));$("hd").disabled=kind==="anime";});
+$("hd").disabled=false;if(!navigator.gpu){$("hd").checked=false;$("hd").parentElement.hidden=true;}else $("hd").checked=true;$("fastbtn").addEventListener("click",()=>ai("fast"));
 $("zoom").addEventListener("input",()=>cv.style.width=$("zoom").value+"%");
-const clear=()=>{push();mask.fill(255);sel=null;drawn=false;render();};
+const clear=()=>{push();mask.fill(255);sel=null;drawn=false;fgd=null;render();};
 $("drawbtn").addEventListener("click",()=>{if(busy)stop();clear();setMode("keep");say("Draw a line all around the subject, then lift your finger.");});
 $("mode").addEventListener("click",(e)=>{const b=e.target.closest(".chip");if(b)setMode(b.dataset.v);});
 $("soft").addEventListener("input",render);
-$("undo").addEventListener("click",()=>{if(busy)stop("AI stopped.");const h=hist.pop();if(h){mask=h.m;drawn=h.d;sel=h.s;render();}});
+$("undo").addEventListener("click",()=>{if(busy)stop("AI stopped.");const h=hist.pop();if(h){mask=h.m;drawn=h.d;sel=h.s;fgd=h.f;fgDirty=!!fgd;render();}});
 $("reset").addEventListener("click",()=>{if(busy)stop("AI stopped.");back=null;clear();});
 const bg=()=>{back=$("bgc").value;render();};$("usec").addEventListener("click",bg);$("bgc").addEventListener("input",bg);$("none").addEventListener("click",()=>{back=null;render();});
 $("bgimg").addEventListener("change",async(e)=>{const f=e.target.files[0];e.target.value="";if(!f)return;const i=await load(f);if(i){back=i;render();}else say("This background photo could not be opened.");});
